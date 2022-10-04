@@ -16,5 +16,7 @@ borrower/status
 * Finna
 ## Vaara
 * Finna
+* Ellibs
+borrower/status
 ## Vaski
 * Finna
