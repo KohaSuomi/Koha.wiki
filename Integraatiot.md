@@ -4,6 +4,9 @@
 * Finna
 * Varaamo (Metatavu) borrower/status
 * Sähköinen kirjastokortti (Punosmobile) borrowers/status/
+* Ellibs
+* Kirjastokino
+* EMagz-etäkäyttö
 ## Lappi
 * Finna
 ## Lumme
