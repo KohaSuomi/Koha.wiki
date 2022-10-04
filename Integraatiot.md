@@ -27,6 +27,14 @@
 * Finna
 ## Lumme
 * Finna
+* Ellibs
+* PressReader
+* Viddla
+* Naxos Music Library
+* eBooking
+* Red Fox-sanakirjapalvelu
+* Rockway
+* EMagz-etäkäyttö
 ## OUTI
 * Finna
 * Varaamo
