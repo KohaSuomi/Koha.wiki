@@ -35,6 +35,9 @@
 * Red Fox-sanakirjapalvelu
 * Rockway
 * EMagz-etäkäyttö
+* Hankintaportaali
+* Kirjastopalvelun verkkokauppa
+* Kirjavälityksen verkkokauppa
 ## OUTI
 * Finna
 * Varaamo
