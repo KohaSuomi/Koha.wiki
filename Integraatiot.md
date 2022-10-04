@@ -8,6 +8,10 @@
 * Finna
 ## OUTI
 * Finna
+* Varaamo
+borrower/status
+* Ellibs
+borrower/status
 ## Siili
 * Finna
 ## Vaara
