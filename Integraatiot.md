@@ -3,7 +3,7 @@
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
-* Sähköinen kirjastokortti (Punosmobile) borrowers/status/
+* Sähköinen kirjastokortti (Punosmobile) borrower/status
 * Ellibs
 * Kirjastokino
 * EMagz-etäkäyttö
