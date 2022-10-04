@@ -19,6 +19,9 @@ borrower/status
 borrower/status
 ## Siili
 * Finna
+* Viddla
+* Siilinjärvi kuntasovellus (Geniem Oy) laajenee lähiaikoina
+* Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
 ## Vaara
 * Finna
 * Ellibs
