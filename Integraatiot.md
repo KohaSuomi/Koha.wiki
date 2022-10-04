@@ -1,5 +1,3 @@
-# Kimppojen integraatiot
-
 ## Helle
 * Finna
 ## Kyyti
