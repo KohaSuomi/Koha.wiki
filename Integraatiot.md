@@ -2,6 +2,8 @@
 * Finna
 ## Kyyti
 * Finna
+* Varaamo borrower/status
+* Sähköinen kirjastokortti contrib/kohasuomi/borrowers/status/
 ## Lappi
 * Finna
 ## Lumme
