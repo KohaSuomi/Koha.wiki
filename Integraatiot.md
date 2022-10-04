@@ -1,5 +1,17 @@
 ## Helle
 * Finna
+* Biblio
+* Ellibs
+* ePress (kirjastoissa käytettävissä)
+* PressReader
+* Kirjastokino
+* Viddla
+* Medici.tv Edu
+* Naxos Music Library
+* Naxos Music Library Jazz
+* Naxos Music Library World
+* eBooking
+* Hublet 
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
