@@ -12,6 +12,8 @@
 * Naxos Music Library World
 * eBooking
 * Hublet 
+* lainausautomaatit (kuuluvatko tähän?)
+* omatoimikirjastot (kuuluvatko tähän?)
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
