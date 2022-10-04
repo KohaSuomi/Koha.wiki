@@ -2,7 +2,6 @@
 * Finna
 * Biblio
 * Ellibs
-* ePress (kirjastoissa käytettävissä)
 * PressReader
 * Kirjastokino
 * Viddla
