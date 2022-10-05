@@ -57,6 +57,7 @@
 * Kirjavälityksen verkkokauppa
 * Ceepos
 * Hublet borrower/status
+* WebKake borrower/status
 ## Siili
 * Finna
 * Viddla
