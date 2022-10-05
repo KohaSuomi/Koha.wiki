@@ -88,4 +88,18 @@
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * Toveri-ovikoneet
 ## Vaski
-* Finna
+* Aarre (Kirjastopalvelun verkkokauppa) - EDItX
+* Automaatit ja ovikoneet - SIP2
+* E-booking - REST borrower/status
+* Ellibs - Finna API
+* eMagz remote - REST borrower/status
+* Finna - REST (kirjautuneen käyttäjän toiminnot ja saatavuustiedot), OAI-PMH (haravointi)
+* Hankintaportaali - EDItX
+* Hublet - REST borrower/status
+* Kirjaväylä (Kirjavälityksen verkkokauppa) - EDItX
+* Optima Locker - REST borrower/status
+* OverDrive - Finna API
+* PressReader - Finna API
+* Promentor - Finna API
+* Rockway - Finna API
+* Tunnistamo - REST borrower/status
