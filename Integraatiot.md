@@ -90,16 +90,16 @@
 ## Vaski
 * Aarre (Kirjastopalvelun verkkokauppa) - EDItX
 * Automaatit ja ovikoneet - SIP2
-* E-booking - REST borrower/status
+* E-booking - REST borrowers/status
 * Ellibs - Finna API
-* eMagz remote - REST borrower/status
+* eMagz remote - REST borrowers/status
 * Finna - REST (kirjautuneen käyttäjän toiminnot ja saatavuustiedot), OAI-PMH (haravointi)
 * Hankintaportaali - EDItX
-* Hublet - REST borrower/status
+* Hublet - REST borrowers/status
 * Kirjaväylä (Kirjavälityksen verkkokauppa) - EDItX
-* Optima Locker - REST borrower/status
+* Optima Locker - REST borrowers/status
 * OverDrive - Finna API
 * PressReader - Finna API
 * Promentor - Finna API
 * Rockway - Finna API
-* Tunnistamo - REST borrower/status
+* Tunnistamo - REST borrowers/status (mahdollisesti vaihtumassa, koska tarvitaan ikärajatarkistus)
