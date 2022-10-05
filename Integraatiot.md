@@ -68,7 +68,7 @@
 * Viddla
 * Siilinjärvi kuntasovellus (Geniem Oy) laajenee lähiaikoina
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
-* Lainaus- ja palautusautomaatit
+* Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
 ## Vaara
 * Finna
