@@ -44,14 +44,14 @@
 * Varaamo - borrower/status
 * Ellibs - borrower/status
 * OverDrive
-* eMagz
+* eMagz - borrower/status
 * PressReader
 * ePress
 * Rockway
 * Naxos Music Library
 * Medici.tv
-* Kirjastokino
-* Viddla
+* Kirjastokino - borrower/status
+* Viddla - borrower/status
 * eBooking - borrower/status
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
