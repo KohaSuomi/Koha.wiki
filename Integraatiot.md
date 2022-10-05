@@ -23,6 +23,8 @@
 * Ellibs
 * Kirjastokino
 * EMagz-etäkäyttö
+* Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
+* Kirjastopalvelun verkkokauppa - EDItX
 ## Lappi
 * Finna
 ## Lumme
