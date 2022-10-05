@@ -40,10 +40,8 @@
 * Kirjavälityksen verkkokauppa
 ## OUTI
 * Finna
-* Varaamo
-borrower/status
-* Ellibs
-borrower/status
+* Varaamo borrower/status
+* Ellibs borrower/status
 * OverDrive
 * eMagz
 * PressReader
@@ -53,10 +51,12 @@ borrower/status
 * Medici.tv
 * Kirjastokino
 * Viddla
-* eBooking
+* eBooking borrower/status
 * Hankintaportaali
+* Kirjastopalvelun verkkokauppa
+* Kirjavälityksen verkkokauppa
 * Ceepos
-* Hublet
+* Hublet borrower/status
 ## Siili
 * Finna
 * Viddla
