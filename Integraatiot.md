@@ -53,5 +53,12 @@ borrower/status
 * Finna
 * Ellibs
 borrower/status
+* PressReader
+* eMagz
+* Rockway-musiikkikoulu
+* Naxos Music Library
+* Naxos Music Library Jazz
+* Naxos Video Library
+* Hublet
 ## Vaski
 * Finna
