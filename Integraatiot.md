@@ -40,23 +40,23 @@
 * Kirjavälityksen verkkokauppa
 
 ## OUTI
-* Finna
+* Finna - REST
 * Varaamo - borrower/status
 * Ellibs - borrower/status
-* OverDrive
-* eMagz - borrower/status
-* PressReader
-* ePress
-* Rockway
-* Naxos Music Library
-* Medici.tv
-* Kirjastokino - borrower/status
-* Viddla - borrower/status
+* OverDrive - borrower/status
+* eMagz - REST
+* PressReader - borrower/status
+* ePress - IP-tunnistautuminen
+* Rockway - borrower/status
+* Naxos Music Library - korttisarja
+* Medici.tv -borrower/status
+* Kirjastokino - REST
+* Viddla - REST
 * eBooking - borrower/status
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Ceepos
+* Ceepos - REST
 * Hublet - borrower/status
 * WebKake - borrower/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
