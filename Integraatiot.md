@@ -38,6 +38,7 @@
 * Hankintaportaali
 * Kirjastopalvelun verkkokauppa
 * Kirjavälityksen verkkokauppa
+
 ## OUTI
 * Finna
 * Varaamo - borrower/status
@@ -52,13 +53,14 @@
 * Kirjastokino
 * Viddla
 * eBooking - borrower/status
-* Hankintaportaali
-* Kirjastopalvelun verkkokauppa
-* Kirjavälityksen verkkokauppa
+* Hankintaportaali - EDItX
+* Kirjastopalvelun verkkokauppa - EDItX
+* Kirjavälityksen verkkokauppa - EDItX
 * Ceepos
 * Hublet - borrower/status
 * WebKake - borrower/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
+
 ## Siili
 * Finna
 * Viddla
