@@ -44,6 +44,19 @@
 borrower/status
 * Ellibs
 borrower/status
+* OverDrive
+* eMagz
+* PressReader
+* ePress
+* Rockway
+* Naxos Music Library
+* Medici.tv
+* Kirjastokino
+* Viddla
+* eBooking
+* Hankintaportaali
+* Ceepos
+* Hublet
 ## Siili
 * Finna
 * Viddla
