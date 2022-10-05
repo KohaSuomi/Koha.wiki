@@ -68,14 +68,20 @@
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
 ## Vaara
 * Finna
-* Ellibs
-borrower/status
+* Ellibs borrower/status
 * PressReader
 * eMagz
 * Rockway-musiikkikoulu
 * Naxos Music Library
 * Naxos Music Library Jazz
 * Naxos Video Library
-* Hublet
+* Hankintaportaali - EDItX
+* Kirjastopalvelun verkkokauppa - EDItX
+* Kirjavälityksen verkkokauppa - EDItX
+* Ceepos
+* Hublet - borrower/status
+* WebKake - borrower/status
+* Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
+* Toveri-ovikoneet
 ## Vaski
 * Finna
