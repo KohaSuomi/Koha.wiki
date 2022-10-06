@@ -16,6 +16,8 @@
 * Kirjavälitys, verkkokauppa 
 * WebKake 
 * Lainaus- ja palautusautomaatit sekä ovikoneet
+## Kirkes
+* Finna
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
