@@ -64,14 +64,13 @@
 ## OUTI
 * Finna - REST
 * Varaamo - borrower/status
-* Ellibs - borrower/status
-* OverDrive - borrower/status
-* eMagz - REST
-* PressReader - borrower/status
+* Ellibs - Finna API
+* OverDrive - Finna API
+* PressReader - Finna API
 * ePress - IP-tunnistautuminen
-* Rockway - borrower/status
+* Rockway - Finna API
 * Naxos Music Library - korttisarja
-* Medici.tv -borrower/status
+* Medici.tv - Finna API
 * Kirjastokino - REST
 * Viddla - REST
 * eBooking - borrower/status
