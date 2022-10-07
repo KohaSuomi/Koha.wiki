@@ -29,6 +29,24 @@
 * Kirjastopalvelun verkkokauppa - EDItX
 ## Lappi
 * Finna
+* Ceepos
+* Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
+* WebKake
+* Varaamo
+* Ellibs
+* OverDrive
+* eMagz
+* PressReader
+* ePress
+* Rockway
+* Naxos Music Library
+* Medici.tv
+* Kirjastokino
+* Viddla
+* Hankintaportaali
+* Kirjastopalvelun verkkokauppa
+* Kirjavälityksen verkkokauppa
+* Hublet
 ## Lumme
 * Finna
 * Ellibs
