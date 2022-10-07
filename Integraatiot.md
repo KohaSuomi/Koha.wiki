@@ -68,18 +68,19 @@
 * OverDrive - Finna API
 * PressReader - Finna API
 * ePress - IP-tunnistautuminen
+* eMagz - borrower/status
 * Rockway - Finna API
 * Naxos Music Library - korttisarja
 * Medici.tv - Finna API
 * Kirjastokino - REST
-* Viddla - REST
-* eBooking - borrower/status
+* Viddla - REST/borrower/status
+* eBooking - SIPoHTTPS
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 * Ceepos - REST
 * Hublet - borrower/status
-* WebKake - borrower/status
+* WebKake - oauth?
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 
 ## Siili
