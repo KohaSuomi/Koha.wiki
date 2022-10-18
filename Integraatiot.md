@@ -91,22 +91,26 @@
 * Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
 ## Vaara
-* Finna
+* Finna - REST
 * Ellibs borrower/status
-* PressReader
-* eMagz
-* Rockway-musiikkikoulu
-* Naxos Music Library
-* Naxos Music Library Jazz
-* Naxos Video Library
+* PressReader - Finna API
+* eMagz - borrower/status
+* Rockway-musiikkikoulu - Finna API
+* Naxos Music Library - korttisarja
+* Naxos Music Library Jazz - korttisarja
+* Naxos Video Library - korttisarja
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Ceepos
+* Ceepos - REST
 * Hublet - borrower/status
-* WebKake - borrower/status
+* WebKake - ?
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
-* Toveri-ovikoneet
+* Toveri-ovikoneet - API
+* Tekstiviestit - LinkMobility
+* Sähköposti
+* Suomi.fi 
+
 ## Vaski
 * Aarre (Kirjastopalvelun verkkokauppa) - EDItX
 * Automaatit ja ovikoneet - SIP2
