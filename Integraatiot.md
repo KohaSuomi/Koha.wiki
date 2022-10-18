@@ -90,6 +90,7 @@
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
 * Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
+
 ## Vaara
 * Finna - REST
 * Ellibs borrower/status
@@ -108,8 +109,9 @@
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * Toveri-ovikoneet - API
 * Tekstiviestit - LinkMobility
-* Sähköposti
+* Sähköposti - Meita
 * Suomi.fi 
+* Kirjeet
 
 ## Vaski
 * Aarre (Kirjastopalvelun verkkokauppa) - EDItX
