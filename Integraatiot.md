@@ -111,7 +111,7 @@
 * Tekstiviestit - LinkMobility
 * Sähköposti - Meita
 * Suomi.fi 
-* Kirjeet
+* Kirjeet - Ropo Capital (e-kirjeet)
 
 ## Vaski
 * Aarre (Kirjastopalvelun verkkokauppa) - EDItX
