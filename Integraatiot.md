@@ -82,6 +82,8 @@
 * Hublet - borrower/status
 * WebKake - oauth?
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
+* LINK Mobility - tekstiviestit
+
 
 ## Siili
 * Finna
