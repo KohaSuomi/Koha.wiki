@@ -118,6 +118,7 @@
 ## Vaski
 * Aarre (Kirjastopalvelun verkkokauppa) - EDItX
 * Automaatit ja ovikoneet - SIP2
+* DNA (tekstiviestit) - REST
 * E-booking - REST borrowers/status
 * Ellibs - Finna API
 * eMagz remote - REST borrowers/status
@@ -127,7 +128,9 @@
 * Kirjaväylä (Kirjavälityksen verkkokauppa) - EDItX
 * Optima Locker - REST borrowers/status
 * OverDrive - Finna API
+* PostiMessaging (e-kirjeet)
 * PressReader - Finna API
 * Promentor - Finna API
 * Rockway - Finna API
+* Sarastia ja Svea-perintä (Finvoice-laskut)
 * Tunnistamo - REST borrowers/status (mahdollisesti vaihtumassa, koska tarvitaan ikärajatarkistus)
