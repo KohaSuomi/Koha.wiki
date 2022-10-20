@@ -92,6 +92,9 @@
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
 * Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
+* Tekstiviestit LINK Mobility
+* Sähköpostit Tiera
+* Kirjeet tulostetaan itse
 
 ## Vaara
 * Finna - REST
