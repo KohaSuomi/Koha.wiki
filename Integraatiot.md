@@ -16,6 +16,7 @@
 * Kirjavälitys, verkkokauppa 
 * WebKake 
 * Lainaus- ja palautusautomaatit sekä ovikoneet
+* Tekstiviestit: Telia
 ## Kirkes
 * Finna
 ## Kyyti
