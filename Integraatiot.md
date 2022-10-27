@@ -48,6 +48,9 @@
 * Kirjastopalvelun verkkokauppa
 * Kirjavälityksen verkkokauppa
 * Hublet
+* Tekstiviestit Link Mobility
+* eKirjeet Posti messaging iPost
+* Sähköpostit Bittiguru
 ## Lumme
 * Finna
 * Ellibs
