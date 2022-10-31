@@ -28,6 +28,8 @@
 * EMagz-etäkäyttö
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * Kirjastopalvelun verkkokauppa - EDItX
+* tekstiviestit: ArenaInteractive oy
+* e-kirjeet: PostiMessaging oy
 ## Lappi
 * Finna
 * Ceepos
