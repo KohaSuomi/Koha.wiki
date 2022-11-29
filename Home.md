@@ -1,1 +1,1 @@
-Welcome to the Koha wiki!
+Welcome to the Koha-Suomi wiki!
