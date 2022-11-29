@@ -1,0 +1,1 @@
+Kerätään tänne toimittajien vastaukset siitä, miten omatoimikoneet reagoivat sähkökatkoihin.
