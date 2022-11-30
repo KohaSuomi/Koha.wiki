@@ -5,6 +5,7 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjät, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
+* Tuotepäällikkö/kehittäjäryhmä vastuuttavat Tehtävä-statuksella olevan tiketin hoitamisen, jolloin tiketille merkitään tekijä
 * Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
 * Kun ongelma on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
 * Kun ongelma on ratkaistu ja tiketin avaaja on testannut ratkaisun toimivaksi
