@@ -3,7 +3,7 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 ## Bugit
 
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
-* Kun ongelmaan on keksitty ratkaisu, mutta ei vielä tehty -> **Tehtävä**
+* Kun ongelma on todettu toimenpiteitä vaativaksi, mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
 * Kun ongelmaa selvitetään tai siihen on ratkaisu otetaan työn alle -> **Työn alla**
 * Kun ongelma on ratkaistu ja se pitää testata -> **Testattava**
 * Kun ongelma on ratkaistu ja testattu toimivaksi
