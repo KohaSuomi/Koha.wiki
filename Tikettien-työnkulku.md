@@ -1,0 +1,13 @@
+Tikettien työnkulku menee suunnilleen seuraavasti:
+
+## Bugit
+
+* Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
+* Kun ongelmaan on keksitty ratkaisu, mutta ei vielä tehty -> **Tehtävä**
+* Kun ongelma ratkaisu otetaan työn alle -> **Työn alla**
+* Kun ongelma on ratkaistu ja se pitää testata -> **Testattava**
+* Kun ongelma on ratkaistu ja testattu toimivaksi
+   * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
+   * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
+* Kun ongelma on ratkaistu ja viety tuotantoon -> **Valmis** (tämän tekee tiketin avaaja)
+* Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin tekijälle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
