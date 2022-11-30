@@ -41,4 +41,4 @@ Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkil�
 * Tukipyynnön avaaja testaa tai tarkistaa, että haluttu toimenpide on toteutettu pyynnön mukaisesti.
   * Jos kaikki on kunnossa, muuttaa tukipyynnön avaaja tilaksi -> **Valmis**
   * Jos tukipyynnössä on vielä tehtävää, muuttaa tukipyynnön avaaja tilaksi -> **Kommentoitu**
-* Jos tukipyyntö palautuu ratkaisijalle kommentoituna ja pitää tehdä lisää töitä, toistetaan yllä mainittuja vaiheita, kunnes tiketin avaaja hyväksyy lopputuloksen ja muuttaa tukipyynnön tilaksi **Valmis**
+* Jos tukipyyntö palautuu ratkaisijalle kommentoituna ja pitää tehdä lisää töitä, toistetaan yllä mainittuja vaiheita, kunnes tiketin avaaja hyväksyy lopputuloksen ja muuttaa tukipyynnön tilaksi -> **Valmis**
