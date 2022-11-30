@@ -4,7 +4,7 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Bugit
 
-* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa
+* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa, tagiksi valitaan "bug"
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjäryhmä, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
@@ -21,7 +21,7 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Kehitysehdotukset
 
-* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi -> **Asiantuntijaryhmään**
+* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi -> **Asiantuntijaryhmään**, tagiksi "enhancement"
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan -> **Tehtävä**
     * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
@@ -36,7 +36,7 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Tukipyynnöt
 
-* Kun tukipyyntö avataan, sille ei laiteta mitään tilaa
+* Kun tukipyyntö avataan, sille ei laiteta mitään tilaa, tagiksi laitetaan "help wanted"
 * Kehittäjäryhmä/tuotepäällikkö arvioi, onko pyyntö toteutettavissa ja millä aikataululla.
   * Jos tehtävissä ja ei ole tiettyä määräpäivää, vastuutetaan tukipyyntö toiselle viikon päivystäjistä ja laitetaan tilaksi -> **Tehtävä**
   * Jos tehtävässä on tietty määräpäivä, vastuutetaan tiketti kyseisen viikon päivystäjälle ja laitetaan tilaksi -> **Tehtävä**
