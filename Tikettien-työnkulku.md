@@ -4,7 +4,7 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
 * Kun ongelmaan on keksitty ratkaisu, mutta ei vielä tehty -> **Tehtävä**
-* Kun ongelma ratkaisu otetaan työn alle -> **Työn alla**
+* Kun ongelmaa selvitetään tai siihen on ratkaisu otetaan työn alle -> **Työn alla**
 * Kun ongelma on ratkaistu ja se pitää testata -> **Testattava**
 * Kun ongelma on ratkaistu ja testattu toimivaksi
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
