@@ -5,13 +5,14 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjät, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
-* Tuotepäällikkö/kehittäjäryhmä vastuuttavat Tehtävä-statuksella olevan tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
+* Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
 * Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
 * Kun ongelma on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
-* Kun ongelma on ratkaistu, tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
+* Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan kommenttien saannin jälkeen
+   * jos vaatii lisää muutoksia, tilaksi takaisin -> **Työn alla** ja kun muutokset on tehty -> **Testattava**
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
-* Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toiminnan -> **Valmis**
+* Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toimivuuden -> **Valmis**
 * Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin avaajalle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
 
 ## Kehitysehdotukset
