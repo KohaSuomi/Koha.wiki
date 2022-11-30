@@ -16,7 +16,7 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 
 * Kun kehitysehdotus tehdään, laitetaan sille tilaksi -> **Asiantuntijaryhmään**
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
-   ** Jos toteutetaan -> ** Tehtävä**
-   ** Jos ei toteuteta -> **Valmis**
+  * Jos toteutetaan -> **Tehtävä**
+  * Jos ei toteuteta -> **Valmis**
 
 ## Tukipyynnöt
