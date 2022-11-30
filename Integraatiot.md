@@ -94,7 +94,7 @@
 ## Siili
 * Finna
 * Viddla
-* Siilinjärvi kuntasovellus (Geniem Oy) laajenee lähiaikoina
+* Siilinjärvi kuntasovellus (Geniem Oy)
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
 * Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
