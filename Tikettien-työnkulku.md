@@ -1,40 +1,47 @@
-Tikettien työnkulku menee suunnilleen seuraavasti:
+Tikettien seuranta -näkymässä tiketin elinkaari kulkee aina vasemmalta oikealle. Tiketti voi kuitenkin elinkaarensa aikana palata ketjussa taaksepäin. Pääsäännön mukaan tiketin käsittelyn edistymisen näkee sen siirtymisenä pikkuhiljaa vasemmasta laidasta oikeaan (No status - Valmis).
+
+Tikettien työnkulku menee seuraavasti:
 
 ## Bugit
 
+* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
-* Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjät, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
+* Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjäryhmä, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
 * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
-* Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
-* Kun ongelma on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
-* Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan kommenttien saannin jälkeen
+* Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuuhenkilö muuttaa tiketin -> **Työn alla**
+   * jos tiketti jää odottamaan esimerkiksi kolmannen osapuolen toimenpiteitä, vastuuhenkilö tai tiketin avaaja asettaa tilaksi -> **Odottaa**
+* Kun ongelma on ratkaistu ja se pitää testata, vastuuhenkilö muuttaa tiketin -> **Testattava**
+* Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan kommenttien saannin jälkeen
    * jos vaatii lisää muutoksia, tilaksi takaisin -> **Työn alla** ja kun muutokset on tehty -> **Testattava**
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
 * Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toimivuuden -> **Valmis**
-* Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin avaajalle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
+* Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon vasta esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
 
 ## Kehitysehdotukset
 
-* Kun kehitysehdotus tehdään, laitetaan sille tilaksi -> **Asiantuntijaryhmään**
+* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi -> **Asiantuntijaryhmään**
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan -> **Tehtävä**
+    * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
   * Jos ei toteuteta -> **Valmis**
-  * Jos toteutetaan yhteisössä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin avaajalle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
-Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
+  * Jos toteutetaan yhteisössä tai yhteisössä on toteutus -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
+* Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
-* Kun kehitysehdotus on ratkaistu, tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
+* Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
 * Kun kehitysehdotus on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toiminnan -> **Valmis**
 
 ## Tukipyynnöt
 
-* Kun tukipyyntö tehdään, sille ei laiteta mitään tilaa
+* Kun tukipyyntö avataan, sille ei laiteta mitään tilaa
 * Kehittäjäryhmä/tuotepäällikkö arvioi, onko pyyntö toteutettavissa ja millä aikataululla.
   * Jos tehtävissä ja ei ole tiettyä määräpäivää, vastuutetaan tukipyyntö toiselle viikon päivystäjistä ja laitetaan tilaksi -> **Tehtävä**
   * Jos tehtävässä on tietty määräpäivä, vastuutetaan tiketti kyseisen viikon päivystäjälle ja laitetaan tilaksi -> **Tehtävä**
+  * Jos ei ole tehtävissä, kehittäjäryhmä/tuotepäällikkö kommentoivat tikettiä => **Kommentoitu**
+    * Tiketin avaaja sulkee tiketin => **Valmis**
 * Kun tukipyyntö otetaan työn alle, vastuuhenkilö muuttaa tilaksi -> **Työn alla**
 * Kun tukipyyntö on toteutettu, vastuuhenkilö muuttaa tilan
   * Jos vaatii testausta -> **Testattava**
@@ -42,4 +49,4 @@ Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkil�
 * Tukipyynnön avaaja testaa tai tarkistaa, että haluttu toimenpide on toteutettu pyynnön mukaisesti.
   * Jos kaikki on kunnossa, muuttaa tukipyynnön avaaja tilaksi -> **Valmis**
   * Jos tukipyynnössä on vielä tehtävää, muuttaa tukipyynnön avaaja tilaksi -> **Kommentoitu**
-* Jos tukipyyntö palautuu ratkaisijalle kommentoituna ja pitää tehdä lisää töitä, toistetaan yllä mainittuja vaiheita, kunnes tiketin avaaja hyväksyy lopputuloksen ja muuttaa tukipyynnön tilaksi -> **Valmis**
+* Jos tukipyyntö palautuu vastuuhenkilölle kommentoituna ja pitää tehdä lisää töitä, toistetaan yllä mainittuja vaiheita, kunnes tiketin avaaja hyväksyy lopputuloksen ja muuttaa tukipyynnön tilaksi -> **Valmis**
