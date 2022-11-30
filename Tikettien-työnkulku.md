@@ -11,3 +11,7 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
 * Kun ongelma on ratkaistu ja viety tuotantoon -> **Valmis** (tämän tekee tiketin avaaja)
 * Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin tekijälle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
+
+## Kehitysehdotukset
+
+## Tukipyynnöt
