@@ -3,20 +3,20 @@ Tikettien työnkulku menee suunnilleen seuraavasti:
 ## Bugit
 
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
-* Kun ongelma on todettu toimenpiteitä vaativaksi, mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
-* Kun ongelmaa selvitetään tai siihen on ratkaisu, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
-* Kun ongelma on ratkaistu ja se pitää testata vastuutettu henkilö muuttaa tiketin -> **Testattava**
+* Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjät, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
+* Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin -> **Työn alla**
+* Kun ongelma on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
 * Kun ongelma on ratkaistu ja tiketin avaaja on testannut ratkaisun toimivaksi
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
-* Kun ongelma on ratkaistu ja viety tuotantoon tiketin avaaja muuttaa tiketin -> **Valmis**
+* Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja muuttaa tiketin -> **Valmis**
 * Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja nimetään tiketin tekijälle, joka testaa ongelman versionpäivityksen valmisteluvaiheessa.
 
 ## Kehitysehdotukset
 
 * Kun kehitysehdotus tehdään, laitetaan sille tilaksi -> **Asiantuntijaryhmään**
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
-  * Jos toteutetaan -> **Tehtävä**
-  * Jos ei toteuteta -> **Valmis**
+   ** Jos toteutetaan -> ** Tehtävä**
+   ** Jos ei toteuteta -> **Valmis**
 
 ## Tukipyynnöt
