@@ -27,7 +27,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 ## Kehitysehdotukset
 
 * Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi ⟶ **Asiantuntijaryhmään**
-  * Tiketti saa automaattisesti tunnisteen "encancement".
+  * Tiketti saa automaattisesti tunnisteen "enhancement".
   * Lisää itse seuraavat tiedot Tikettien seurantaan: Kohan osio, Luontipäivä
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan ⟶ **Tehtävä**
