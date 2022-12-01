@@ -2,7 +2,7 @@ Tikettien seuranta -näkymässä tiketin elinkaari kulkee aina vasemmalta oikeal
 
 Tiketin avaaja on aina vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta, kun tiketin käsittelemä asia on ratkaistu.
 
-Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
+Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa ja erityisen painavasta syystä perusmallista voidaan kuitenkin poiketa.
 
 ## Bugit
 
