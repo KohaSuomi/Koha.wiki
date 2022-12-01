@@ -39,7 +39,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin ⟶ **Testattava**
 * Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
    * jos vaatii päivityksen ⟶ **Seuraavaan päivitykseen**
-     * kun päivitys on tehty, vastuuhenkilö muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
+     * kun päivitys on tehty, päivityksen tehnyt päivystäjä muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
 * Kun kehitysehdotus on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toiminnan ⟶ **Suljettu**
 
