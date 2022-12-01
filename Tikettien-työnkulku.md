@@ -40,7 +40,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
    * jos vaatii päivityksen ⟶ **Seuraavaan päivitykseen**
      * kun päivitys on tehty, päivityksen tehnyt päivystäjä muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
-* Tiketin avaaja sulkee **Ratkaisu ehdotettu** -tilaisen tikettinsä varmistettuaan mahdollisesti tehtyjen muutosten toiminnan ⟶ **Suljettu**
+* Tiketin avaaja sulkee tiketin varmistettuaan mahdollisesti tehtyjen muutosten toiminnan ⟶ **Suljettu**
 
 ## Tukipyynnöt
 
