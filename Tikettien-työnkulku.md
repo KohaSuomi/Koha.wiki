@@ -19,7 +19,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 * Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan kommenttien saannin jälkeen
    * jos vaatii lisää muutoksia, tilaksi takaisin ⟶ **Työn alla** ja kun muutokset on tehty ⟶ **Testattava**
    * jos vaatii päivityksen ⟶ **Seuraavaan päivitykseen**
-     * kun päivitys on tehty, vastuuhenkilö muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
+     * kun päivitys on tehty, päivityksen tekijä (päivystäjä) muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
 * Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toimivuuden ⟶ **Suljettu**
 * Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon vasta esim. seuraavassa versionpäivityksessä ⟶ **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen Suljettuteluvaiheessa.
