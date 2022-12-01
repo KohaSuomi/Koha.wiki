@@ -1,6 +1,6 @@
 Tikettien seuranta -näkymässä tiketin elinkaari kulkee aina vasemmalta oikealle. Tiketti voi kuitenkin elinkaarensa aikana palata ketjussa taaksepäin. Pääsäännön mukaan tiketin käsittelyn edistymisen näkee sen siirtymisenä pikkuhiljaa vasemmasta laidasta oikeaan (No status - Suljettu).
 
-**Tiketin avaaja on aina vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta kun tiketin käsittelemä asia on ratkaistu. Kehittäjät tai asiantuntijaryhmä voivat kuitenkin myös sulkea tikettejä, jos niiden toteutttaminen on teknisesti mahdotonta tai asiantuntijaryhmä päättää, ettei kehitysehdotsta toteuteta.**
+**Tiketin avaaja on aina vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta kun tiketin käsittelemä asia on ratkaistu. Kehittäjät tai asiantuntijaryhmä voivat kuitenkin myös sulkea tikettejä, jos niiden toteuttaminen on teknisesti tai aikataulusyistä mahdotonta, tai asiantuntijaryhmä päättää, ettei kehitysehdotusta toteuteta.**
 
 Tikettien työnkulku menee seuraavasti:
 
