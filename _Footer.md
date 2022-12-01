@@ -1,1 +1,0 @@
-Tulossa sama tieto kuvana.
