@@ -4,7 +4,7 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Bugit
 
-* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa, labeliksi laitetaan "bug"
+* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa.
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjäryhmä, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
@@ -15,6 +15,7 @@ Tikettien työnkulku menee seuraavasti:
 * Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan kommenttien saannin jälkeen
    * jos vaatii lisää muutoksia, tilaksi takaisin -> **Työn alla** ja kun muutokset on tehty -> **Testattava**
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
+     * kun päivitys on tehty, vastuuhenkilö muuttaa tiketin tilaksi -> **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
 * Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toimivuuden -> **Suljettu**
 * Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon vasta esim. seuraavassa versionpäivityksessä -> **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
@@ -31,6 +32,7 @@ Tikettien työnkulku menee seuraavasti:
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin -> **Testattava**
 * Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
    * jos vaatii päivityksen -> **Seuraavaan päivitykseen**
+     * kun päivitys on tehty, vastuuhenkilö muuttaa tiketin tilaksi -> **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä -> **Ratkaisu ehdotettu**
 * Kun kehitysehdotus on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toiminnan -> **Suljettu**
 
