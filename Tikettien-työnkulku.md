@@ -5,6 +5,8 @@ Tikettien työnkulku menee seuraavasti:
 ## Bugit
 
 * Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa.
+  * Tiketti saa automaattisesti tunnisteen "bug".
+  * Lisää itse seuraavat tiedot Tikettien seurantaan: Määräaika (mikäli tarpeen), Kohan osio, Luontipäivä, Kimppa (jos koskee vain yhtä kimppaa)
 * Kun ongelmaa on tutkittu ja kommentoitu -> **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin -> **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjäryhmä, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään -> **Tehtävä**
@@ -22,7 +24,9 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Kehitysehdotukset
 
-* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi -> **Asiantuntijaryhmään**, labeliksi "enhancement"
+* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi -> **Asiantuntijaryhmään**
+  * Tiketti saa automaattisesti tunnisteen "encancement".
+  * Lisää itse seuraavat tiedot Tikettien seurantaan: Kohan osio, Luontipäivä
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan -> **Tehtävä**
     * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
@@ -38,7 +42,9 @@ Tikettien työnkulku menee seuraavasti:
 
 ## Tukipyynnöt
 
-* Kun tukipyyntö avataan, sille ei laiteta mitään tilaa, labeliksi laitetaan "help wanted"
+* Kun tukipyyntö avataan, sille ei laiteta mitään tilaa
+  * Tiketti saa automaattisesti tunnisteen "help wanted".
+  * Lisää itse seuraavat tiedot Tikettien seurantaan: Määräaika (mikäli tarpeen), Kohan osio, Luontipäivä, Kimppa (jos koskee vain yhtä kimppaa)
 * Kehittäjäryhmä/tuotepäällikkö arvioi, onko pyyntö toteutettavissa ja millä aikataululla.
   * Jos tehtävissä ja ei ole tiettyä määräpäivää, vastuutetaan tukipyyntö toiselle viikon päivystäjistä ja laitetaan tilaksi -> **Tehtävä**
   * Jos tehtävässä on tietty määräpäivä, vastuutetaan tiketti kyseisen viikon päivystäjälle ja laitetaan tilaksi -> **Tehtävä**
