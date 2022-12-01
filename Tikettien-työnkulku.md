@@ -50,8 +50,8 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 * Kehittäjäryhmä/tuotepäällikkö arvioi, onko pyyntö toteutettavissa ja millä aikataululla.
   * Jos tehtävissä ja ei ole tiettyä määräpäivää, vastuutetaan tukipyyntö toiselle viikon päivystäjistä ja laitetaan tilaksi ⟶ **Tehtävä**
   * Jos tehtävässä on tietty määräpäivä, vastuutetaan tiketti kyseisen viikon päivystäjälle ja laitetaan tilaksi ⟶ **Tehtävä**
-  * Jos ei ole tehtävissä, kehittäjäryhmä/tuotepäällikkö kommentoivat tikettiä => **Kommentoitu**
-    * Tiketin avaaja sulkee tiketin => **Suljettu**
+  * Jos ei ole tehtävissä, kehittäjäryhmä/tuotepäällikkö kommentoivat tikettiä ⟶ **Kommentoitu**
+    * Tiketin avaaja sulkee tiketin ⟶ **Suljettu**
 * Kun tukipyyntö otetaan työn alle, vastuuhenkilö muuttaa tilaksi ⟶ **Työn alla**
 * Kun tukipyyntö on toteutettu, vastuuhenkilö muuttaa tilan
   * Jos vaatii testausta ⟶ **Testattava**
