@@ -2,7 +2,7 @@ Tikettien seuranta -näkymässä tiketin elinkaari kulkee aina vasemmalta oikeal
 
 Tiketin avaaja on vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta, kun tiketin käsittelemä asia on ratkaistu. Kehittäjät tai asiantuntijaryhmä voivat kuitenkin myös sulkea tikettejä, jos niiden toteuttaminen on teknisesti tai aikataulusyistä mahdotonta, tai asiantuntijaryhmä päättää, ettei kehitysehdotusta toteuteta.
 
-Tikettien työnkulku menee seuraavasti:
+Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 
 ## Bugit
 
