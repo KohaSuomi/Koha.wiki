@@ -1,6 +1,6 @@
 Tikettien seuranta -näkymässä tiketin elinkaari kulkee aina vasemmalta oikealle. Tiketti voi kuitenkin elinkaarensa aikana palata ketjussa taaksepäin. Pääsäännön mukaan tiketin käsittelyn edistymisen näkee sen siirtymisenä pikkuhiljaa vasemmasta laidasta oikeaan (No status - Suljettu).
 
-Tiketin avaaja on vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta, kun tiketin käsittelemä asia on ratkaistu. Asiantuntijaryhmä sulkee kuitenkin suoraan kehitysehdotus-tiketit, jos kehitysehdotusta ei toteuteta.
+Tiketin avaaja on aina vastuussa tiketin etenemisen seuraamisesta ja kommentoinnista tarvittaessa + tiketin sulkemisesta, kun tiketin käsittelemä asia on ratkaistu.
 
 Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 
@@ -32,7 +32,8 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla.
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan ⟶ **Tehtävä**
     * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
-  * Jos ei toteuteta ⟶ **Suljettu**
+  * Jos ei toteuteta ⟶ **Ratkaisu ehdotettu**
+    * Tiketin avaaja sulkee tiketin ⟶ **Suljettu**
   * Jos toteutetaan yhteisössä tai yhteisössä on toteutus ⟶ **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
 * Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin ⟶ **Työn alla**
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin ⟶ **Testattava**
