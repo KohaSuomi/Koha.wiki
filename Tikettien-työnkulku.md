@@ -35,9 +35,9 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
   * Jos ei toteuteta ⟶ **Ratkaisu ehdotettu**
     * Tiketin avaaja sulkee tiketin ⟶ **Suljettu**
   * Jos toteutetaan yhteisössä tai yhteisössä on toteutus ⟶ **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
-* Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuutettu henkilö muuttaa tiketin ⟶ **Työn alla**
-* Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuutettu henkilö muuttaa tiketin ⟶ **Testattava**
-* Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuutettu henkilö muuttaa tiketin tilan
+* Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuuhenkilö muuttaa tiketin ⟶ **Työn alla**
+* Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuuhenkilö muuttaa tiketin ⟶ **Testattava**
+* Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan
    * jos vaatii päivityksen ⟶ **Seuraavaan päivitykseen**
      * kun päivitys on tehty, päivityksen tehnyt päivystäjä muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
