@@ -37,3 +37,11 @@ Me emme suosittele tekemään sähkökatkostestiä käytännössä todellisella 
 
 Sähkökatkos/sähkökatkosharjoitus lisää aina laitehajoamis/Windows-ongelma -riskiä ja pahimmassa tapauksessa se tuo kirjastolle turhia lisäkuluja, kun joudutaan tulemaan paikanpäälle korjaamaan, jos käy niin huono tuuri.
 
+## LYNGSOE 
+
+Ohjaukset on toteutettu niin, että jos sähköt katkeavat tai omatoimijärjestelmän ohjausyksikkö muusta syystä sammuu tai vikaantuu, menevät ovet lukkoon.  
+
+Tietokoneille, jollainen on myös automaateissa ja kirjakaapeissa, ei sähköjen katkaiseminen tietokoneen käynnissä ollessa tee hyvää. Yleensä siitä ei aiheudu ongelmia, mutta riippuen siitä, mitä tietokone on sähkökatkon tapahtuessa tekemässä, saattaa käyttöjärjestelmä tai Lyngsoe Systemsin ohjelmistojen käyttämä tietokanta vioittua. Sähkökatkon päätyttyä automaatit ja omatoimikirjastojen ohjausyksiköt käynnistyvät automaattisesti, jos käyttöjärjestelmä on edelleen kunnossa. Tämän jälkeen käynnistyvät myöskin Lyngsoe Systemsin ohjelmistot, jos tietokanta/kannat ovat edelleen ehjät. 
+
+Joissain kirjastoissa on hankittu UPS-laitteita turvaksi sähkökatkojen ja ukkosen varalta. Ne on tavallisesti toimittanut kirjaston tai kaupungin ICT-osasto tai ICT-yhteistyökumppani 
+
