@@ -37,7 +37,7 @@ Me emme suosittele tekemään sähkökatkostestiä käytännössä todellisella 
 
 Sähkökatkos/sähkökatkosharjoitus lisää aina laitehajoamis/Windows-ongelma -riskiä ja pahimmassa tapauksessa se tuo kirjastolle turhia lisäkuluja, kun joudutaan tulemaan paikanpäälle korjaamaan, jos käy niin huono tuuri.
 
-## LYNGSOE 
+## LYNGSOE SYSTEMS
 
 Ohjaukset on toteutettu niin, että jos sähköt katkeavat tai omatoimijärjestelmän ohjausyksikkö muusta syystä sammuu tai vikaantuu, menevät ovet lukkoon.  
 
