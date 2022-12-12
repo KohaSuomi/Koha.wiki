@@ -30,6 +30,10 @@
 * Kirjastopalvelun verkkokauppa - EDItX
 * tekstiviestit: ArenaInteractive oy
 * e-kirjeet: PostiMessaging oy
+* Hankintaportaali
+* Kirjavälityksen verkkokauppa
+* PressReader
+
 ## Lappi
 * Finna
 * Ceepos
