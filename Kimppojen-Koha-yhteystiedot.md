@@ -11,7 +11,7 @@
 | Lari Strand | Järjestelmäkehittäjä | Joensuu | lari(.)strand(ät)koha-suomi(.)fi | 040 017 4010 | |
 | Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | | |
 
-## Kimppojen pääkäyttäjät ja tekinen henkilöstö
+## Kimppojen pääkäyttäjät ja tekninen henkilöstö
 
 | Nimi | Kimppa | Sähköpostiosoite | Puhelinnumero | Muuta |
 |---|---|---|---|---|
