@@ -1,6 +1,6 @@
 ## Koha-Suomen henkilöstö
 
-| Nimi | Rooli | Sijainti | Sähköpostiosoite | Puhelinnumero | Muuta |
+| Nimi | Tehtävä | Sijainti | Sähköpostiosoite | Puhelinnumero | Muuta |
 | --- | --- | --- | --- | --- | --- |
 | Ari Mäkiranta | Toimitusjohtaja | Joensuu    | ari(.)makiranta(ät)koha-suomi(.)fi | 050 330 3927 | |
 | Anneli Österman | Järjestelmäsuunnittelija | Oulu | anneli(.)osterman(ät)koha-suomi(.)fi | 0400 174 353 |  |
