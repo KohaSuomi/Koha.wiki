@@ -41,8 +41,8 @@
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
 | Calle Lindroos | Helle | calle(.)lindroos(ät)sipoo(.)fi | 040 637 2217 | loma 3.1. - 9.1.2022, 13.6. - 10.7.2022 |
 | Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
-| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | |
-| Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
+| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | loma 27.-29.12.2022 |
+| Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |loma 27.12.2022 |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | loma 27.6.-3.7.2022, 1.-28.8.2022|
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | loma 20.6.-3.7. ja 18.7.-7.8.2022 |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(at)turku(.)fi | 044 907 2824 | loma 6.7.-1.8.2022 |
