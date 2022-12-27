@@ -24,7 +24,6 @@
 | Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | |
 | Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.9., 26.9.-2.10., 19.12. -  |
 | Tiina Pietikäinen | Lumme | tiina(.)pietikainen(ät)varkaus(.)fi | 044 743 6209 | Loma 11.7.-7.8.2022 |
-| Sari Järn | Lumme | sari(.)jarn(ät)joroinen(.)fi | 040 573 4400 | virkavapaalla 1.1.2021-31.12.22|
 | Timo Pesonen | Lumme | timo(.)pesonen(ät)rantasalmi(.)fi | 050 565 8129 | (Sari Järnin sijaisena) loma 1.8.-28.8.2022 |
 | Marjo Levänen | Lumme | marjo(.)levanen(ät)savonlinna(.)fi | 044 417 4417 | äitiyslomalla 4.10.2021 alkaen | 
 | Tenho Volanen| Lumme | tenho(.)volanen(ät)sivistys(.)mikkeli(.)fi | 050 314 5852 | Loma 27.6.-24.7.2022|
