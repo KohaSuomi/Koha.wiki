@@ -26,14 +26,15 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
 
 ## Kehitysehdotukset
 
-* Kun kehitysehdotus avataan, tiketin avaja asettaa sille tilaksi ⟶ **Asiantuntijaryhmään**
-  * Tiketti saa automaattisesti tunnisteen "enhancement".
+* Kun kehitysehdotus avataan, tiketin avaaja asettaa sille tilaksi ⟶ **Asiantuntijaryhmään**
+  * Tiketti saa automaattisesti tunnisteen "local enhancement".
   * Lisää itse seuraavat tiedot Tikettien seurantaan: Kohan osio, Luontipäivä
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan ⟶ **Tehtävä**
     * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
   * Jos ei toteuteta ⟶ **Ratkaisu ehdotettu**
-  * Jos toteutetaan yhteisössä tai yhteisössä on toteutus ⟶ **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
+  * Jos toteutetaan yhteisössä tai yhteisössä on toteutus ⟶ labeliksi vaihdetaan **community enhacement** ja statukseksi **Odottaa**
+    * Tiketin avaaja tekee tiketistä bugin yhteisön bugzillaan?
 * Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuuhenkilö muuttaa tiketin ⟶ **Työn alla**
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuuhenkilö muuttaa tiketin ⟶ **Testattava**
 * Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan
