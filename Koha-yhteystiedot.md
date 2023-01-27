@@ -42,7 +42,7 @@
 | Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | loma 27.-29.12.2022 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |loma 27.12.2022 |
-| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | |
+| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | loma 30.1.-5.2.2023 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(at)turku(.)fi | 044 907 2824 | |
 | Mikko Liimatainen | Vaski | mikko.liimatainen(at)turku(.)fi | 040 650 1046 | |
