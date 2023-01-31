@@ -44,6 +44,9 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
 * Tiketin avaaja sulkee tiketin varmistettuaan mahdollisesti tehtyjen muutosten toiminnan ⟶ **Suljettu**
 
+[Koha-Suomi: Kehitysehdotus-tiketin työnkulku.pdf](https://github.com/KohaSuomi/Koha/files/10546008/Koha-Suomi.Kehitysehdotus-tiketin.tyonkulku.pdf)
+[Lehden nimi ja callnumber.ods](https://github.com/KohaSuomi/Koha/files/10546009/Lehden.nimi.ja.callnumber.ods)
+
 ## Tukipyynnöt
 
 * Kun tukipyyntö avataan, sille ei laiteta mitään tilaa
