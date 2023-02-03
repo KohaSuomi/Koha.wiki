@@ -18,7 +18,20 @@
 * Lainaus- ja palautusautomaatit sekä ovikoneet
 * Tekstiviestit: Telia
 ## Kirkes
-* Finna
+*Ebooking
+*Emagz-etäkäyttö
+*Epress
+*Finna
+*Kirjastopalvelun verkkokauppa
+*Kirjavälityksen verkkokauppa
+*Medici-TV
+*Naxos Jazz
+*Naxos Music Library
+*Naxos Music World
+*Naxos Video
+*Rockway
+*Suomi.fi
+*Viddla
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
