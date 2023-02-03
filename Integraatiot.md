@@ -18,33 +18,20 @@
 * Lainaus- ja palautusautomaatit sekä ovikoneet
 * Tekstiviestit: Telia
 ## Kirkes
-*Ebooking
-
-*Emagz-etäkäyttö
-
-*Epress
-
-*Finna
-
-*Kirjastopalvelun verkkokauppa
-
-*Kirjavälityksen verkkokauppa
-
-*Medici-TV
-
-*Naxos Jazz
-
-*Naxos Music Library
-
-*Naxos Music World
-
-*Naxos Video
-
-*Rockway
-
-*Suomi.fi
-
-*Viddla
+* Ebooking
+* Emagz-etäkäyttö
+* Epress
+* Finna
+* Kirjastopalvelun verkkokauppa
+* Kirjavälityksen verkkokauppa
+* Medici-TV
+* Naxos Music Library
+* Naxos Music Library Jazz
+* Naxos Music Library World
+* Naxos Video Library
+* Rockway
+* Suomi.fi
+* Viddla
 
 ## Kyyti
 * Finna
