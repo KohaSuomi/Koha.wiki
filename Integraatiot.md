@@ -97,7 +97,6 @@
 * Rockway - Finna API
 * Naxos Music Library - korttisarja
 * Medici.tv - Finna API
-* Kirjastokino - REST
 * Viddla - REST/borrower/status
 * eBooking - SIPoHTTPS
 * Hankintaportaali - EDItX
