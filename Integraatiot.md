@@ -36,7 +36,6 @@
 ## Kyyti
 * Finna
 * Varaamo (Metatavu) borrower/status
-* Sähköinen kirjastokortti (Punosmobile) borrower/status
 * Ellibs
 * Kirjastokino
 * EMagz-etäkäyttö
@@ -47,6 +46,8 @@
 * Hankintaportaali
 * Kirjavälityksen verkkokauppa
 * PressReader
+* Sähköinen kirjastokortti Haminan kaupunkisovelluksessa (Geniem oy)
+* Sähköinen kirjastokortti Kouvolan kaupunkisovelluksessa (Punosmobile): borrower/status
 
 ## Lappi
 * Finna
