@@ -104,7 +104,7 @@
 * Kirjavälityksen verkkokauppa - EDItX
 * Ceepos - REST
 * Hublet - borrower/status
-* WebKake - oauth?
+* WebKake - oauth/REST
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * LINK Mobility - tekstiviestit
 
