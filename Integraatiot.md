@@ -121,7 +121,7 @@
 * Lainaus- ja palautusautomaatit SIP2
 * Hankintaportaali EDItX
 * Tekstiviestit LINK Mobility
-* Sähköpostit Tiera
+* Sähköpostit Bittiguru
 * Kirjeet tulostetaan itse
 
 ## Vaara
@@ -142,7 +142,7 @@
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * Toveri-ovikoneet - API
 * Tekstiviestit - LinkMobility
-* Sähköposti - Meita
+* Sähköposti - Bittiguru
 * Suomi.fi 
 * Kirjeet - Ropo Capital (e-kirjeet)
 
