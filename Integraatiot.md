@@ -17,6 +17,7 @@
 * WebKake 
 * Lainaus- ja palautusautomaatit sekä ovikoneet
 * Tekstiviestit: Telia
+
 ## Kirkes
 * Ebooking
 * Emagz-etäkäyttö
@@ -32,6 +33,7 @@
 * Rockway
 * Suomi.fi
 * Viddla
+* Tekstiviestit: 
 
 ## Kyyti
 * Finna
@@ -72,6 +74,7 @@
 * Tekstiviestit Link Mobility
 * eKirjeet Posti messaging iPost
 * Sähköpostit Bittiguru
+
 ## Lumme
 * Finna
 * Ellibs
@@ -85,6 +88,7 @@
 * Hankintaportaali
 * Kirjastopalvelun verkkokauppa
 * Kirjavälityksen verkkokauppa
+* Tekstiviestit: Link Mobility
 
 ## OUTI
 * Finna - REST
