@@ -33,7 +33,7 @@
 * Rockway
 * Suomi.fi
 * Viddla
-* Tekstiviestit: 
+* Tekstiviestit: Telia
 
 ## Kyyti
 * Finna
