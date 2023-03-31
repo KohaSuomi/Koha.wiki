@@ -156,6 +156,7 @@
 * Finna - REST (kirjautuneen käyttäjän toiminnot ja saatavuustiedot), OAI-PMH (haravointi)
 * Hankintaportaali - EDItX
 * Hublet - REST borrowers/status
+* Kirjastokorttitulostus (Canon) - REST
 * Kirjaväylä (Kirjavälityksen verkkokauppa) - EDItX
 * Optima Locker - REST borrowers/status
 * OverDrive - Finna API
