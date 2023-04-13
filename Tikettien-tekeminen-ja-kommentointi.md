@@ -1,4 +1,4 @@
-## 5. Tiketin teko-ohje
+## 1. Tiketin teko-ohje
 
 Tiketit tehdään Koha-Suomen Koha-repositorioon [Issues-välilehdellä](https://github.com/KohaSuomi/Koha/issues) New issue -kohdasta. Valitse onko kyseessä tukipyyntö, virheilmoitus vai kehitysehdotus.
 
