@@ -21,7 +21,7 @@ Nyrkkisääntönä tiketin kirjoittamiseen ja kommentointiin:
 * Mitä kuitenkin tapahtui?
 * Korjausehdotus, jos sinulla on sellainen.
 
-### 1.2 Tietoturva
+## 1.2 Tietoturva
 
 Koska kirjastoissa käsitellään asiakkaiden henkilötietoja, on _hyvin tärkeää_, että niitä ei laiteta julkisesti esille. Jos otat kuvakaappauksia, huolehdi ettei niissä näy asiakkaiden henkilötietoja joko rajaamalla ne mahdollisuuksien mukaan kuvan ulkopuolelle tai peittämällä tiedot kuvankäsittelyohjelman avulla. Myöskin erilaisia liitteitä koskee sama sääntö. Tietoturvallisia tapoja viitata asiakkaaseen on esimerkiksi borrowernumber tai linkki asiakastietoon.
 
