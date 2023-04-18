@@ -1,3 +1,5 @@
+Tämä dokumentti on työn alla ja sisältää arvauksia! Kaikkien integraatioiden toteutuksesta ei tällä hetkellä ole tarkaa tietoa ja asia vaatii lisäselvityksiä.
+
 ## Helle
 
 * Biblio - ?
