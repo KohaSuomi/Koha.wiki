@@ -36,7 +36,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 
-##Kirkes
+## Kirkes
 
 * Ebooking - ?
 * Epress - ? 
