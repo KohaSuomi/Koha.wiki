@@ -94,7 +94,7 @@ __Hankinta__
 
 __Asiakasviestintä__
 
-* Kirjeet - KSMessaging iPost/EPL, PostiMessaging oy
+* Kirjeet - KSMessaging iPost/EPL, Posti Messaging / Print-plugin, ei integraatiota
 * Tekstiviestit - ArenaInteractive oy
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
