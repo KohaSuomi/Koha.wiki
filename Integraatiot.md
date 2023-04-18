@@ -85,8 +85,8 @@ __Koha-API__
 * Haminan kaupunkisovellus (Geniem oy) - Koha-API ?
 * Kirjastokino - Koha-API borrowers/status
 * Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrower/status
-* Varaamo - Koha-API borrower/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+* Varaamo - Koha-API borrower/status
 
 __Hankinta__
 
@@ -151,6 +151,7 @@ __Koha-API__
 * Ellibs - Koha-API borrowers/status
 * eMagz - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Rockway - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
 
