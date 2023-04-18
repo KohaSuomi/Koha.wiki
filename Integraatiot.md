@@ -2,7 +2,7 @@
 
 * Biblio - ?
 
-### Koha-API
+__Koha-API__
 
 * eBooking - Koha-API sipmessages
 * Ellibs - Koha-API borrowers/status
@@ -13,35 +13,35 @@
 * Viddla - Koha-API borrowers/status
 * WebKake - Koha-API
 
-### Finna-API
+__Finna-API__
 
 * Medici.tv - Finna-API
 * PressReader - Finna API
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX 
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Kirjeet - Print plugin, ei integraatiota
 * Sähköpostit - Postfix relay, palvelukanava.fi
 * Tekstiviestit - Telia
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 
-## Kirkes
+__Kirkes__
 
 * Ebooking - ?
 * Epress - ? 
 
-### Koha-API
+__Koha-API__
 
 * Emagz - Koha API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
@@ -49,22 +49,22 @@
 * Viddla - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 
-### Finna-API
+__Finna-API__
 
 * Medici-TV - Finna-API
 
-### Hankinta
+__Hankinta__
 
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Kirjeet (Suomi.fi) - KSMessaging, iPostPDF
 * Sähköpostit - Postfix relay, palvelukanava.fi
 * Tekstiviestit - Telia
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
@@ -75,7 +75,7 @@
 
 * PressReader - ?
 
-### Koha-API
+__Koha-API__
 
 * Ellibs - Koha-API borrowers/status
 * EMagz - Koha-API borrowers/status
@@ -86,13 +86,13 @@
 * Varaamo - Koha-API borrower/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 
-### Hankinta
+__Hankinta__
 
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa EDItX
 * Hankintaportaali EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Kirjeet - KSMessaging iPost/EPL, PostiMessaging oy
 * Tekstiviestit - ArenaInteractive oy
@@ -105,7 +105,7 @@
 * PressReader - ?
 * ePress - ?
 
-### Koha-API
+__Koha-API__
 
 * Ceepos - Koha-API 
 * eMagz - Koha-API borrowers/status
@@ -118,23 +118,23 @@
 * Varaamo - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
 
-### Finna-API
+__Finna-API__
 
 * Medici.tv - Finna-API
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Tekstiviestit - Link Mobility
 * Kirjeet - KSMessaging iPostEPL, Posti messaging
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
@@ -144,7 +144,7 @@
 * eBooking - ?
 * Red Fox-sanakirjapalvelu -?
 
-### Koha-API
+__Koha-API__
 
 * Ellibs - Koha-API borrowers/status
 * eMagz - Koha-API borrowers/status
@@ -152,25 +152,25 @@
 * Rockway - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Kirjeet - KSMessaging iPostPDF, Posti messaging
 * Tekstiviestit - Link Mobility
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
 ## OUTI
 
-### Koha-API
+__Koha-API__
 
 * Ceepos - Koha-API
 * eBooking - Koha-API sipmessages
@@ -182,7 +182,7 @@
 * Varaamo - Koha-API borrower/status
 * WebKake - Koha-API
 
-### Finna-API
+__Finna-API__
 
 * Ellibs - Finna API
 * Medici.tv - Finna API
@@ -191,23 +191,25 @@
 * Rockway - Finna API
 * ePress - IP-tunnistautuminen/Finna redirect?
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Kirjeet - KSMessaging iPostEPL, Posti messaging
 * Tekstiviestit - Link Mobility
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
 ## Siili
+
+__Koha-API__
 
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Ellibs - korttiavaruus, ei integraatiota
@@ -215,11 +217,11 @@
 * Lainaus- ja palautusautomaatit - Koha-API sipmessages
 * Viddla - Koha-API borrowers/status
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Sähköpostit - Postfix relay, palvelukanava.fi
 * Tekstiviestit - LINK Mobility
@@ -227,7 +229,7 @@
 
 ## Vaara
 
-### Koha-API
+__Koha-API__
 
 * Ceepos - Koha-API
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
@@ -238,25 +240,25 @@
 * Toveri-ovikoneet - Koha-API sstatus, Toveri-plugin
 * WebKake - Koha-API
 
-### Finna-API
+__Finna-API__
 
 * PressReader - Finna API
 * Rockway-musiikkikoulu - Finna API
 
-### Hankinta
+__Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Tekstiviestit - LinkMobility
 * Sähköposti - Postfix relay, palvelukanava.fi
 * Suomi.fi - KSMessaging/iPostPDF
 * Kirjeet - KSMessaging/iPostEPL, Ropo Capital
 
-### Muut (ei integraatiota)
+__Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
@@ -264,7 +266,7 @@
 
 ## Vaski
 
-### Koha-API
+__Koha-API__
 
 * eMagz - Koha-API borrowers/status
 * E-booking - Koha-API borrowers/status
@@ -275,7 +277,7 @@
 * Optima Locker - Koha-API borrowers/status
 * Tunnistamo - Koha-API oauth, patrons/*
 
-### Finna-API
+__Finna-API__
 
 * Ellibs - Finna-API
 * OverDrive - Finna-API
@@ -283,18 +285,18 @@
 * Promentor - Finna-API
 * Rockway - Finna-API
 
-### Hankinta
+__Hankinta__
 
 * Kirjastopalvelun verkkokauppa (Aarre) - EDItX
 * Kirjavälityksen verkkokauppa (Kirjaväylä) - EDItX
 * Hankintaportaali - EDItX
 
-### Asiakasviestintä
+__Asiakasviestintä__
 
 * Tekstiviestit - DNA
 * Sähköposti - Postfix relay, palvelukanava.fi
 * Kirjeet - KSMessaging iPostEPL, Posti Messaging
 
-### Laskutus
+__Laskutus__
 
 * Sarastia ja Svea-perintä - Finvoice3
