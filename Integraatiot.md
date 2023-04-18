@@ -1,5 +1,5 @@
 ## Helle
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Biblio
 * Ellibs
 * PressReader
@@ -22,7 +22,7 @@
 * Ebooking
 * Emagz-etäkäyttö
 * Epress
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Kirjastopalvelun verkkokauppa
 * Kirjavälityksen verkkokauppa
 * Medici-TV
@@ -36,7 +36,7 @@
 * Tekstiviestit: Telia
 
 ## Kyyti
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Varaamo (Metatavu) borrower/status
 * Ellibs
 * Kirjastokino
@@ -52,7 +52,7 @@
 * Sähköinen kirjastokortti Kouvolan kaupunkisovelluksessa (Punosmobile): borrower/status
 
 ## Lappi
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Ceepos
 * Lainaus- ja palautusautomaatit sekä ovikoneet - SIP2
 * WebKake
@@ -76,7 +76,7 @@
 * Sähköpostit Bittiguru
 
 ## Lumme
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Ellibs
 * PressReader
 * Viddla
@@ -91,7 +91,7 @@
 * Tekstiviestit: Link Mobility
 
 ## OUTI
-* Finna - REST
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Varaamo - borrower/status
 * Ellibs - Finna API
 * OverDrive - Finna API
@@ -114,7 +114,7 @@
 
 
 ## Siili
-* Finna
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Viddla
 * Siilinjärvi kuntasovellus (Geniem Oy)
 * Ellibs ainakin toistaiseksi pelkällä korttiavaruudella
@@ -125,7 +125,7 @@
 * Kirjeet tulostetaan itse
 
 ## Vaara
-* Finna - REST
+* Finna (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Ellibs borrower/status
 * PressReader - Finna API
 * eMagz - borrower/status
@@ -153,7 +153,7 @@
 * E-booking - REST borrowers/status
 * Ellibs - Finna API
 * eMagz remote - REST borrowers/status
-* Finna - REST (kirjautuneen käyttäjän toiminnot ja saatavuustiedot), OAI-PMH (haravointi)
+* Finna - (Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH)
 * Hankintaportaali - EDItX
 * Hublet - REST borrowers/status
 * Kirjastokorttitulostus (Canon) - REST
