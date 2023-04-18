@@ -100,7 +100,6 @@ __Asiakasviestintä__
 
 ## Lappi
 
-* WebKake - ?
 * OverDrive - ?
 * PressReader - ?
 * ePress - ?
@@ -117,6 +116,7 @@ __Koha-API__
 * Rockway - Koha-API borrowers/status
 * Varaamo - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
+* WebKake - Koha-API
 
 __Finna-API__
 
