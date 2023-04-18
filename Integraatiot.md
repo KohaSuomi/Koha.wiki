@@ -1,119 +1,165 @@
 ## Helle
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Biblio
+
 * Ellibs - Koha-API borrowers/status
-* PressReader
+* Hublet - Koha-API borrowers/status
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages / IPSEC SIP2
 * Kirjastokino - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
+
+* Biblio - ?
+* eBooking - ?
+* WebKake - ?
+
 * Medici.tv - Finna-API
-* Naxos Music Library - korttiavaruus, ei integraatiota
-* Naxos Music Library Jazz - korttiavaruus, ei integraatiota
-* Naxos Music Library World - korttiavaruus, ei integraatiota
-* eBooking
-* Hublet - Koha-API borrowers/status
+* PressReader - Finna API
+
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX 
 * Kirjavälityksen verkkokauppa - EDItX
-* WebKake
-* Tekstiviestit: Telia
-* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages / IPSEC SIP2
+
+* Kirjeet - Print plugin, ei integraatiota
+* Sähköpostit - Postfix relay, palvelukanava.fi
+* Tekstiviestit - Telia
+
+* Naxos Music Library - korttiavaruus, ei integraatiota
+* Naxos Music Library Jazz - korttiavaruus, ei integraatiota
+* Naxos Music Library World - korttiavaruus, ei integraatiota
 
 ## Kirkes
-* Ebooking
-* Emagz - Koha API borrowers/status
-* Epress
+
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+
+* Ebooking - ?
+* Epress - ? 
+
+* Emagz - Koha API borrowers/status
+* Rockway - Koha-API borrowers/status
+* Viddla - Koha-API borrowers/status
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+
+* Medici-TV - Finna-API
+
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Medici-TV - Finna-API
+
+* Kirjeet (Suomi.fi) - KSMessaging, iPostPDF
+* Sähköpostit - Postfix relay, palvelukanava.fi
+* Tekstiviestit - Telia
+
 * Naxos Music Library - korttiavaruus, ei integraatiota
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 * Naxos Video Library - korttiavaruus, ei integraatiota
-* Rockway - Koha-API borrowers/status
-* Suomi.fi - KSMessaging
-* Viddla - Koha-API borrowers/status
-* Tekstiviestit - Telia
-* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 
 ## Kyyti
+
 * Finna Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Varaamo - Koha-API borrower/status
+
 * Ellibs - Koha-API borrowers/status
-* Kirjastokino - Koha-API borrowers/status
 * EMagz - Koha-API borrowers/status
+* Haminan kaupunkisovellus (Geniem oy) - Koha-API ?
+* Kirjastokino - Koha-API borrowers/status
+* Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrower/status
+* Varaamo - Koha-API borrower/status
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+
+* PressReader - ?
+
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa EDItX
 * Hankintaportaali EDItX
-* Tekstiviestit: ArenaInteractive oy
-* E-kirjeet: KSMessaging iPost/EPL, PostiMessaging oy
-* PressReader
-* Sähköinen kirjastokortti Haminan kaupunkisovelluksessa (Geniem oy)
-* Sähköinen kirjastokortti Kouvolan kaupunkisovelluksessa (Punosmobile) - Koha-API borrower/status
-* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+
+* Kirjeet - KSMessaging iPost/EPL, PostiMessaging oy
+* Tekstiviestit - ArenaInteractive oy
+* Sähköpostit - Postfix relay, palvelukanava.fi
 
 ## Lappi
+
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+
 * Ceepos - Koha-API 
-* WebKake
-* Varaamo - Koha-API borrowers/status
+* Hublet - Koha-API borrowers/status
 * Ellibs - Koha-API borrowers/status
-* OverDrive
 * eMagz - Koha-API borrowers/status
-* PressReader
-* ePress
-* Rockway - Koha-API borrowers/status
-* Naxos Music Library - korttiavaruus, ei integraatiota
-* Medici.tv - Finna-API
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Kirjastokino - Koha-API borrowers/status
+* Rockway - Koha-API borrowers/status
+* Varaamo - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
+
+* WebKake - ?
+* OverDrive - ?
+* PressReader - ?
+* ePress - ?
+
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Hublet - Koha-API borrowers/status
+
+* Medici.tv - Finna-API
+
 * Tekstiviestit - Link Mobility
-* eKirjeet - KSMessaging iPostEPL, Posti messaging
+* Kirjeet - KSMessaging iPostEPL, Posti messaging
 * Sähköpostit - Postfix relay, palvelukanava.fi
-* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+
+* Naxos Music Library - korttiavaruus, ei integraatiota
 
 ## Lumme
+
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+
 * Ellibs - Koha-API borrowers/status
-* PressReader
-* Viddla - Koha-API borrowers/status
-* Naxos Music Library - korttiavaruus, ei integraatiota
-* eBooking
-* Red Fox-sanakirjapalvelu
-* Rockway - Koha-API borrowers/status
 * EMagz - Koha-API borrowers/status
+* Rockway - Koha-API borrowers/status
+* Viddla - Koha-API borrowers/status
+
+* PressReader - ?
+* eBooking - ?
+* Red Fox-sanakirjapalvelu -?
+
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Tekstiviestit: Link Mobility
+
+* Kirjeet - KSMessaging iPostPDF, Posti messaging
+* Tekstiviestit - Link Mobility
+* Sähköpostit - Postfix relay, palvelukanava.fi
+
+* Naxos Music Library - korttiavaruus, ei integraatiota
 
 ## OUTI
+
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+
+* Ceepos - Koha-API
+* eBooking - Koha-API sipmessages
+* eMagz - Koha-API borrower/status
+* Hublet - Koha-API borrower/status
+* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+* Viddla - Koha-API borrower/status
 * Varaamo - Koha-API borrower/status
+* WebKake - Koha-API
+
 * Ellibs - Finna API
+* Medici.tv - Finna API
 * OverDrive - Finna API
 * PressReader - Finna API
-* ePress - IP-tunnistautuminen/Finna redirect?
-* eMagz - Koha-API borrower/status
 * Rockway - Finna API
-* Naxos Music Library - korttiavaruus, ei integraatiota
-* Medici.tv - Finna API
-* Viddla - Koha-API borrower/status
-* eBooking - Koha-API sipmessages
+* ePress - IP-tunnistautuminen/Finna redirect?
+
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Ceepos - Koha-API
-* Hublet - Koha-API borrower/status
-* WebKake - Koha-API
+
+* Kirjeet - KSMessaging iPostEPL, Posti messaging
 * Tekstiviestit - Link Mobility
-* Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+* Sähköpostit - Postfix relay, palvelukanava.fi
+
+* Naxos Music Library - korttiavaruus, ei integraatiota
 
 ## Siili
+
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Viddla - Koha-API borrowers/status
 * Siilinjärvi kuntasovellus (Geniem Oy) - Koha-API
@@ -148,21 +194,26 @@
 
 ## Vaski
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Kirjastopalvelun verkkokauppa (Aarre) - EDItX
-* Tekstiviestit - DNA
-* E-booking - Koha-API borrowers/status
-* Ellibs - Finna API
+
 * eMagz - Koha-API borrowers/status
-* Hankintaportaali - EDItX
 * Hublet - Koha-API borrowers/status
-* Kirjastokorttitulostus - Koha-API, Canon
-* Kirjavälityksen verkkokauppa (Kirjaväylä) - EDItX
 * Optima Locker - Koha-API borrowers/status
+* E-booking - Koha-API borrowers/status
+* Kirjastokorttitulostus - Koha-API, Canon
+* Tunnistamo - Koha-API 
+
+* Kirjastopalvelun verkkokauppa (Aarre) - EDItX
+* Kirjavälityksen verkkokauppa (Kirjaväylä) - EDItX
+* Hankintaportaali - EDItX
+
+* Ellibs - Finna API
 * OverDrive - Finna API
-* eKirjeet - KSMessaging iPostEPL, Posti Messaging
 * PressReader - Finna API
 * Promentor - Finna API
 * Rockway - Finna API
+
+* Tekstiviestit - DNA
+* eKirjeet - KSMessaging iPostEPL, Posti Messaging
+
 * Sarastia ja Svea-perintä (Finvoice-laskut)
-* Tunnistamo - Koha-API 
-* Automaatit ja ovikoneet - Koha API sipmessages, IPSEC/SIP2
+* Lainaus- ja palautusautomaatit ja ovikoneet - Koha API sipmessages, IPSEC/SIP2
