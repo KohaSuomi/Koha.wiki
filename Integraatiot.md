@@ -1,4 +1,4 @@
-Tämä dokumentti on työn alla ja sisältää arvauksia! Kaikkien integraatioiden toteutuksesta ei tällä hetkellä ole tarkaa tietoa ja asia vaatii lisäselvityksiä.
+Tässä dokumentissa on listattuna Koha-kimppojen järjestelmäintegraatiot kimpoittain. Dokumentti on työn alla ja sisältää arvauksia! Kaikkien integraatioiden toteutuksesta ei tällä hetkellä ole tarkaa tietoa ja asia vaatii lisäselvityksiä. Dokumentin lopussa on käytöstä poistuvien laitteiden tai palveluiden käyttämien rajapintojen sulkemiseen liittyvä ohje.
 
 ## Helle
 
@@ -303,3 +303,13 @@ __Asiakasviestintä__
 __Laskutus__
 
 * Sarastia ja Svea-perintä - Finvoice3
+
+### Rajapintojen sulkupyynnöt
+
+Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöstä. Alapuolella tällaisten tapausten varalle toimintaohjeet.
+
+- Jos integraatioon käytetään borrowers/status rajapintaa, on sulkeminen aina palveluntarjoajan homma. Kohan päästä palvelun tai laitteen poistaminen käytöstä ei aiheuta toimenpiteitä.
+- Jos integraatioon käytetään oauthia + patrons/* (tai muita) endpointteja, niin sulkeminen voidaan tehdä perumalla palveluun tai laitteeseen liitetyn käyttäjätunnuksen API-avain tai poistamalla tunnus Kohasta. Pääkäyttäjät voivat hoitaa tämän.
+- Jos integraatioon käytetään SIP2oHTTPS:ää, voidaan palvelun tai laitteen käyttämä tunnus poistaa Kohasta. Pääkäyttäjät voivat poistaa tunnuksen. Tässä tapauksessa tarvitsee avata myös tiketti tunnuksen poistamisesta, jotta tunnus voidaan poistaa myös SIP-palvelimelta.
+- Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen poistaminen käytöstä ei aiheuta toimenpiteitä.
+- Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen poistaminen käytöstä aiheuta toimenpiteitä Kohan päässä.
