@@ -304,7 +304,7 @@ __Laskutus__
 
 * Sarastia ja Svea-perintä - Finvoice3
 
-### Rajapintojen sulkupyynnöt
+## Rajapintojen sulkupyynnöt
 
 Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöstä. Alapuolella tällaisten tapausten varalle toimintaohjeet.
 
