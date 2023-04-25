@@ -142,18 +142,20 @@ __Muut (ei integraatiota)__
 
 ## Lumme
 
-* PressReader - ?
-* eBooking - ?
-* Red Fox-sanakirjapalvelu -?
-
 __Koha-API__
 
+* eBooking: Koha-API sipmessages
 * Ellibs - Koha-API borrowers/status
-* eMagz - Koha-API borrowers/status
+* eMagz + ePress - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+* Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Rockway - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
+
+__Finna-API__
+
+* PressReader - Finna API
 
 __Hankinta__
 
@@ -170,6 +172,8 @@ __Asiakasviestintä__
 __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
+* Naxos Music Library Jazz - korttiavaruus, ei integraatiota
+* RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
 ## OUTI
 
