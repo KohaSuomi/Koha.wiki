@@ -34,10 +34,9 @@
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 2.7.-31.7.2022, 19.- 25.9.2022 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Loma 3.-6.4.2023, 2.5.2023, 3.-30.7.2023|
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
-| Päivi Knuutinen | Vaara | kohatuki(ät)joensuu(.)fi, paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | Loma 27.-30.12.2022  |
+| Päivi Knuutinen | Vaara | kohatuki(ät)joensuu(.)fi, paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | Loma 12.-30.7.2023  |
 | Auli Rantasalo | Vaara | kohatuki(ät)joensuu(.)fi, auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 | Loma 25.7.-21.8.2022 |
 | Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 | loma 22.6.-10.7.2022, 1.-7.8.2022 |
-| Tiina Vauhkonen | Vaara | tiina.vauhkonen(ät)heinavesi(.)fi | 040 568 7175 | |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
 | Calle Lindroos | Helle | calle(.)lindroos(ät)sipoo(.)fi | 040 637 2217 | loma 3.1. - 9.1.2022, 13.6. - 10.7.2022 |
 | Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
