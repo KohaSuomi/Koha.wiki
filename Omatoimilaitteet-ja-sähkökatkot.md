@@ -22,7 +22,7 @@ Ohjausyksikön Windows tietokone sammuu ja kun sähköt palaavat se käynnistyy 
 Sähkökatkon aikana meidän järjestelmän releet menevät virrattomaksi jolloin kaikki ohjauksen sähkölukolle häviävät. Lukkojen ohjaukset pitäisi olla kytketty siten (sähkölukkoasentajan toimesta), että kun releohjaukset häviävät ovet menevät lukkoon. Tämä on kuitenkin hyvä teidän varmistaa teidän sähkölukkotoimittajalta tai HALLITULLA testillä, me opastamme tässä lisää, kuinka se tehdään.
 
  
-### Sähkökakosten aiheuttamat riskit/ongelmat
+### Sähkökatkosten aiheuttamat riskit/ongelmat
 
 Sähkökatkokset lisäävät riskiä laiterikkoihin – ohjausyksikön pc on haavoittuvaisin, mutta myös virtalähteitä tai muuta laitteistoa voi mennä rikki, varsinkin ylijännite piikeistä, joita voi tulla kun sähkö tulevat takaisin
 Sähkökatkot voivat aiheuttaa Windows tietokoneen Windows käyttöjärjestelmäongelmia, ts. Windows menee sekaisin ja ei osaa enää startata. Nämä tapahtuvat yleensä silloin, jos koneella on menossa Windows päivitys (pyritty ajastamaan yöaikaan päivitykset). Päivityksen keskellä tapahtuva sähkökatkos voi sekoittaa Windows käyttöjärjestelmän ja ei osaa enää käynnistyä.
