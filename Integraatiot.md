@@ -47,13 +47,13 @@ __Koha-API__
 
 * Emagz - Koha API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Rockway - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 
 __Finna-API__
 
 * Medici-TV - Finna-API
+* Rockway 
 
 __Hankinta__
 
