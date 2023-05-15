@@ -42,11 +42,10 @@
 | Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | 12.-25.6. ja 24.7.-13.8.2023 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
-| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | loma 30.1.-5.2.2023 |
+| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | lomalla 19.5., 26.6.-16.7. & 30.8.-6.9.2023 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(at)turku(.)fi | 044 907 2824 | |
 | Mikko Liimatainen | Vaski | mikko.liimatainen(at)turku(.)fi | 040 650 1046 | |
-| Tuula Orne | Vaski | tuula.orne(at)turku(.)fi | 040 162 7967 | |
 
 ## Omistajakimppojen edustajat
 
