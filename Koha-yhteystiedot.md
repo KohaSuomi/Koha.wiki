@@ -31,7 +31,7 @@
 | Heli Auranen | Lumme | heli(.)auranen(ät)pieksamaki(.)fi | 044 799 5308 | Loma 17.3.,24.3., 3.-16.4.| 
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | Loma 4.7.-1.8.2022 |
 | Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 |  |
-| Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 2.7.-31.7.2022, 19.- 25.9.2022 |
+| Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 19.-25.6.2023, 21.8.-17.9.2023 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Loma 3.-6.4.2023, 2.5.2023, 3.-30.7.2023|
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
 | Päivi Knuutinen | Vaara | kohatuki(ät)joensuu(.)fi, paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | Loma 12.-30.7.2023  |
