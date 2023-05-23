@@ -7,7 +7,7 @@
 | Johanna Räisä | Vanahempi järjestelmäkehittäjä | Mikkeli | johanna(.)raisa(ät)koha-suomi(.)fi | 040 129 4285 | Vanhempainvapaalla 10.10.2022 alkaen |
 | Kodo Korkalo | Vanahempi järjestelmäkehittäjä | Oulu / Raasepori | kodo(.)korkalo(ät)koha-suomi(.)fi | 050 316 6577 |  |
 | Pasi Kallinen | Järjestelmäkehittäjä | Kouvola | pasi(.)kallinen(ät)koha-suomi(.)fi | 0400 174 235 |  |
-| Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | |
+| Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | Lomalla 10.7.- 6.8.2023 |
 | Lari Strand | Järjestelmäkehittäjä | Joensuu | lari(.)strand(ät)koha-suomi(.)fi | 040 017 4010 | |
 | Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | | |
 
