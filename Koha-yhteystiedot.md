@@ -22,7 +22,7 @@
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | tukipyynnöt Lapista ensisijaisesti tähän osoitteeseen |
 | Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | poissa 27.-31.12. | 
 | Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | | 
-| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | poissa 27.-30.12. |
+| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | Loma 21.6.-16.7. |
 | Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.12. -  |
 | Tiina Pietikäinen | Lumme | tiina(.)pietikainen(ät)varkaus(.)fi | 044 743 6209 | Loma 11.7.-7.8.2022 |
 | Timo Pesonen | Lumme | timo(.)pesonen(ät)rantasalmi(.)fi | 050 565 8129 | (Sari Järnin sijaisena) loma 1.8.-28.8.2022 |
