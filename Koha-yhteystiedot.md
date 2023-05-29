@@ -45,7 +45,7 @@
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | lomalla 19.5., 26.6.-16.7. & 30.8.-6.9.2023 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | |
-| Roosa Kyllönen | Vaski | roosa.kyllonen(at)turku(.)fi | 044 907 2824 | |
+| Roosa Kyllönen | Vaski | roosa.kyllonen(at)turku(.)fi | 044 907 2824 | Lomalla 30.5.-28.6. & 21.-26.7. |
 | Mikko Liimatainen | Vaski | mikko.liimatainen(at)turku(.)fi | 040 650 1046 | |
 
 ## Omistajakimppojen edustajat
