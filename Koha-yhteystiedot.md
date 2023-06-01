@@ -20,10 +20,10 @@
 | Christer Skog |Kyyti | christer(.)skog(ät)kouvola(.)fi | 020 615 5783 | toistaiseksi poissa | 
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | lomalla 17.7.-30.7.2023 | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
-| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | lomalla 19.6.-16.7.| 
-| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | lomalla 24.7.-20.8. | 
-| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | lomalla 21.6.-16.7. |
-| Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.12. -  |
+| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | lomalla 19.6.-16.7.2023| 
+| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | lomalla 24.7.-20.8.2023 | 
+| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | lomalla 21.6.-16.7.2023 |
+| Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.12.2022 -  |
 | Tiina Pietikäinen | Lumme | tiina(.)pietikainen(ät)varkaus(.)fi | 044 743 6209 | Loma 11.7.-7.8.2022 |
 | Timo Pesonen | Lumme | timo(.)pesonen(ät)rantasalmi(.)fi | 050 565 8129 | (Sari Järnin sijaisena) loma 1.8.-28.8.2022 |
 | Marjo Levänen | Lumme | marjo(.)levanen(ät)savonlinna(.)fi | 044 417 4417 | äitiyslomalla 4.10.2021 alkaen | 
