@@ -37,7 +37,7 @@
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
 | Päivi Knuutinen | Vaara | kohatuki(ät)joensuu(.)fi, paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | Loma 12.-30.7.2023  |
 | Auli Rantasalo | Vaara | kohatuki(ät)joensuu(.)fi, auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 | Loma 25.7.-21.8.2022 |
-| Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 | loma 22.6.-10.7.2022, 1.-7.8.2022 |
+| Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 | loma 22.-30.6.2023, 17.7.-6.8.2023 |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 | loma 5.6., 3.-4.7., 21.7.-22.8.2023 |
 | Calle Lindroos | Helle | calle(.)lindroos(ät)sipoo(.)fi | 040 637 2217 | loma 3.1. - 9.1.2022, 13.6. - 10.7.2022 |
 | Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
