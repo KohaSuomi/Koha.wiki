@@ -40,9 +40,6 @@ __Muut (ei integraatiota)__
 
 ## Kirkes
 
-* Ebooking - ?
-* Epress - ? 
-
 __Koha-API__
 
 * Emagz - Koha API borrowers/status
@@ -54,6 +51,7 @@ __Finna-API__
 
 * Medici-TV - Finna-API
 * Rockway 
+* Ebooking 
 
 __Hankinta__
 
@@ -72,6 +70,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 * Naxos Video Library - korttiavaruus, ei integraatiota
+* Epress sanomalehdet - käytössä vain kirjaston koneilla 
 
 ## Kyyti
 
