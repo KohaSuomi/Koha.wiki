@@ -40,7 +40,7 @@
 | Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 | loma 22.-30.6.2023, 17.7.-6.8.2023 |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 | loma 5.6., 3.-4.7., 21.7.-22.8.2023 |
 | Calle Lindroos | Helle | calle(.)lindroos(ät)sipoo(.)fi | 040 637 2217 | loma 5.6.-2.7.2023 |
-| Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | |
+| Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 | loma 19.6.-16.7.2023 |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | 12.-25.6. ja 24.7.-13.8.2023 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | lomalla 19.5., 26.6.-16.7. & 30.8.-6.9.2023 |
