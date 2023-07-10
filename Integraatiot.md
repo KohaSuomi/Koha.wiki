@@ -101,9 +101,9 @@ __Asiakasviestintä__
 
 ## Lappi
 
-* OverDrive - ?
-* PressReader - ?
-* ePress - ?
+* OverDrive - Finna API
+* PressReader - Finna API
+* ePress - IP-tunnistautuminen/Finna redirect?
 
 __Koha-API__
 
@@ -113,7 +113,6 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Kirjastokino - Koha-API borrowers/status
 * Rockway - Koha-API borrowers/status
 * Varaamo - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
