@@ -24,13 +24,8 @@
 | Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | lomalla 24.7.-20.8.2023 | 
 | Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | lomalla 21.6.-16.7.2023 |
 | Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.12.2022 -  |
-| Tiina Pietikäinen | Lumme | tiina(.)pietikainen(ät)varkaus(.)fi | 044 743 6209 | Loma 11.7.-7.8.2022 |
-| Timo Pesonen | Lumme | timo(.)pesonen(ät)rantasalmi(.)fi | 050 565 8129 | (Sari Järnin sijaisena) loma 1.8.-28.8.2022 |
-| Marjo Levänen | Lumme | marjo(.)levanen(ät)savonlinna(.)fi | 044 417 4417 | äitiyslomalla 4.10.2021 alkaen | 
-| Tenho Volanen| Lumme | tenho(.)volanen(ät)sivistys(.)mikkeli(.)fi | 050 314 5852 | Loma 27.6.-24.7.2022|
-| Heli Auranen | Lumme | heli(.)auranen(ät)pieksamaki(.)fi | 044 799 5308 | Loma 17.3.,24.3., 3.-16.4.| 
-| Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | Loma 4.7.-1.8.2022 |
-| Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | Loma 23.6.-9.7.2023 |
+| Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
+| Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | |
 | Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 | Loma 5.6.-2.7.2023 |
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 19.-25.6.2023, 21.8.-17.9.2023 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Loma 3.-30.7.2023, 19.-24.9.2023|
