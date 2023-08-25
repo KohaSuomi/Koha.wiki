@@ -52,6 +52,7 @@ __Finna-API__
 * Medici-TV - Finna-API
 * Rockway 
 * Ebooking 
+* Ellibs?
 
 __Hankinta__
 
