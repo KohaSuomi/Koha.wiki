@@ -57,6 +57,7 @@ __Hankinta__
 
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
+* Hankintaportaali - EDItX
 
 __Asiakasviestintä__
 
