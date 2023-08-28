@@ -9,6 +9,12 @@
 
 ## Tietue ei indeksoidu
 
+## Nidettä ei pysty poistamaan
+* Nide voi olla tuplana items- ja deleteditems-tauluissa
+  * poista tietue jommasta kummasta taulusta
+* Jos niteen poisto ei onnistu vieläkään, se voi olla kiinni jossain toisessa taulussa, josta se ei poistu automaattisesti
+  * tällainen taulu on muun muassa collections_tracking-taulu
+
 ## Finna-haravointi ei toimi
 * Tämä saattaa näkyä Kohan lokeissa seuraavana virheilmoituksena
   * DBIC result _type  isn't of the _type BiblioMetadata at /home/koha/Koha/Koha/BiblioUtils.pm line 149.
