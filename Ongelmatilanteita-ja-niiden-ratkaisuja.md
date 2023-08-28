@@ -5,7 +5,7 @@
   * Pysäytä kysely ajamalla komento kill <kyselyn id>
 
 ## Tietueen avaaminen Kohassa johtaa 500 virheseen
-* Tarkista onko tietue tuplana biblio- ja deletedbiblio-tauluissa
+* Tarkista onko tietue tuplana biblio- ja deletedbiblio-tauluissa: Tietoja Kohasta -> Järjestelmätiedot
 
 ## Tietue ei indeksoidu
 
