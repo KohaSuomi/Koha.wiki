@@ -220,7 +220,7 @@ __Koha-API__
 
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Ellibs - korttiavaruus, ei integraatiota
-* Siilinjärvi kuntasovellus (Geniem Oy) - Koha-API
+* Siilinjärvi kuntasovellus (ent. Geniem Oy, nyk. Hion Digital Oy) - Koha-API
 * Lainaus- ja palautusautomaatit - Koha-API sipmessages
 * Viddla - Koha-API borrowers/status
 
