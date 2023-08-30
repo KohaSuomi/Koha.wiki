@@ -15,10 +15,10 @@
 
 | Nimi | Kimppa | Sähköpostiosoite | Puhelinnumero | Muuta |
 |---|---|---|---|---|
-| Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 | pois 12.6.-30.7.2023 |
+| Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 |  |
 | Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
 | Christer Skog |Kyyti | christer(.)skog(ät)kouvola(.)fi | 020 615 5783 | toistaiseksi poissa | 
-| Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | lomalla 17.7.-30.7.2023 | 
+| Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 |  | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
 | Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 || 
 | Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 || 
