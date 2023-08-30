@@ -83,7 +83,7 @@ __Koha-API__
 * Ellibs - Koha-API borrowers/status
 * EMagz - Koha-API borrowers/status
 * Finna Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Haminan kaupunkisovellus (Geniem oy) - Koha-API ?
+* Haminan kaupunkisovellus (Hion Digital [ent. Geniem oy]) - Koha-API ?
 * Kirjastokino - Koha-API borrowers/status
 * Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrower/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
