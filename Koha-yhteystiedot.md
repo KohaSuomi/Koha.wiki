@@ -26,7 +26,7 @@
 | Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | poissa 19.12.2022 -  |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
 | Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | |
-| Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 | Loma 5.6.-2.7.2023 |
+| Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 | |
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 19.-25.6.2023, 21.8.-17.9.2023 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Loma 25.-28.9.2023|
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
