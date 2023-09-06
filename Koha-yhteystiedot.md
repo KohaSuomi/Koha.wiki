@@ -40,7 +40,7 @@
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaski.support(ät)turku.fi |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | lomalla 30.8.-6.9.2023 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | lomalla 28.6.-26.7.2023 |
-| Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 | Lomalla 30.5.-28.6. & 21.-26.7. |
+| Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 | |
 | Mikko Liimatainen | Vaski | mikko.liimatainen(ät)turku(.)fi | 040 650 1046 | Lomalla 18.5.-4.6., 4.8.-7.8. ja 25.8.-28.8. |
 | Iina Niemi | Vaski | iina.niemi(ät)turku(.)fi | 044 907 5060 |
 
