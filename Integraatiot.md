@@ -306,7 +306,7 @@ __Asiakasviestintä__
 
 __Laskutus__
 
-* Sarastia ja Svea-perintä - Finvoice3
+* Revire (ent. Suomen Kuntaperintä) ja Svea-perintä - Finvoice3
 
 ## Rajapintojen sulkeminen
 
