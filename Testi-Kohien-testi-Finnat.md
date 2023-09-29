@@ -2,6 +2,8 @@ Testi-Kohien (https://kimppa-test.koha-suomi.fi) testi-Finnojen osoitteet:
 
 http://helle.finna-pre.fi/kohatest
 
+https://kirkes.finna-pre.fi/koha
+
 http://kyyti.finna-pre.fi/kohatest
 
 http://lapinkirjasto.finna-pre.fi/kohatest
