@@ -6,28 +6,29 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
 
 ## Bugit
 
-* Kun bugi-tiketti avataan, sille ei laiteta mitään tilaa.
-  * Tiketti saa automaattisesti tunnisteen "bug".
+* Kun bugi-tiketti avataan Koha-repositorioon, sille ei laiteta mitään tilaa.
+  * Tiketti saa automaattisesti tunnisteen "bug" ja projektin _Tikettien seuranta_.
   * Lisää itse seuraavat tiedot Tikettien seurantaan: Määräaika (mikäli tarpeen), Kohan osio, Luontipäivä, Kimppa (jos koskee vain yhtä kimppaa)
+* Jos tiketti liittyy johonkin liitännäiseen tai ominaisuuten, jolle on oma repositorio, Koha-Suomen henkilökunta siirtää tiketin kyseiseen repositorioon.
 * Kun ongelmaa on tutkittu ja kommentoitu ⟶ **Kommentoitu**
    * Ongelma voi myös ratketa suoraan tässä vaiheessa, joten silloin ⟶ **Ratkaisu ehdotettu**
 * Kun ongelma on todettu toimenpiteitä vaativaksi (asiantuntijaryhmä, pääkäyttäjäryhmä, tuotepäällikkö tai kehittäjäryhmä), mutta sitä ei ole vielä vastuutettu kenellekkään ⟶ **Tehtävä**
 * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
 * Kun ongelmaa selvitetään tai siihen on ratkaisu tekeillä, vastuuhenkilö muuttaa tiketin ⟶ **Työn alla**
-   * jos tiketti jää odottamaan esimerkiksi kolmannen osapuolen toimenpiteitä, vastuuhenkilö tai tiketin avaaja asettaa tilaksi ⟶ **Odottaa**
+   * jos tiketti jää odottamaan esimerkiksi kolmannen osapuolen toimenpiteitä tai versionvaihtoa, vastuuhenkilö tai tiketin avaaja asettaa tilaksi ⟶ **Odottaa** tai **Odottaa versionvaihtoa**
 * Kun ongelma on ratkaistu ja se pitää testata, vastuuhenkilö muuttaa tiketin ⟶ **Testattava**
 * Tiketin avaaja testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan kommenttien saannin jälkeen
    * jos vaatii lisää muutoksia, tilaksi takaisin ⟶ **Työn alla** ja kun muutokset on tehty ⟶ **Testattava**
    * jos vaatii päivityksen ⟶ **Seuraavaan päivitykseen**
      * kun päivitys on tehty, päivityksen tekijä (päivystäjä) muuttaa tiketin tilaksi ⟶ **Ratkaisu ehdotettu**
    * jos voidaan tehdä ilman päivitystä ⟶ **Ratkaisu ehdotettu**
-* Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin varmistettuaan korjauksen toimivuuden ⟶ **Suljettu**
-* Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon vasta esim. seuraavassa versionpäivityksessä ⟶ **Odottaa** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
+* Kun ongelma on ratkaistu ja viety tuotantoon, tiketin avaaja sulkee tiketin Close-napilla varmistettuaan korjauksen toimivuuden ⟶ **Suljettu**-tila tulee automaattisesti Close-napin painalluksella
+* Jos ongelmaan on ratkaisu, mutta se saadaan tuotantoon vasta esim. seuraavassa versionpäivityksessä ⟶ **Odottaa versionpäivitysä** + siirretään tiketti Versionvaihto-repositorioon ja vastuuhenkilöksi merkitään tiketin avaaja, joka testaa korjauksen versionpäivityksen valmisteluvaiheessa.
 
 ## Kehitysehdotukset
 
 * Kun kehitysehdotus avataan, tiketin avaaja asettaa sille tilaksi ⟶ **Asiantuntijaryhmään**
-  * Tiketti saa automaattisesti tunnisteen "local enhancement".
+  * Tiketti saa automaattisesti tunnisteen "local enhancement" ja projektin _Tikettien seuranta_.
   * Lisää itse seuraavat tiedot Tikettien seurantaan: Kohan osio, Luontipäivä
 * Kun asiantuntijaryhmä on arvioinut, toteutetaanko ehdotus
   * Jos toteutetaan ⟶ **Tehtävä**
@@ -49,7 +50,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
 ## Tukipyynnöt
 
 * Kun tukipyyntö avataan, sille ei laiteta mitään tilaa
-  * Tiketti saa automaattisesti tunnisteen "help wanted".
+  * Tiketti saa automaattisesti tunnisteen "help wanted" ja projektin _Tikettien seuranta_.
   * Lisää itse seuraavat tiedot Tikettien seurantaan: Määräaika (mikäli tarpeen), Kohan osio, Luontipäivä, Kimppa (jos koskee vain yhtä kimppaa)
 * Kehittäjäryhmä/tuotepäällikkö arvioi, onko pyyntö toteutettavissa ja millä aikataululla.
   * Jos tehtävissä ja ei ole tiettyä määräpäivää, vastuutetaan tukipyyntö toiselle viikon päivystäjistä ja laitetaan tilaksi ⟶ **Tehtävä**
