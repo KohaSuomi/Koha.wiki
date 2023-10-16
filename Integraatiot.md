@@ -50,9 +50,9 @@ __Koha-API__
 __Finna-API__
 
 * Medici-TV - Finna-API
-* Rockway 
-* Ebooking 
-* Ellibs?
+* Rockway - Finna-API
+* Ebooking - Finna-API
+* Ellibs - Finna-API
 
 __Hankinta__
 
@@ -64,7 +64,7 @@ __Asiakasviestintä__
 
 * Kirjeet (Suomi.fi) - KSMessaging, iPostPDF
 * Sähköpostit - Postfix relay, palvelukanava.fi
-* Tekstiviestit - Telia
+* Tekstiviestit - Telia Kontakti SMS Sovellusten viestintäpalvelu
 
 __Muut (ei integraatiota)__
 
