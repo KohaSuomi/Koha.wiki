@@ -10,6 +10,7 @@
 | Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | |
 | Lari Strand | Järjestelmäkehittäjä | Joensuu | lari(.)strand(ät)koha-suomi(.)fi | 040 017 4010 | |
 | Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | 040 484 9053 | |
+| Katariina Pohto | Harjoittelija | Oulu | trainee(ät)koha-suomi(.)fi |||
 
 ## Kimppojen pääkäyttäjät ja tekninen henkilöstö
 
