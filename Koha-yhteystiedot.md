@@ -16,6 +16,8 @@
 
 | Nimi | Kimppa | Sähköpostiosoite | Puhelinnumero | Muuta |
 |---|---|---|---|---|
+| Annika Helastila | Kirkes | annika(.)helastila(ät)kerava(.)fi | 040 318 4495 |  |
+| Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 |  |
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 |  |
 | Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
 | Christer Skog |Kyyti | christer(.)skog(ät)kouvola(.)fi | 020 615 5783 | toistaiseksi poissa | 
@@ -50,6 +52,7 @@
 
 | Nimi | Kimppa | Sähköpostiosoite |
 |---|---|---|
+| Kirsi Kurtti | Kirkes | kirsi(.)kurtti(ät)tuusula(.)fi |
 | Selja Kunttu | Kyyti | selja(.)kunttu(ät)kouvola(.)fi |
 | Nina Sipola | Lappi| nina(.)sipola(ät)rovaniemi(.)fi |
 | Pia Kontio | Lumme | pia(.)kontio(ät)sivistys(.)mikkeli(.)fi |
