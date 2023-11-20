@@ -1,0 +1,1 @@
+Asiakas voi tehdä tietopyynnön, jossa hän pyytää esimerkiksi kaikki hänestä kirjastojärjestelmään tallennetut tiedot.
