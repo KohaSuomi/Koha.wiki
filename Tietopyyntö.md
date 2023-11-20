@@ -3,7 +3,7 @@ Asiakas voi tehdä tietopyynnön, jossa hän pyytää esimerkiksi kaikki hänest
 Kun saat tietopyynnön, toimi näin:
 
 * Etsi asiakastieto järjestelmästä ja ota talteen borrowernumber.
-* Tee tukipyyntö-tiketti, jossa kerrot kyseisen asiakkaan tehneen tietopyynnön
+* Tee tukipyyntö-tiketti, jossa kerrot kyseisen asiakkaan tehneen tietopyynnön.
   * muista laittaa tikettiin borrowernumber.
 * Päivystäjä huolehtii, tietokannassa tehdään tarvittava ajo, joka kerää tietopyyntöön liittyvät tiedot asiakkaasta.
 * Sovi päivystäjän tai ajon tekijän kanssa, miten tiedot toimitetaan tietoturvallisesti sinulle.
