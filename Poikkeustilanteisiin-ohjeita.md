@@ -62,7 +62,7 @@ Jos käsiteltäviä niteitä on vain joitain satoja, sen voi tehdä myös itse n
 
 ### Laskutus
 
-# Keskeytetäänkö laskutus väliaikaisesti?
+* Keskeytetäänkö laskutus väliaikaisesti?
 
 Esimerkkitikettejä:
 
