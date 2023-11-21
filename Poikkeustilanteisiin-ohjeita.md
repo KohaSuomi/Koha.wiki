@@ -23,7 +23,7 @@ Mitä tehdään varauksille ja voiko kirjaston valita noutopisteeksi?
   * jos kirjasto on pidemmän aikaa suljettuna (esim. vuosi), niin kirjasto kannattaa merkitä ei-noutopisteeksi (onnistuu Ylläpidossa muokkaamalla kirjaston tietoja. Alin vaihtoehto.)
   * jos kirjasto on kiinni vain lyhyen aikaa (viikon-pari), kirjasto kannattaa todennäköisesti säilyttää noutopisteenä ja säilöä kuljetettavat varaukset jonnekin siksi aikaa.
 
-h3. Mahdollisia vaihtoehtoja varausten käsittelyyn
+#### Mahdollisia vaihtoehtoja varausten käsittelyyn
 
 * Ei tehdä mitään, varaukset jäävät kiinni niteiden palautuessa ja menevät kuljetukseen kiinni olevaan noutokirjastoon. Niteet palautetaan noutokirjastossa sulkuajan jälkeen, jolloin asiakkaalle lähtee noutoilmoitus. 
   * Hidastaa varausjonon purkautumista
