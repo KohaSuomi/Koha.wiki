@@ -10,6 +10,7 @@ Kun saat tietopyynnön, toimi näin:
   * Tietoja ei saa toimittaa salaamattomana sähköpostina.
 * Sovi asiakkaan kanssa, miten toimitat tiedot hänelle tietoturvallisesti.
   * Tietoja ei saa toimittaa salaamattomana sähköpostina.
+  * Joissain kaupungeissa/kimpoissa on tietyt toimintatavat, noudata niitä.
 * Poista tiedot itseltäsi, kun ne on toimitettu eteenpäin asiakkaalle, jotta ne eivät jää turhaan roikkumaan esim. työkoneelle.
 
 Lain mukaisesti tiedot toimitetaan koneluettavassa muodossa olevana json-tiedostona.
