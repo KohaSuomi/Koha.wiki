@@ -8,12 +8,12 @@ Pohdi, tarviiko eräpäiviä ylittää?
 * voiko asiakas uusia lainat tai palauttaa ne toiseen toimipisteeseen?
   * jos kiinniolo on pitkä (useamman kuukauden) ja asiakkailla on mahdollisuus palauttaa niteet muihin toimipisteisiin, ei ylityksiä kannata tehdä, koska silloin eräpäivät ja varausten noutoajat myös venyvät pitkiksi.
 * muista tehdä ylitys ajoissa, kuukauden laina-aika pitää ylittää jo yli kuukausi ennen kuin varsinainen sulkuaika on käsillä.
-  * jos kuitenkin eräpäivien ylitys unohtui, pystyy ne vielä siirtämään tietokanta-ajona. Uudesta eräpäivästä ei mene asiakkaalle automaattisesti viestiä.
+  * jos kuitenkin eräpäivien ylitys unohtui, pystyy ne vielä siirtämään ensisijaisesti _Eräpäivien siirto eräajona_ -työkalulla tai hyvin ison muutosjoukon ollessa kyseessä myös tietokanta-ajona. Uudesta eräpäivästä ei mene asiakkaalle automaattisesti viestiä.
 
 ### Asiakkaat
 
-Onko tarvetta muuttaa asiakkaiden kotikirjasto toiseksi?
-* kotikirjastotieto ei ole ole Finnan käyttöönoton jälkeen enää niin merkittävä, mutta Kohassa olevan virheen vuoksi verkkokirjastouusinnat kirjautuvat asiakkaan kotikirjaston mukaan, ei lainanneen kirjaston mukaan.
+Onko tarvetta muuttaa asiakkaiden noutokirjasto Finnassa toiseksi?
+* Tämän voi pyytää tarvittaessa Finna-toimistosta.
 
 ### Varaukset
 
@@ -32,7 +32,7 @@ Mitä tehdään varauksille ja voiko kirjaston valita noutopisteeksi?
 * Varaukset palautetaan toisessa kirjastossa kirjautuneena noutokirjastoon. Kirjastolle tehdään oma noutoilmoitus-viestipohja (HOLD), johon kirjoitetaan manuaalisesti poikkeava noutokirjasto. Esim. "Varaus noudettavissa Marjasaaren kirjastosta" sen sijaan, että käyttäisi kirjasto-tagia "Varaus noudettavissa <<branches.branchname>>sta".
 * Keskeytetään varaukset toistaiseksi tai tiettyyn päivämäärään (suspend_until). Tässä pitää kuitenkin huomioida, että asiakkaat pystyvät itse jatkamaan varauksensa verkkokirjastossa, jolloin varaukset jäävät kiinni.
   * huomioi tikettiä tehdessä, että määrittele tarkasti, mitkä varaukset keskeytetään (voimassa olevat, kuljetettavana olevat, noutoa odottavat).
-* Vaihdetaan varausten noutopaikaksi toinen kirjasto.
+* Vaihdetaan varausten noutopaikaksi toinen kirjasto tietokanta-ajona.
 
 Tikettiä tehdessä määrittele seuraavat
 * minkä kirjaston varaukset
@@ -47,7 +47,7 @@ Tikettiä tehdessä huomioi seuraavat:
   * jos useammalle kirjastolle tehdään sama työ samalla aikataululla, voi ne laittaa samaan tikettiin
 * kirjoita selkeästi mitä pitää tehdä, mille ja milloin. Rautalanka on hyvin suotavaa. Älä mainitse asioita sivulauseessa.
 * käytä tiketin määräpäivä-toimintoa mahdollisuuksien mukaan
-* ilmoita vastuuhenkilö, jos se on eri kuin tiketin tekijä. Vastuuhenkilön voi lisätä seuraajaksi tiketille.
+* ilmoita vastuuhenkilö, jos se on eri kuin tiketin tekijä.
 
 ### Niteet
 
@@ -58,18 +58,19 @@ Jos päädyt pyytämään niteiden tilan muuttamisen, niin huomioi seuraavat:
 * kuljetettavissa olevien varausten niteitä ei saa muuttaa, koska ne eivät jää sen jälkeen varauksiin kiinni kohdekirjastossa
 * noudettavissa olevien varaustan niteitä ei saa muuttaa, koska varaukset eivät poistu lainattaessa
 
-Jos käsiteltäviä niteitä on vain joitain satoja, sen voi tehdä myös itse niteiden erämuokkauksella. Jos käsiteltävien niteiden määrä on tuhansissa, tee tukipyyntö Palaute-projektiin.
+Jos käsiteltäviä niteitä on vain joitain satoja, sen voi tehdä myös itse niteiden erämuokkauksella. Jos käsiteltävien niteiden määrä on kymmenissä tuhansissa, tee tukipyyntö.
 
 ### Laskutus
 
-* Keskeytetäänkö laskutus väliaikaisesti?
+Keskeytetäänkö laskutus väliaikaisesti?
+* laskutusajoja ei tarvitse keskeyttää, riittää kun laskuttaja ei käy laskutustyökalussa muodostamassa laskutusaineistoa.
 
 Esimerkkitikettejä:
 
 Varausten siirto
 <pre>Pottujoen kirjasto (PJK) on suljettu remontin vuoksi 22.3.2019-30.9.2019. 
-Kirjaston varauksille pitää muuttaa noutokirjastoksi Perunamäen kirjasto(PMK) 21.3.2019. 
-Varausten noutopaikaksi palautetaan Pottujoen kirjasto 1.10.2019.
+Kirjaston varauksille pitää muuttaa noutokirjastoksi Perunamäen kirjasto (PMK) 21.3.2019. 
+Varausten noutopaikaksi palautetaan Pottujoen kirjasto (PJK) 1.10.2019.
 
 Kirjasto: PJK muutetaan PMK
 Varaukset: voimassa olevat ja kuljetettavana olevat siirretään. Ei saa siirtää noutoa odottavia.
