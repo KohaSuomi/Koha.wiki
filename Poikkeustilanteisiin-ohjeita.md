@@ -51,7 +51,7 @@ Tikettiä tehdessä huomioi seuraavat:
 
 ### Niteet
 
-Pohdi, tarviiko suljettavan kirjaston niteet laittaa ei-varattavaksi (damaged-arvolla, ks. "Aineisto ei varattavaksi -ohje":https://tiketti.koha-suomi.fi/projects/koha-suomen-dokumentaatio/wiki/Aineisto_ei-varattavaksi) tai ei-lainattavaksi (notforloan-arvolla). Vai riittääkö, että esim. kirjaston nimeen laitetaan tieto sulusta?
+Pohdi, tarviiko suljettavan kirjaston niteet laittaa ei-varattavaksi (damaged-arvolla) tai ei-lainattavaksi (notforloan-arvolla). Vai riittääkö, että esim. kirjaston nimeen laitetaan tieto sulusta?
 
 Jos päädyt pyytämään niteiden tilan muuttamisen, niin huomioi seuraavat:
 
@@ -105,7 +105,9 @@ Jos kirjasto(t) ovat olleet kiinni pidemmän aikaa niin, ettei viestejä ole voi
 * asiakastiedot voi hakea alla olevalla raportilla ja viedä tulokset excel-tiedostoksi
   * raportti pyytää kirjoittamaan, minkä tyyppisiä viestejä haluaa hakea (print (kirje), email vai sms) sekä minkä viimeisen noutopäivän varauksista haluaa hakea tiedot
   * Wordissä valitaan sitten Postitukset -> Valitse vastaanottajat -> Käytä aiemmin luotua listaa
-* tämän wikin tiedostoissa alareunassa on massapostimalli-dokumentti. Tekstejä ja asetteluja kannattaa muokata ja testata ennen kuin tulostaa koko massan.
+* tässä on massapostimalli-dokumentti: 
+[massapostimalli.docx](https://github.com/KohaSuomi/Koha/files/13422618/massapostimalli.docx)
+  * Tekstejä ja asetteluja kannattaa muokata ja testata ennen kuin tulostaa koko massan.
 * sähköpostit kannattaa lähettää käyttäen jotain "yleispostia", kuten kirjaston sähköpostia (eli ei siis henkilökohtaisesta osoitteesta).
   * jos viestejä on paljon, voi harkita, porrastaako viestien lähettämistä esim. eri päiville jakamalla tiedoston useampaan osaan
 
