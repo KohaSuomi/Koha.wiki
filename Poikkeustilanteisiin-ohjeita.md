@@ -89,6 +89,9 @@ Varaukset: voimassa olevat varaukset keskeytetään. Ei keskeytetä noutoa odott
 Aikataulu: keskeytys tehtävä 1.8.2019 ja laitetaan keskeytys voimaan 15.8.2019 saakka (suspend_until), 
 jolloin ne jatkuvat automaattisesti tuon päivän jälkeen.
 
+Yhteyshenkilö: Terhi Tallaaja
+</pre>
+
 ## Viestien lähetys sulkuajan jälkeen
 
 ### Varausten noutoilmoitukset
@@ -121,6 +124,3 @@ GROUP by branchname, lq.borrowernumber;
 </pre>
 
 Jos excel ei osaa käsitellä tietoja oikein, niin kokeile tehdä uusi tyhjä tiedosto ja tuoda Kohasta tallennetun taulukon tiedot siihen tietojen tuonti -toiminnolla. Valitse siellä vaihtoehto "tekstistä tai CSV:stä". Valitse merkistökoodaukseksi (tiedoston alkuperä) "Unicode (UTF-8)", jos ääkköset näyttää esikatselussa hassulta.
-
-Yhteyshenkilö: Terhi Tallaaja
-</pre>
