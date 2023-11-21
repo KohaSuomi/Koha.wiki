@@ -89,5 +89,38 @@ Varaukset: voimassa olevat varaukset keskeytetään. Ei keskeytetä noutoa odott
 Aikataulu: keskeytys tehtävä 1.8.2019 ja laitetaan keskeytys voimaan 15.8.2019 saakka (suspend_until), 
 jolloin ne jatkuvat automaattisesti tuon päivän jälkeen.
 
+## Viestien lähetys sulkuajan jälkeen
+
+### Varausten noutoilmoitukset
+
+Jos kirjasto(t) ovat olleet kiinni pidemmän aikaa niin, ettei viestejä ole voinut lähettää, on tässä yksi melko manuaalinen keino lähettää asiakkaille massasähköposteina noutoilmoituksia. Huomioi, että koneella pitää olla kirjautuneena lähettävän postin tunnuksella.
+* varauksista lähetetään vain yksi viesti/asiakas/kirjasto
+* kirjeet ja sähköpostit luodaan Wordilla käyttäen Postitukset-toimintoa
+  * [Yhdistämisen käyttäminen kirjeiden mukauttamiseen](https://support.office.com/fi-fi/article/Yhdist%C3%A4misen-k%C3%A4ytt%C3%A4minen-kirjeiden-mukauttamiseen-d7686bb1-3077-4af3-926b-8c825e9505a3)
+  * [Postitus-toiminnon ohjeistusta lisää](https://support.office.com/fi-fi/article/k%C3%A4yt%C3%A4-s%C3%A4hk%C3%B6postien-yhdist%C3%A4mist%C3%A4-joukkos%C3%A4hk%C3%B6posteihin-kirjeisiin-tarroihin-ja-kirjekuoriin-f488ed5b-b849-4c11-9cff-932c49474705)
+  * [Yhdistämisen avulla voi lähettää sähköpostiviestejä](https://support.office.com/fi-fi/article/yhdist%C3%A4misen-avulla-voit-l%C3%A4hett%C3%A4%C3%A4-useita-s%C3%A4hk%C3%B6postiviestej%C3%A4-samalla-kertaa-0f123521-20ce-4aa8-8b62-ac211dedefa4)
+* asiakastiedot voi hakea alla olevalla raportilla ja viedä tulokset excel-tiedostoksi
+  * raportti pyytää kirjoittamaan, minkä tyyppisiä viestejä haluaa hakea (print (kirje), email vai sms) sekä minkä viimeisen noutopäivän varauksista haluaa hakea tiedot
+  * Wordissä valitaan sitten Postitukset -> Valitse vastaanottajat -> Käytä aiemmin luotua listaa
+* tämän wikin tiedostoissa alareunassa on massapostimalli-dokumentti. Tekstejä ja asetteluja kannattaa muokata ja testata ennen kuin tulostaa koko massan.
+* sähköpostit kannattaa lähettää käyttäen jotain "yleispostia", kuten kirjaston sähköpostia (eli ei siis henkilökohtaisesta osoitteesta).
+  * jos viestejä on paljon, voi harkita, porrastaako viestien lähettämistä esim. eri päiville jakamalla tiedoston useampaan osaan
+
+<pre>
+SELECT othernames AS 'Titteli',firstname AS 'Etunimi',surname AS 'Sukunimi',branchname AS 'Yritys',address AS 'Osoiterivi 1', '' AS 'Osoiterivi 2',city AS 'Kaupunki', '' AS 'Lääni/Osavaltio', zipcode AS 'Postinumero', IFNULL(country, '') AS 'Maa tai alue', smsalertnumber AS 'Kotinumero', '' AS 'Työnumero', email AS 'Sähköpostiosoite'
+FROM message_queue lq
+JOIN borrowers USING (borrowernumber)
+JOIN reserves r USING (borrowernumber)
+JOIN branches br ON r.branchcode=br.branchcode
+WHERE letter_code='HOLD'
+AND message_transport_type=<<Kirjoita print, email tai sms>>
+AND lq.status='pending'
+AND categorycode !='EITILASTO'
+AND expirationdate=<<Valitse varauksen vanhentumispäivä|date>>
+GROUP by branchname, lq.borrowernumber;
+</pre>
+
+Jos excel ei osaa käsitellä tietoja oikein, niin kokeile tehdä uusi tyhjä tiedosto ja tuoda Kohasta tallennetun taulukon tiedot siihen tietojen tuonti -toiminnolla. Valitse siellä vaihtoehto "tekstistä tai CSV:stä". Valitse merkistökoodaukseksi (tiedoston alkuperä) "Unicode (UTF-8)", jos ääkköset näyttää esikatselussa hassulta.
+
 Yhteyshenkilö: Terhi Tallaaja
 </pre>
