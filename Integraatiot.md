@@ -282,6 +282,7 @@ __Koha-API__
 * Kirjastokorttitulostus - Koha-API borrowers/status, Canon
 * Lainaus- ja palautusautomaatit ja ovikoneet - Koha API sipmessages, IPSEC/SIP2
 * Optima Locker - Koha-API borrowers/status
+* Puppe (hankinnan saapumiskäsittely) - Koha-API acquisitions/funds, acquisitions/orders
 * Tunnistamo - Koha-API oauth, patrons/*
 
 __Finna-API__
