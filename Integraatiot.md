@@ -309,6 +309,10 @@ __Laskutus__
 
 * Revire (ent. Suomen Kuntaperintä) ja Svea-perintä - Finvoice3
 
+__Raportteri__
+* Turun kaupungin Tietovarasto
+* Kellutin (Weasel, ei vielä tuotantokäytössä)
+
 ## Rajapintojen sulkeminen
 
 Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöstä. Alapuolella tällaisten tapausten varalle toimintaohjeet.
