@@ -1,6 +1,6 @@
 ## 1. Tiketin teko-ohje
 
-Tikettejä tekevät vain kimppojen pääkäyttäjät.
+Tikettejä tekevät **vain kimppojen pääkäyttäjät**.
 
 Tiketit tehdään Koha-Suomen Koha-repositorioon [Issues-välilehdellä](https://github.com/KohaSuomi/Koha/issues) New issue -kohdasta. Valitse onko kyseessä tukipyyntö, virheilmoitus vai kehitysehdotus.
 
@@ -11,6 +11,8 @@ Jos löydät jonkun muun raportoimana saman ongelman/kehitysehdotuksen, kommento
 Jos ongelmaa ei ole vielä raportoitu, tee silloin uusi tiketti New issue -napin kautta.
 
 Jos ongelma liittyy jollain tavalla toiseen tikettiin mainitsemalla tiketin numero kuvauksessa tai kommentissa. Esim. "#1".
+
+Pääsääntöisesti vain yksi ongelma/asia per tiketti. Megatikettejä on mahdoton seurata ja edistää, joten pyri pitämään tiketin pyyntö yhdessä asiassa.
 
 ## 1.1 Uuden tiketin luominen
 
