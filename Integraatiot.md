@@ -2,8 +2,6 @@ Tässä dokumentissa on listattuna Koha-kimppojen järjestelmäintegraatiot kimp
 
 ## Helle
 
-* Biblio - Finna-API
-
 __Koha-API__
 
 * eBooking - Koha-API sipmessages
@@ -17,6 +15,7 @@ __Koha-API__
 
 __Finna-API__
 
+* Biblio - Finna-API
 * Medici.tv - Finna-API
 * PressReader - Finna API
 
