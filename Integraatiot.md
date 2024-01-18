@@ -2,7 +2,7 @@ Tässä dokumentissa on listattuna Koha-kimppojen järjestelmäintegraatiot kimp
 
 ## Helle
 
-* Biblio - ?
+* Biblio - Finna-API
 
 __Koha-API__
 
