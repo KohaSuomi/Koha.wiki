@@ -65,6 +65,14 @@ __Asiakasviestintä__
 * Sähköpostit - Postfix relay, palvelukanava.fi
 * Tekstiviestit - Telia Kontakti SMS Sovellusten viestintäpalvelu
 
+__Raportteri__
+* Järvenpään kaupungin tiedolla johtamisen palvelu
+
+__Laskutus__
+
+* Lowell
+* Sarastia/Järvenpään kaupunki
+
 __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
