@@ -43,10 +43,10 @@
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 |  |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |  |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaski.support(ät)turku.fi |
-| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | Lomalla 22.12.2023-1.1.2024
-| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | lomalla 28.6.-26.7.2023 |
-| Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 | |
-| Mikko Liimatainen | Vaski | mikko.liimatainen(ät)turku(.)fi | 040 650 1046 | Lomalla 18.5.-4.6., 4.8.-7.8. ja 25.8.-28.8. |
+| Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | Lomalla 5.-11.2.2024 |
+| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 |
+| Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 |
+| Mikko Liimatainen | Vaski | mikko.liimatainen(ät)turku(.)fi | 040 650 1046 |
 | Iina Niemi | Vaski | iina.niemi(ät)turku(.)fi | 044 907 5060 |
 
 ## Omistajakimppojen edustajat
