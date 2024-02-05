@@ -190,6 +190,7 @@ __Koha-API__
 * eBooking - Koha-API sipmessages
 * eMagz - Koha-API borrower/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+* Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Viddla - Koha-API borrower/status (poistuu käytöstä 20.2.2024, tilalle tulee Cineast)
 * Varaamo - Koha-API borrower/status
