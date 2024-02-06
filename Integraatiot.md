@@ -110,26 +110,25 @@ __Asiakasviestintä__
 
 ## Lappi
 
-* OverDrive - Finna API
-* PressReader - Finna API
-* ePress - IP-tunnistautuminen/Finna redirect?
-
 __Koha-API__
 
 * Ceepos - Koha-API 
 * eMagz - Koha-API borrowers/status
-* Ellibs - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Rockway - Koha-API borrowers/status
 * Varaamo - Koha-API borrowers/status
-* Viddla - Koha-API borrowers/status
+* Viddla - Koha-API borrowers/status (poistuu käytöstä 20.2.2024, tilalle tulee Cineast)
 * WebKake - Koha-API
 
 __Finna-API__
 
+* Ellibs - Finna-API
 * Medici.tv - Finna-API
+* OverDrive - Finna API
+* PressReader - Finna API
+* Rockway - Finna-API
+* ePress - IP-tunnistautuminen/Finna redirect?
 
 __Hankinta__
 
