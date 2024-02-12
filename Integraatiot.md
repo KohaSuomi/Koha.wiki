@@ -1,8 +1,8 @@
 Tässä dokumentissa kerrotaan, miten integraatiot Kohaan hoidetaan, miten integraatioihin käytettäviä rajapintoja avataan ja suljetaan sekä listataan erilaiset integraatiot kimpoittain.
 
-## Rajapintojen avaaminen ja sulkeminen
-
 Kohaan tehtävien integraatioiden käyttöönotot alkavat aina "kick-off" palaverilla, jossa paikalla ovat _ainakin_ kirjaston edustajat, integroitavan järjestelmän toimittaja (tai toimittajat), kimpan pääkäyttäjä sekä Koha-Suomen edustaja. Kick-offissa voidaan päättää keitä mahdollisissa jatkopalavereissa on tarpeen olla mukana, sekä aikatauluttaa ja vastuuttaa käyttöönottoon liittyvät tehtävät. Automaattien ja ovikoneiden kytkemiseksi Kohaan Kick-offia ei tarvita. Siihen on olemassa hyvin vakiintunut toimintamalli, joka on kuvattu erillisessä [SIP-tunnusten käsittelyohjeessa](https://koha-suomi.fi/dokumentaatio/automaatit/#sip2-tunnusten-k%C3%A4sittelyohje).
+
+## Rajapintojen avaaminen ja sulkeminen
 
 Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Rajapintaosoitteet saa tarvittaessa Koha-Suomelta. Muista aina päivittää Integraatiot-dokumentti ja informoida Koha-Suomea mahdollisista integraatioiden muutoksista.
 
