@@ -1,4 +1,4 @@
-Tässä dokumentissa kerrotaan, miten rajapintoja avataan ja suljetaan sekä listataan erilaiset integraatiot kimpoittain.
+Tässä dokumentissa kerrotaan, miten integraatiot Kohaan hoidetaan, miten integraatioihin käytettäviä rajapintoja avataan ja suljetaan sekä listataan erilaiset integraatiot kimpoittain.
 
 ## Rajapintojen avaaminen ja sulkeminen
 
