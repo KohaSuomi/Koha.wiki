@@ -23,11 +23,20 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä.
 - Finna (Discovery interface)
   - [koha-plugin-rest-di](https://github.com/NatLibFi/koha-plugin-rest-di?tab=readme-ov-file#required-user-permissions)
 - Kaupunkisovellus (Hion Digital)
-  - remainging_circulation_permissions
+  - remaining_circulation_permissions
   - catalogue
   - view_borrower_infos_from_any_libraries
   - reserveforothers
-
+- Ceepos
+  - remaining_permissions
+- Webkake
+  - remaining_circulation_permissions
+  - borrowers
+- Kellutin
+  - catalogue
+  - report
+- Tunnistamo
+  - borrowers
 
 ### Rajapintojen sulkeminen
 
