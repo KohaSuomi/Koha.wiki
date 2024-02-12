@@ -22,7 +22,11 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä.
   - order_manage_all
 - Finna (Discovery interface)
   - [koha-plugin-rest-di](https://github.com/NatLibFi/koha-plugin-rest-di?tab=readme-ov-file#required-user-permissions)
-- Kaupunkisovellus (Hion digital)
+- Kaupunkisovellus (Hion Digital)
+  - remainging_circulation_permissions
+  - catalogue
+  - view_borrower_infos_from_any_libraries
+  - reserveforothers
 
 
 ### Rajapintojen sulkeminen
