@@ -1,8 +1,18 @@
-Tässä dokumentissa on listattuna Koha-kimppojen järjestelmäintegraatiot kimpoittain. Dokumentti on työn alla ja sisältää arvauksia! Kaikkien integraatioiden toteutuksesta ei tällä hetkellä ole tarkaa tietoa ja asia vaatii lisäselvityksiä. Dokumentin lopussa on käytöstä poistuvien laitteiden tai palveluiden käyttämien rajapintojen sulkemiseen liittyvä ohje.
+Tässä dokumentissa kerrotaan, miten rajapintoja avataan ja suljetaan sekä listataan erilaiset integraatiot kimpoittain.
 
 ## Rajapintojen avaaminen ja sulkeminen
 
-## Rajapintojen sulkeminen
+Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä.
+
+### Rajapintojen avaaminen
+
+- Jos integraatioon käytetään borrowers/status rajapintaa, pelkkä rajapintaosoitteiden toimittaminen integroitavan järjestelmän toimittajalle riittää. Muista päivittää Integraatiot-dokumentti ja informoida Koha-Suomea uudesta integraatiosta.
+- Jos integraatioon käytetään oauthia + patrons/* (tai muita) endpointteja, tarvitaan riittävillä oikeuksilla oleva käyttäjätunnus ja sille API-avaimet eli client id (asiakkaan tunnus) ja client secret (avain), kumpikin tarvitaan. Pääkäyttäjä voi luoda nämä ja toimittaa salattuna ne integroitavan järjestelmän toimittajalle. Muista päivittää Integraatiot-dokumentti ja informoida Koha-Suomea uudesta integraatiosta.
+- Jos integraatioon käytetään SIP2oHTTPS:ää, pääkäyttäjä luo automaatille/ovikoneelle [SIP2-tunnusten käsittelyohjeen](https://koha-suomi.fi/dokumentaatio/automaatit/#sip2-tunnusten-k%C3%A4sittelyohje) mukaisesti.
+- Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen käyttöönotto ei aiheuta toimenpiteitä.
+- Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä.
+
+### Rajapintojen sulkeminen
 
 Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöstä. Alapuolella tällaisten tapausten varalle toimintaohjeet.
 
@@ -13,6 +23,8 @@ Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöst�
 - Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen poistaminen käytöstä aiheuta toimenpiteitä Kohan päässä.
 
 ## Kimppojen integraatiot
+
+Alapuolella on listattuna Koha-kimppojen järjestelmäintegraatiot kimpoittain.
 
 ### Helle
 
@@ -51,7 +63,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 
-## Kirkes
+### Kirkes
 
 __Koha-API__
 
@@ -95,7 +107,7 @@ __Muut (ei integraatiota)__
 * Naxos Video Library - korttiavaruus, ei integraatiota
 * Epress sanomalehdet - käytössä vain kirjaston koneilla 
 
-## Kyyti
+### Kyyti
 
 * PressReader - ?
 
@@ -122,7 +134,7 @@ __Asiakasviestintä__
 * Tekstiviestit - ArenaInteractive oy
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-## Lappi
+### Lappi
 
 __Koha-API__
 
@@ -160,7 +172,7 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
-## Lumme
+### Lumme
 
 __Koha-API__
 
@@ -195,7 +207,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-## OUTI
+### OUTI
 
 __Koha-API__
 
@@ -235,7 +247,7 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
-## Siili
+### Siili
 
 __Koha-API__
 
@@ -255,7 +267,7 @@ __Asiakasviestintä__
 * Tekstiviestit - LINK Mobility
 * Kirjeet - Print-plugin, ei integraatioita
 
-## Vaara
+### Vaara
 
 __Koha-API__
 
@@ -292,7 +304,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Video Library - korttiavaruus, ei integraatiota
 
-## Vaski
+### Vaski
 
 __Koha-API__
 
