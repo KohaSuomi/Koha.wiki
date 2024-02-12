@@ -12,6 +12,19 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä.
 - Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen käyttöönotto ei aiheuta toimenpiteitä. Muista päivittää Integraatiot-dokumentti.
 - Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä. Muista päivittää Integraatiot-dokumentti.
 
+#### Integraatioiden tarvitsemat oikeudet
+
+- Puppe
+  - catalogue
+  - editcatalogue
+  - budget_manage_all
+  - order_manage
+  - order_manage_all
+- Finna (Discovery interface)
+  - [koha-plugin-rest-di](https://github.com/NatLibFi/koha-plugin-rest-di?tab=readme-ov-file#required-user-permissions)
+- Kaupunkisovellus (Hion digital)
+
+
 ### Rajapintojen sulkeminen
 
 Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöstä. Alapuolella tällaisten tapausten varalle toimintaohjeet.
