@@ -194,6 +194,7 @@ __Koha-API__
 * Viddla - Koha-API borrower/status (poistuu käytöstä 20.2.2024, tilalle tulee Cineast)
 * Varaamo - Koha-API borrower/status
 * WebKake - Koha-API
+* Puppe-tilaustenvastaanottotyökalu koekäyttöön 23.2.2024 - Koha-API
 
 __Finna-API__
 
