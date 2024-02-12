@@ -9,8 +9,8 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä.
 - Jos integraatioon käytetään borrowers/status rajapintaa, pelkkä rajapintaosoitteiden toimittaminen integroitavan järjestelmän toimittajalle riittää. Muista päivittää Integraatiot-dokumentti ja informoida Koha-Suomea uudesta integraatiosta.
 - Jos integraatioon käytetään oauthia + patrons/* (tai muita) endpointteja, tarvitaan riittävillä oikeuksilla oleva käyttäjätunnus ja sille API-avaimet eli client id (asiakkaan tunnus) ja client secret (avain), kumpikin tarvitaan. Pääkäyttäjä voi luoda nämä ja toimittaa salattuna ne integroitavan järjestelmän toimittajalle. Muista päivittää Integraatiot-dokumentti ja informoida Koha-Suomea uudesta integraatiosta.
 - Jos integraatioon käytetään SIP2oHTTPS:ää, pääkäyttäjä luo automaatille/ovikoneelle [SIP2-tunnusten käsittelyohjeen](https://koha-suomi.fi/dokumentaatio/automaatit/#sip2-tunnusten-k%C3%A4sittelyohje) mukaisesti.
-- Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen käyttöönotto ei aiheuta toimenpiteitä.
-- Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä.
+- Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen käyttöönotto ei aiheuta toimenpiteitä. Muista päivittää Integraatiot-dokumentti.
+- Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä. Muista päivittää Integraatiot-dokumentti.
 
 ### Rajapintojen sulkeminen
 
