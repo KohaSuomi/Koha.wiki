@@ -2,7 +2,9 @@ Tässä dokumentissa kerrotaan, miten rajapintoja avataan ja suljetaan sekä lis
 
 ## Rajapintojen avaaminen ja sulkeminen
 
-Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Pyydä rajapintaosoitteet tarvittaessa Koha-Suomelta. Muista päivittää Integraatiot-dokumentti ja informoida Koha-Suomea integraatioiden muutoksista.
+Integraatioiden käyttöönotot alkavat aina "kick-off" palaverilla, jossa paikalla ovat _ainakin_ kirjaston edustajat, integroitavan järjestelmän toimittaja (tai toimittajat), kimpan pääkäyttäjä sekä Koha-Suomen edustaja. Kick-offissa voidaan päättää keitä mahdollisissa jatkopalavereissa on tarpeen olla mukana sekä aikatauluttaa ja vastuuttaa käyttöönottoon liittyvät tehtävät.
+
+Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Rajapintaosoitteet saa tarvittaessa Koha-Suomelta. Muista aina päivittää Integraatiot-dokumentti ja informoida Koha-Suomea mahdollisista integraatioiden muutoksista.
 
 ### Rajapintojen avaaminen
 
