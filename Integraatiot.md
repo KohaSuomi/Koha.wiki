@@ -236,7 +236,6 @@ __Muut (ei integraatiota)__
 __Koha-API__
 
 * Ceepos - Koha-API
-* eBooking - Koha-API sipmessages
 * eMagz - Koha-API borrower/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
