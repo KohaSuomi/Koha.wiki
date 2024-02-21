@@ -211,8 +211,7 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Rockway - Koha-API borrowers/status
-* Viddla - Koha-API borrowers/status
+* Cineast - Koha-API borrowers/status
 
 __Finna-API__
 
