@@ -245,10 +245,9 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Viddla - Koha-API borrower/status (poistuu käytöstä 20.2.2024, tilalle tulee Cineast)
+* Cineast - Koha-API borrower/status
 * Varaamo - Koha-API borrower/status
 * WebKake - Koha-API
-* Puppe-tilaustenvastaanottotyökalu koekäyttöön 23.2.2024 - Koha-API
 
 __Finna-API__
 
@@ -264,6 +263,7 @@ __Hankinta__
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
+* Puppe-tilaustenvastaanottotyökalu koekäyttöön 23.2.2024 - Koha-API
 
 __Asiakasviestintä__
 
