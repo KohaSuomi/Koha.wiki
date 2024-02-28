@@ -201,6 +201,29 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
+### Lastu
+
+Listassa käyttöönoton yhteydessä tai sen jälkeen tapahtuvat integraatiot. Ei vielä jaoteltu rajapinnoittain.
+
+* Ceepos
+* Cineast
+* eBooking
+* Finna
+* Hankintaportaali
+* Hublet
+* Kirjastopalvelu
+* Kirjavälitys
+* Lainaus- ja palautusautomaatit sekä ovikoneet
+   * Lyngsoe 
+   * Mikro-Väylä
+* Naxos (korttiavaruus)
+   * Music Library 
+   * Music Library Jazz
+* Postin iPost-kirjeet (mahdollisesti vaihtumassa Suomi.fi-palveluun)
+* PressReader
+* Raindance (2025 alusta)
+* Rockway (korttiavaruus)
+
 ### Lumme
 
 __Koha-API__
