@@ -17,7 +17,7 @@
 
 ## Finna-haravointi ei toimi
 * Tämä saattaa näkyä Kohan lokeissa seuraavana virheilmoituksena
-  * DBIC result _type  isn't of the _type BiblioMetadata at /home/koha/Koha/Koha/BiblioUtils.pm line 149.
+  * `DBIC result _type  isn't of the _type BiblioMetadata at /home/koha/Koha/Koha/BiblioUtils.pm line 149.`
 * Tarkista onko biblio- ja deletedbiblio-tauluissa tupla-arvoja
 * Tarkista tietueen MARC (jos tarkka tietue ei ole tiedossa, tiedustele sitä Finnalta)
   * Tietueelta saattaa puuttua esim. 942-kentän osakentät
@@ -31,4 +31,5 @@
   * Tarkista löytyykö kielelle viestipohjaa "PASSWORD_CHANGE"
   * Tarvittaessa joko vaihda käyttäjän ilmoitusten kielen arvoa tai lisää vastaava viestipohja
   * Kehittäjille:
-    * Tällainen virhe ilmenee lokeissa seuraavasti `No members PASSWORD_CHANGE letter transported by email at /home/koha/Koha/C4/Letters.pm line 585.`
+    * Tällainen virhe ilmenee lokeissa seuraavana herjana: 
+      `No members PASSWORD_CHANGE letter transported by email at /home/koha/Koha/C4/Letters.pm line 585.`
