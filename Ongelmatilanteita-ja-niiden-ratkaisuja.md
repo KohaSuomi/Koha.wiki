@@ -21,3 +21,14 @@
 * Tarkista onko biblio- ja deletedbiblio-tauluissa tupla-arvoja
 * Tarkista tietueen MARC (jos tarkka tietue ei ole tiedossa, tiedustele sitä Finnalta)
   * Tietueelta saattaa puuttua esim. 942-kentän osakentät
+
+## Salasanan vaihtaminen ei onnistu
+* Ilmenee seuraavasti:
+  * Salasanan voi näennäisesti vaihtaa Asiakkaan tiedot-> Vaihda salasana toiminnolla
+  * Uusi salasana ei kuitenkaan tule voimaan, kirjautuminen onnistuu edelleen vanhalla salasanalla
+* Mahdollinen ratkaisu:
+  * Tarkista mikä on käyttäjän ilmoitusten kieli
+  * Tarkista löytyykö kielelle viestipohjaa "PASSWORD_CHANGE"
+  * Tarvittaessa joko vaihda käyttäjän ilmoitusten kielen arvoa tai lisää vastaava viestipohja
+  * Kehittäjille:
+    * Tällainen virhe ilmenee lokeissa seuraavasti `No members PASSWORD_CHANGE letter transported by email at /home/koha/Koha/C4/Letters.pm line 585.`
