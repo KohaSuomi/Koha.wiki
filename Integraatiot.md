@@ -360,12 +360,13 @@ __Muut (ei integraatiota)__
 
 __Koha-API__
 
+* Cineast - Koha-API borrowers/status
 * eMagz - Koha-API borrowers/status
 * E-booking - Koha-API borrowers/status
-* Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+* Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Kirjastokorttitulostus - Koha-API borrowers/status, Canon
-* Lainaus- ja palautusautomaatit ja ovikoneet - Koha API sipmessages, IPSEC/SIP2
+* Lainaus- ja palautusautomaatit ja ovikoneet - Koha-API sipmessages, IPSEC/SIP2
 * Optima Locker - Koha-API borrowers/status
 * Puppe (hankinnan saapumiskäsittely) - Koha-API acquisitions/funds, acquisitions/orders
 * Tunnistamo - Koha-API oauth, patrons/*
