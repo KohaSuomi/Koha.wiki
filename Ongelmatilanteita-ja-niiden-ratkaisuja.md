@@ -34,7 +34,7 @@
     * Tällainen virhe ilmenee lokeissa seuraavana herjana: 
       `No members PASSWORD_CHANGE letter transported by email at /home/koha/Koha/C4/Letters.pm line 585.`
 
-## Kirjautumissivu sanoo **Virhe: Tili on lukittu** jo ennen kirjautumista
+## Kirjautumissivu sanoo "Virhe: Tili on lukittu" jo ennen kirjautumista
 
 * Ilmenee seuraavasti:
   * Kirjautumissivulle tulee ilmoitus **Virhe: Tili on lukittu** jo ennen kirjautumista
