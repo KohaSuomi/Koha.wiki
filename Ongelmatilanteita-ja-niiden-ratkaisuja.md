@@ -33,3 +33,16 @@
   * Kehittäjille:
     * Tällainen virhe ilmenee lokeissa seuraavana herjana: 
       `No members PASSWORD_CHANGE letter transported by email at /home/koha/Koha/C4/Letters.pm line 585.`
+
+## Kirjautumissivu sanoo **Virhe: Tili on lukittu** jo ennen kirjautumista
+
+* Ilmenee seuraavasti:
+  * Kirjautumissivulle tulee ilmoitus **Virhe: Tili on lukittu** jo ennen kirjautumista
+    
+    <img alt="Kirjautumissivulla Virhe: Tili on lukittu" src="https://github.com/KohaSuomi/Koha/assets/33121325/d5be49b0-ed5c-4c3c-8274-63ce22a6d7a8" width="200"></img>
+* Ongelman syy:
+  * Todennäköisesti jollain tunnuksella on cardnumber/userid tyhjä ('') ja kyseisen tunnuksen epäonnistuneiden kirjautumisten määrä on ylittänyt sallitun maksimin.
+* Mahdolliset ratkaisut:
+  * Tunnukselle vaihdetaan tietokannassa jokin muu cardnumber/userid. Vaihto ei onnistu käyttöliittymän kautta sen valittaessa jo käytössä olevasta userid-arvosta.
+  * Tunnus poistetaan.
+* Liittynee järjestelmäasetukseen AutoSelfCheckID 
