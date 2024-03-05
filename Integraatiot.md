@@ -34,6 +34,7 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Rajapi
   - budget_manage_all
   - order_manage
   - order_manage_all
+  - vendors_manage
 - Tunnistamo
   - borrowers
 - Webkake
