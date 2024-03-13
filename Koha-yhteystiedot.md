@@ -39,7 +39,8 @@
 | Auli Rantasalo | Vaara | kohatuki(ät)joensuu(.)fi, auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |
 | Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 |  |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 | 
-| Zacharias Karlman | Helle | zacharias(.)karlman(ät)raseborg(.)fi | 019 289 2976 |
+| Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 |
+| Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 |  |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |  |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaski.support(ät)turku.fi |
