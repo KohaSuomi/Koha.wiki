@@ -8,7 +8,9 @@ Koha-kimppojen pääkäyttäjien tehtäviä
 * ylläpitää Kohan ohje suomeksi –sivua Koha-Suomen verkkosivuilla (GitHub) (kaikki) 
 * kouluttaa henkilökuntaa 
 * tekee ohjeita henkilökunnalle (ja asiakkaille) 
-* tekee käyttäjätunnukset, API-tunnukset ja automaattien SIP2-tunnukset 
+* tekee käyttäjätunnukset, API-tunnukset ja automaattien SIP2-tunnukset omaan kimppaan ja Tätiin
+* käyttäjätunnusten hallinta (vanhojen tunnusten poisto, käyttäjäoikeuksien hallinta)
+* tekee linkitykset Tätissä Koha- ja Melinda-tunnusten välille
 * tiedottaa henkilökuntaa järjestelmään tulleista muutoksista 
 * toimii henkilökunnan Koha-tukena 
 * osallistuu Kohan kehittämiseen ideoimalla ja testaamalla 
@@ -18,10 +20,10 @@ Koha-kimppojen pääkäyttäjien tehtäviä
 * osallistuu viikottain Koha-Suomen pääkäyttäjien verkkopalaveriin 
 * raportoi virheistä GitHubiin ja seuraa ja kommentoi tikettejä
 * tekee tukipyyntöjä GitHubiin
-* tekee tikettejä Koha-yhteisön Bugzillaan asiantuntijaryhmän hyväksymistä kehitysehdotuksista
+* tekee tikettejä Koha-yhteisön Bugzillaan, esim. asiantuntijaryhmän hyväksymistä kehitysehdotuksista
 * osallistuu konversiotaulujen tekemiseen 
 * tekee tai muokkaa SQL-raportteja
 * tutkii tietokannasta raporteilla tai lokeilta, mistä erilaiset virhetilanteet asiakkaiden lainoissa/varauksissa yms. johtuu 
 * Finna-verkkokirjaston ja Kohan välisten ongelmien selvittäminen ja toiminnallisuuksien kehittäminen ja ideointi
-* käyttäjätunnusten hallinta ja tietoturvavastuu 
+* tietoturvasta tiedottaminen ja ongelmien esilletuonti vastuullisille
 * järjestelmään liittyvien lakien ja säädösten seuranta ja muutosten vienti käytäntöön 
