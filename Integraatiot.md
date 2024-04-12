@@ -125,7 +125,7 @@ __Raportteri__
 
 __Laskutus__
 
-* Lowell
+* Lowell/Keravan kaupunki
 * Sarastia/Järvenpään kaupunki
 
 __Muut (ei integraatiota)__
