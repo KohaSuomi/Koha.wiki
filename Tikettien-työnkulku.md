@@ -37,7 +37,7 @@ Tikettien työnkulku tikettityypeittäin on kuvattuna alla. Poikkeustapauksissa 
     * Tuotepäällikkö/kehittäjäryhmä vastuuttavat **Tehtävä** -tilaisen tiketin hoitamisen, jolloin tiketti nimetään vastuuhenkilölle
   * Jos ei toteuteta ⟶ **Ratkaisu ehdotettu**
   * Jos toteutetaan yhteisössä tai yhteisössä on toteutus ⟶ labeliksi vaihdetaan **community enhacement** ja statukseksi **Odottaa**
-    * Tiketin avaaja tekee tiketistä bugin yhteisön bugzillaan?
+    * Tiketin avaaja tekee tiketistä bugin yhteisön bugzillaan.
 * Kun ehdotuksen toteutusta selvitetään tai siihen on ratkaisu tekeillä, vastuuhenkilö muuttaa tiketin ⟶ **Työn alla**
 * Kun kehitysehdotus on ratkaistu ja se pitää testata, vastuuhenkilö muuttaa tiketin ⟶ **Testattava**
 * Tiketin avaaja ja 1-2 muun kimpan pääkäyttäjää testaa ratkaisun toimivuuden ja kommentoi tikettiä, vastuuhenkilö muuttaa tiketin tilan
