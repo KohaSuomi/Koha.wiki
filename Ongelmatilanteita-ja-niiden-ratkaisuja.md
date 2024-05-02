@@ -1,4 +1,10 @@
 ## Kohan hidastuminen/jumiin meneminen
+
+Pääkäyttäjät:
+* Jos ongelma ilmenee varsinkin silloin kun tehdään palautuksia, lainauksia tai uusintoja:
+  * Tarkista ettei kirjastoja ole "suljettu" kalenterin kautta (kirjasto kaikkina päivinä kiinni)
+
+Kehittäjät:
 * Tietokannan taulussa on mahdollisesti table lock
 * Tietokannassa on käynnissä jumiin jäänyt kysely
   * Tarkista löytyykö kannasta jokin pitkään kestänyt kysely
