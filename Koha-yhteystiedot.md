@@ -20,7 +20,6 @@
 | Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 |  |
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 |  |
 | Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
-| Christer Skog |Kyyti | christer(.)skog(ät)kouvola(.)fi | 020 615 5783 | toistaiseksi poissa | 
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 |  | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
 | Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 || 
