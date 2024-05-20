@@ -52,4 +52,13 @@ Kehittäjät:
 * Mahdolliset ratkaisut:
   * Tunnukselle vaihdetaan tietokannassa jokin muu cardnumber/userid. Vaihto ei onnistu käyttöliittymän kautta sen valittaessa jo käytössä olevasta userid-arvosta.
   * Tunnus poistetaan.
-* Liittynee järjestelmäasetukseen AutoSelfCheckID 
+* Liittynee järjestelmäasetukseen AutoSelfCheckID
+
+## Asiakkaan lainat eivät avaudu
+* Asiakkaan lainat eivät lataudu taulukkoon asiakkaan Perustiedot-näytöllä
+* Jos lokeilla näkyy seuraava virheilmoitus:
+  * `Can't call method "notforloan" on an undefined value at ....` (tämä voi viitata usempaan riviin Kohan koodissa) 
+  1. jossakin asiakkaalle lainatussa niteessä on virheellinen nidetyyppi
+  2. TAI asiakkaalle lainatu niteen tietueeseen liittyy virheellisen nidetyypin sisältävä nide
+* Hae virheelliset niteet seuraavalla rimpsulla ja korjaa ne Kohaan:
+`SELECT * FROM items WHERE itype NOT IN(SELECT itemtype FROM itemtypes);`
