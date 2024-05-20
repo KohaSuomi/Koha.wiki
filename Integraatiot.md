@@ -127,6 +127,8 @@ __Laskutus__
 
 * Lowell/Keravan kaupunki
 * Sarastia/Järvenpään kaupunki
+* Provincia/Mäntsälän kunta
+* Monetra/Tuusulan kunta
 
 __Muut (ei integraatiota)__
 
