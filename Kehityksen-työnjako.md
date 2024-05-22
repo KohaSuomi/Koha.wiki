@@ -33,6 +33,7 @@ Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimen
 ## Palvelin- ja ajoympäristön ja Koha-instanssien hallinta, ylläpito- ja ylläpitotyökalut
  * palvelin- ja ajoympäristön ylläpito, kuten järjestelmäpäivitykset
  * palvelinten ja kontainerien käyttäjätunnukset ja oikeudet
+ * tietoliikenneyhteydet esimerkiksi integroitaviin palveluihin
  * ajoympäristön valvonta
  * ylläpitotyökalujen ja valvonnan kehitys ja ylläpito
  * lokien hallinta
