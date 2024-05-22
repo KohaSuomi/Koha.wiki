@@ -14,10 +14,11 @@ Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimen
 ## Haku
  * indeksit, indeksointi, hakukoneen konfiguraatio
 
-## Tunnusten- ja asiakastietojen hallinta (ja tulevaisuudessa päivitykset VRK:lta), käyttöoikeudet, pääsynrajaukset ym
+## Tunnusten- ja asiakastietojen hallinta, käyttöoikeudet, pääsynrajaukset ym
  * asiakastietojen hallinta ja oikeellisuustarkistukset (VRK)
  * anonymisoinnit/pseudonymisoinnit
  * henkilötunnusten ja asiakastietojen säilytys ja hävittäminen
+ * virkailijaliittymän asiakasvarmenteet
  
 ## Asiakasmaksut ja laskutus
  * laskutuksen toiminta
