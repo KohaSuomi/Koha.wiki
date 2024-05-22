@@ -375,7 +375,7 @@ __Koha-API__
 
 __Finna-API__
 
-* Ellibs - Finna-API
+* Ellibs - Finna-API (poistuu 30.6.2024)
 * OverDrive - Finna-API
 * PressReader - Finna-API
 * Promentor - Finna-API
