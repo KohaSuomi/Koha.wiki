@@ -3,7 +3,7 @@ Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimen
 [Aiheeseen liittyvä keskustelu](https://github.com/KohaSuomi/Koha/discussions/1237)
 
 ## Hankinta, luettelointi ja kuvailu
- * tulevaisuudessa mahdollisesti Melindassa, joten kuvailupuolen työkalujen kehittäminen ym pudonnee pois meiltä
+ * kuvailu tulevaisuudessa mahdollisesti Melindassa, joten kuvailupuolen työkalujen kehittäminen ym pudonnee pois meiltä
  * muistettava pitää meteliä meidän kuvailun työkaluista
  * ongelmallista jos Melindan pää ei pysty tarjoamaan esimerkiksi kuvailutietueiden validiteettitarkistuksia, finto- yhteyksiä ym.
  * nykyisellään vielä tietueiden valutus melindaan/paikalliskantoihin
