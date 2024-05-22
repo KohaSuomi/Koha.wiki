@@ -364,7 +364,6 @@ __Muut (ei integraatiota)__
 __Koha-API__
 
 * Cineast - Koha-API borrowers/status
-* eMagz - Koha-API borrowers/status
 * E-booking - Koha-API borrowers/status
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
