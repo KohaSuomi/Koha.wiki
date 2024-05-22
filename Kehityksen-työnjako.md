@@ -1,4 +1,6 @@
-Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimenkuvien eri osa-alueista. Dokumentti ei varmastikaan ole vielä kattava, mutta perusajatuksena olisi, että kustakin osa-alueesta päävastuun ottaa kaksi-kolme kehittäjää. Tällä tavalla kehittäjien toimenkuvia saadaan rajattua, kehittäjien työkuormaa saadaan tasattua ja työn kuormittavuutta toivottavasti vähennettyä. Tähän dokumenttiin kaipaisin siis etupäässä kehittäjien kommenttaja ja näkemyksiä, mutta muutkin kommentit ovat toki tervetulleita.
+Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimenkuvien eri osa-alueista. Dokumentti ei varmastikaan ole vielä kattava, mutta perusajatuksena olisi, että kustakin osa-alueesta päävastuun ottaa kaksi-kolme kehittäjää. Tällä tavalla kehittäjien toimenkuvia saadaan rajattua, kehittäjien työkuormaa saadaan tasattua ja työn kuormittavuutta toivottavasti vähennettyä. Tähän dokumenttiin kaipaisin siis etupäässä kehittäjien kommenttaja ja näkemyksiä, mutta muutkin kommentit ovat toki tervetulleita. 
+
+[Aiheeseen liittyvä keskustelu](https://github.com/KohaSuomi/Koha/discussions/1237)
 
 ## Hankinta, luettelointi ja kuvailu
  * tulevaisuudessa mahdollisesti Melindassa, joten kuvailupuolen työkalujen kehittäminen ym pudonnee pois meiltä
