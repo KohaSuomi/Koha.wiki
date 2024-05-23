@@ -29,7 +29,7 @@
 | Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 |  |
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 |  |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
-| Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | |
+| Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | poissa 27.5.-14.7. |
 | Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 | |
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | loma 19.-25.6.2023, 21.8.-17.9.2023 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Lomalla 3.-9.6.2024, 12.8.-8.9.2024|
