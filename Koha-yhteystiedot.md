@@ -44,7 +44,7 @@
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |  |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaski.support(ät)turku.fi |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | Lomalla 24.6.-7.7.2024, 5.-25.8.2024 |
-| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 |
+| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | Lomalla 1.7.-4.8.2024 |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 |
 | Mikko Liimatainen | Vaski | mikko(.)liimatainen(ät)turku(.)fi | 040 650 1046 | Lomalla 25.5.-2.6.2024, 31.8.-8.9.2024 |
 | Iina Niemi | Vaski | iina.niemi(ät)turku(.)fi | 044 907 5060 |
