@@ -57,7 +57,7 @@ Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimen
  * PowerBI-integraatiot 
  * OKM-tilastointi
  * Raportteri
- * raporttien ylläpito 
+ * raporttien luominen ja ylläpito (pääkäyttäjien avustaminen näissä)
 
 ## Tietoturva- ja tietosuoja
  * liittyy kaikkeen
