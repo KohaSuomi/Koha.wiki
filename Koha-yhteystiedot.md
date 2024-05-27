@@ -42,7 +42,7 @@
 | Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Loma 2.-5.4.2024 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |  |
-| Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku.fi |
+| Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku(.)fi |
 | Anni Rajala | Vaski | anni(.)rajala(ät)turku(.)fi | 040 621 1654 | Lomalla 24.6.-7.7.2024, 5.-25.8.2024 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | Lomalla 1.7.-4.8.2024 |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 |
