@@ -54,7 +54,11 @@ Keskustelun pohjaksi ja kommentoitavaksi karkea osa-aluejako kehittäjien toimen
  * toverit
 
 ## Tilastot ja raportit
- 
+ * PowerBI-integraatiot 
+ * OKM-tilastointi
+ * Raportteri
+ * raporttien ylläpito 
+
 ## Tietoturva- ja tietosuoja
  * liittyy kaikkeen
  * käytäntöjen suunnittelu
