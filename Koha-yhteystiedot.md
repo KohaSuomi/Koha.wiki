@@ -37,7 +37,7 @@
 | Auli Rantasalo | Vaara | kohatuki(ät)joensuu(.)fi, auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |
 | Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 |  |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 | Lomalla 10.6., 24.6., 19.7.-20.8.2024 |
-| Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 |
+| Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | Lomalla 8.8-18.8.2024
 | Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 |
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Loma 2.-5.4.2024 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 |  |
