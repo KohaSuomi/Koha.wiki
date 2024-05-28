@@ -16,7 +16,7 @@
 
 | Nimi | Kimppa | Sähköpostiosoite | Puhelinnumero | Muuta |
 |---|---|---|---|---|
-| Annika Helastila | Kirkes | annika(.)helastila(ät)kerava(.)fi | 040 318 4495 |  |
+| Annika Helastila | Kirkes | annika(.)helastila(ät)kerava(.)fi | 040 318 4495 | Lomalla 22.7.-18.8.2024 |
 | Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 | Lomalla 10.6.-14.7.2024 |
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 |  |
 | Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
