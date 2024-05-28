@@ -30,7 +30,6 @@
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 |  |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
 | Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | poissa 27.5.-14.7. |
-| Veli-Pekka Marjoniemi | OUTI | koha(.)kirjasto(ät)ouka(.)fi / veli-pekka(.)marjoniemi(ät)ouka(.)fi | 044 703 7408 | |
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | Lomalla 15.6.-15.7.2024, 16.-22.9.2024 |
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Lomalla 3.-9.6.2024, 12.8.-8.9.2024|
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
