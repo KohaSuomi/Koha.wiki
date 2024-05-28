@@ -9,7 +9,7 @@
 | Pasi Kallinen | Järjestelmäkehittäjä | Kouvola | pasi(.)kallinen(ät)koha-suomi(.)fi | 0400 174 235 | |
 | Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | Lomalla 10.6.-14.6.2024 ja 12.8.-30.8.2024|
 | Lari Strand | Järjestelmäkehittäjä | Joensuu | lari(.)strand(ät)koha-suomi(.)fi | 040 017 4010 | |
-| Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | 040 484 9053 | |
+| Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | 040 484 9053 | Lomalla 3.6.-7.6.2024, 24.6.-28.6.2024 ja 2.9.-20.9.2024 |
 | Katariina Pohto | Harjoittelija | Oulu | trainee(ät)koha-suomi(.)fi |||
 
 ## Kimppojen pääkäyttäjät ja tekninen henkilöstö
