@@ -399,4 +399,4 @@ __Laskutus__
 
 __Raportteri__
 * Turun kaupungin Tietovarasto
-* Kellutin (Weasel, ei vielä tuotantokäytössä)
+* Kellutin (Weasel)
