@@ -1,4 +1,4 @@
-## Finna-Koha -kirjanmerkit
+## Finna-Koha-kirjanmerkit
 
 Selaimeen voi luoda kirjanmerkin, jolla pääse siirtymään Finnan tietuesivulta Kohaan saman teoksen tietuesivulle tai varaussivulle.
 
