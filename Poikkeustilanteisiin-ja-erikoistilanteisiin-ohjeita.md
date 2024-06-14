@@ -127,6 +127,41 @@ GROUP by branchname, lq.borrowernumber;
 
 Jos excel ei osaa käsitellä tietoja oikein, niin kokeile tehdä uusi tyhjä tiedosto ja tuoda Kohasta tallennetun taulukon tiedot siihen tietojen tuonti -toiminnolla. Valitse siellä vaihtoehto "tekstistä tai CSV:stä". Valitse merkistökoodaukseksi (tiedoston alkuperä) "Unicode (UTF-8)", jos ääkköset näyttää esikatselussa hassulta.
 
+## Kirjaston lopullinen sulkeminen ja poistaminen Kohasta
+
+Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
+
+### Ennen sulkemista
+
+* Kirjaston nimeen ennakkotieto sulkemisesta, esim. Kirppulan kirjasto (suljettu x.x. alkaen)
+  * Lisättävä Finnassa myös kielikäännöksiin, jos sellaiset on toimipisteille Finnassa tehty
+* Sopiminen, mihin saakka varauksia tärppäytetään vielä noudettavaksi
+* Kirjaston poistaminen noutokirjastoista (Koha > Kirjastot, kannattaa tehdä viimeistään silloin kun varauksia ei enää tärppäytetä noudettavaksi)
+* Ei-tärpänneiden varausten noutopaikan muutos (työpyyntö tai varausten erämuokkaus -työkalu, jos työkalu jo käytössä)
+* Kuljetustilaan jääneiden varausten käsittely
+* Muiden kuljetustilaan jääneiden niteiden käsittely
+
+### Sulkemisen jälkeen
+
+* Mahdollisten tarpeettomaksi jäävien automaatti- ja virkailijatunnusten poistaminen
+  * Huom. kehittäjää pyydettävä poistamaan automaattitunnukset myös sip-palvelimelta
+* Asiakkaiden kotikirjaston muutos (tilalle esim. pääkirjasto)
+* Hyllyssä olevien niteiden käsittely (niteiden erämuokkaus -työkalulla, niteiden haku työkaluun nidehaun tai raportin avulla)
+  * Siirretäänkö toiseen kirjastoon, poistetaanko niteet vai asetetaanko ne väliaikaisesti vai johonkin ”Ei käytössä” -tyyppiseen erikoistilaan?
+* Kirjaston omistaminen niteiden käsittely (muut kuin hyllyssä olevat)
+  * Vaihdetaanko uusi kotikirjasto, jonne niteiden halutaan kulkeutuvan palautuessaan?
+* Jäljelle jäävien lainojen lainauskirjaston ja havaintokirjaston muutos
+  * Havaintokirjaston voi muuttaa erämuokkaus-työkalulla, lainauskirjaston muutos vaatii työpyynnön kehittäjälle
+  * Esim. Vaskissa jäljellä olevat lainat on käsitelty 6 kk kirjaston sulkemisen jälkeen, jolloin suurin osa lainoista on ehtinyt jo palautua ja muutettavia ei ole jäljellä paljoa
+* Kirjaston poistaminen kirjastoryhmistä, kellutussäännöistä, laina- ja maksusäännöistä, laskutusryhmistä
+  * OKM-tilastoryhmästä voi poistaa, kun tarvittavat tilastot on muodostettu
+* Kirjaston poisto Kohasta
+
+### Muuta huomioitavaa
+* Onko kirjasto valittavissa esim. verkkokirjaston lomakkeilla?
+* Onko Finnassa tehty kielikäännöksiä kirjastolle, jotka voi poistaa?
+* Aukiolotietojen poistaminen Kirkannasta
+
 ## Aineisto ei-varattavaksi
 
 Voi olla tilanteita, että kirjaston tai hyllypaikan aineisto pitää saada 'ei-varattavaksi'. Kohassa se tarkoittaa kahta asiaa:
