@@ -155,7 +155,7 @@ Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
   * Esim. Vaskissa jäljellä olevat lainat on käsitelty 6 kk kirjaston sulkemisen jälkeen, jolloin suurin osa lainoista on ehtinyt jo palautua ja muutettavia ei ole jäljellä paljoa
 * Kirjaston poistaminen kirjastoryhmistä, kellutussäännöistä, laina- ja maksusäännöistä, laskutusryhmistä
   * OKM-tilastoryhmästä voi poistaa, kun tarvittavat tilastot on muodostettu
-* Kirjaston poisto Kohasta
+* Kirjaston poisto Kohasta, kun edellä mainitut toimet on tehty eli tilastot on otettu ja kirjastoyksikössä ei ole enää kiinni keskeneräisiä lainoja, varauksia ja kuljetuksia eikä kirjasto ole asiakastietueiden ja niteiden koti-/havaintokirjastona.
 
 ### Muuta huomioitavaa
 * Onko kirjasto valittavissa esim. verkkokirjaston lomakkeilla?
