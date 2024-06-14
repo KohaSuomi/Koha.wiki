@@ -148,7 +148,7 @@ Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
 * Asiakkaiden kotikirjaston muutos (tilalle esim. pääkirjasto)
 * Hyllyssä olevien niteiden käsittely (niteiden erämuokkaus -työkalulla, niteiden haku työkaluun nidehaun tai raportin avulla)
   * Siirretäänkö toiseen kirjastoon, poistetaanko niteet vai asetetaanko ne väliaikaisesti vai johonkin ”Ei käytössä” -tyyppiseen erikoistilaan?
-* Kirjaston omistaminen niteiden käsittely (muut kuin hyllyssä olevat)
+* Kirjaston omistamien niteiden käsittely (muut kuin hyllyssä olevat)
   * Vaihdetaanko uusi kotikirjasto, jonne niteiden halutaan kulkeutuvan palautuessaan?
 * Jäljelle jäävien lainojen lainauskirjaston ja havaintokirjaston muutos
   * Havaintokirjaston voi muuttaa erämuokkaus-työkalulla, lainauskirjaston muutos vaatii työpyynnön kehittäjälle
