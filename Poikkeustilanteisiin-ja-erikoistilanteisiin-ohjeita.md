@@ -147,6 +147,7 @@ Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
   * Huom. kehittäjää pyydettävä poistamaan automaattitunnukset myös sip-palvelimelta
   * SIP-tunnukset voi myös halutessaan säilyttää jonkin aikaa ja poistaa esim. vuoden päästä, jolloin aktiivisilta lokeiltakaan ei enää löydy siihen liittyviä tietoja.
 * Asiakkaiden kotikirjaston muutos (tilalle esim. pääkirjasto)
+* Pyydetään Finna-toimistoa muuttamaan verkkokirjastossa asiakkaiden varausten ensisijaiseksi noutopaikaksi joku toinen kirjasto.
 * Hyllyssä olevien niteiden käsittely (niteiden erämuokkaus -työkalulla, niteiden haku työkaluun nidehaun tai raportin avulla)
   * Siirretäänkö toiseen kirjastoon, poistetaanko niteet vai asetetaanko ne väliaikaisesti vai johonkin ”Ei käytössä” -tyyppiseen erikoistilaan?
 * Kirjaston omistamien niteiden käsittely (muut kuin hyllyssä olevat)
