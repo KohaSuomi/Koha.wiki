@@ -29,7 +29,7 @@ Kehittäjät:
 * Tarkista tietueen MARC (jos tarkka tietue ei ole tiedossa, tiedustele sitä Finnalta)
   * Tietueelta saattaa puuttua esim. 942-kentän osakentät
 * Tarkista ettei nidetaulussa ole niteitä, joiden biblionumberina on 0. Tämä voi aiheuttaa Koha lokeihin virheilmoituksen:
-  * Can't locate object method "rethrow" via package "Can't call method "metadata" on an undefined value at /home/koha/Koha/Koha/OAI/Server/Repository.pm line 188.
+  * `Can't locate object method "rethrow" via package "Can't call method "metadata" on an undefined value at /home/koha/Koha/Koha/OAI/Server/Repository.pm line 188.`
 
 ## Salasanan vaihtaminen ei onnistu
 * Ilmenee seuraavasti:
