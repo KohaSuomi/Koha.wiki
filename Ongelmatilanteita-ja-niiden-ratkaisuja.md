@@ -28,6 +28,7 @@ Kehittäjät:
 * Tarkista onko biblio- ja deletedbiblio-tauluissa tupla-arvoja
 * Tarkista tietueen MARC (jos tarkka tietue ei ole tiedossa, tiedustele sitä Finnalta)
   * Tietueelta saattaa puuttua esim. 942-kentän osakentät
+* Tarkista ettei nidetaulussa ole niteitä, joiden biblionumberina on 0
 
 ## Salasanan vaihtaminen ei onnistu
 * Ilmenee seuraavasti:
