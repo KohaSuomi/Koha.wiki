@@ -3,7 +3,7 @@
 | Nimi | Tehtävä | Sijainti | Sähköpostiosoite | Puhelinnumero | Muuta |
 | --- | --- | --- | --- | --- | --- |
 | Ari Mäkiranta | Toimitusjohtaja | Joensuu    | ari(.)makiranta(ät)koha-suomi(.)fi | 050 330 3927 | |
-| Anneli Österman | Järjestelmäsuunnittelija | Oulu | anneli(.)osterman(ät)koha-suomi(.)fi | 0400 174 353 | Lomalla 24.6.- 21.7.2024 |
+| Anneli Österman | Järjestelmäsuunnittelija | Oulu | anneli(.)osterman(ät)koha-suomi(.)fi | 0400 174 353 | |
 | Johanna Räisä | Vanahempi järjestelmäkehittäjä | Mikkeli | johanna(.)raisa(ät)koha-suomi(.)fi | 040 129 4285 | Lomalla 7.6. ja 17.6.- 14.7.  |
 | Kodo Korkalo | Vanahempi järjestelmäkehittäjä | Oulu / Raasepori | kodo(.)korkalo(ät)koha-suomi(.)fi | 050 316 6577 | |
 | Pasi Kallinen | Järjestelmäkehittäjä | Kouvola | pasi(.)kallinen(ät)koha-suomi(.)fi | 0400 174 235 | |
