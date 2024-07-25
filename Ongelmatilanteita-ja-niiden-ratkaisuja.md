@@ -64,3 +64,7 @@ Kehittäjät:
   2. TAI asiakkaalle lainatu niteen tietueeseen liittyy virheellisen nidetyypin sisältävä nide
 * Hae virheelliset niteet seuraavalla rimpsulla ja korjaa ne Kohaan:
 `SELECT * FROM items WHERE itype NOT IN(SELECT itemtype FROM itemtypes);`
+
+## Varaus ei näy Hyllyvaraukset-listalla
+* Tietueen niteeltä puuttuu signum. Hyllyvarausraportti tarkistaa pakollisena tietona signumin ja jos se puuttuu, tietue ei tule listalle.
+* Varaus on vanhempi kuin mitä HoldsToPullStartDate-järjestelmäasetukseen on määritetty haettavia päiviä.
