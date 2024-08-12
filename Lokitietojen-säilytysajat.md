@@ -6,6 +6,5 @@ Lokirotaatio tapahtuu päivittäin. Kuluvan ja edellisen päivän lokit ovat pak
 * Kirjastoautomaatio (SIP2)
 * Ceepos kassajärjestelmä 
 * Z39.50 tietuevaihtorajapinta  
-* Asiakasmaksuihin liittyvät ajot
 * EDItX-hankinta
-* Ajastetut tehtävät 
+* Ajastetut tehtävät (esimerkiksi asiakasviestintä, varausten käsittely, asiakkaiden maksut, ym)
