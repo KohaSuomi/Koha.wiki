@@ -65,6 +65,23 @@ Kehittäjät:
 * Hae virheelliset niteet seuraavalla rimpsulla ja korjaa ne Kohaan:
 `SELECT * FROM items WHERE itype NOT IN(SELECT itemtype FROM itemtypes);`
 
+## Asiakkaan varaukset eivät näy Finnassa
+* Tarkista kyselyllä, onko jollain niteellä päivämääräkentissä arvo 0000-00-00 ja korjaa mahdolliset virheelliset arvot.
+```
+select itemnumber,biblionumber,dateaccessioned, replacementpricedate, datelastborrowed, datelastseen, damaged_on, itemlost_on, withdrawn_on, deleted_on, onloan 
+FROM items
+WHERE 
+dateaccessioned LIKE '0000-00-00%' OR 
+replacementpricedate LIKE '0000-00-00%' OR 
+datelastborrowed LIKE '0000-00-00%' OR 
+datelastseen LIKE '0000-00-00%' OR 
+damaged_on LIKE '0000-00-00%' OR 
+itemlost_on LIKE '0000-00-00%' OR 
+withdrawn_on LIKE '0000-00-00%' OR 
+deleted_on LIKE '0000-00-00%' OR 
+onloan LIKE '0000-00-00%'
+```
+
 ## Varaus ei näy Hyllyvaraukset-listalla
 * Tietueen niteeltä puuttuu signum. Hyllyvarausraportti tarkistaa pakollisena tietona signumin ja jos se puuttuu, tietue ei tule listalle.
 * Varaus on vanhempi kuin mitä HoldsToPullStartDate-järjestelmäasetukseen on määritetty haettavia päiviä.
