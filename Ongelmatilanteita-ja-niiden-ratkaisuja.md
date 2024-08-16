@@ -65,8 +65,8 @@ Kehittäjät:
 * Hae virheelliset niteet seuraavalla rimpsulla ja korjaa ne Kohaan:
 `SELECT * FROM items WHERE itype NOT IN(SELECT itemtype FROM itemtypes);`
 
-## Asiakkaan varaukset eivät näy Finnassa
-* Tarkista kyselyllä, onko jollain niteellä päivämääräkentissä arvo 0000-00-00 ja korjaa mahdolliset virheelliset arvot.
+## Asiakkaan varaukset eivät avaudu Finnassa
+* Finna antaa tämän tyyppisen ilmoituksen: "Kirjastojärjestelmään ei saatu yhteyttä. Tietoja, jotka liittyvät tiliisi kirjastossa, ei voida näyttää. Jos ongelma jatkuu, ota yhteyttä kirjastoon." Vika on todennäköisesti varatun teoksen niteen päivämääräkentissä. Tarkista kyselyllä, onko jollain niteellä päivämääräkentissä arvo 0000-00-00 ja korjaa mahdolliset virheelliset arvot.
 ```
 select itemnumber,biblionumber,dateaccessioned, replacementpricedate, datelastborrowed, datelastseen, damaged_on, itemlost_on, withdrawn_on, deleted_on, onloan 
 FROM items
