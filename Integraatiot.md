@@ -205,26 +205,35 @@ __Muut (ei integraatiota)__
 
 ### Lastu
 
-Listassa käyttöönoton yhteydessä tai sen jälkeen tapahtuvat integraatiot. Ei vielä jaoteltu rajapinnoittain.
+__Koha-API__
+* Cineast - Koha-API borrowers/status
+* Hublet - Koha-API borrowers/status
+* Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
+* Lainaus- ja palautusautomaatit sekä ovikoneet (Lyngsoe & Mikro-Väylä) - Koha-API sipmessages
+* Puppe - Koha-API
 
-* Ceepos
-* Cineast
+__Finna-API__
+
 * eBooking
-* Finna
-* Hankintaportaali
-* Hublet
-* Kirjastopalvelu
-* Kirjavälitys
-* Lainaus- ja palautusautomaatit sekä ovikoneet
-   * Lyngsoe 
-   * Mikro-Väylä
-* Naxos (korttiavaruus)
-   * Music Library 
-   * Music Library Jazz
-* Postin iPost-kirjeet (mahdollisesti vaihtumassa Suomi.fi-palveluun)
 * PressReader
-* Raindance (2025 alusta)
-* Rockway (korttiavaruus)
+
+__Hankinta__
+
+* Hankintaportaali - EDItX
+* Kirjastopalvelun verkkokauppa - EDItX
+* Kirjavälityksen verkkokauppa - EDItX
+
+__Muut (ei integraatiota)__
+
+* Naxos Music Library - korttiavaruus
+* Naxos Music Library Jazz - korttiavaruus
+* Rockway - korttiavaruus
+
+__Asiakasviestintä__
+
+* Tekstiviestit - DNA
+* Kirjeet - Suomi.fi - KSMessaging/iPostPDF
+* Sähköpostit - Postfix relay, palvelukanava.fi
 
 ### Lumme
 
