@@ -276,7 +276,6 @@ __Koha-API__
 * Ceepos - Koha-API
 * eMagz - Koha-API borrower/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Cineast - Koha-API borrower/status
 * Varaamo - Koha-API borrower/status
@@ -296,7 +295,7 @@ __Hankinta__
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
-* Puppe-tilaustenvastaanottotyökalu koekäyttöön 23.2.2024 - Koha-API
+* Puppe-tilaustenvastaanottotyökalu - Koha-API
 
 __Asiakasviestintä__
 
