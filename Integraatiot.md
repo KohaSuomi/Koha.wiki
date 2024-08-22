@@ -288,7 +288,7 @@ __Finna-API__
 * OverDrive - Finna API
 * PressReader - Finna API
 * Rockway - Finna API
-* ePress - IP-tunnistautuminen/Finna redirect?
+* ePress - IP-tunnistautuminen
 
 __Hankinta__
 
