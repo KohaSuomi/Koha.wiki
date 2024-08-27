@@ -21,10 +21,10 @@
 | Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 |  | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
-| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | Lomalla 17.6.-14.7.2024 | 
-| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | Lomalla 1.-28.7.2024 | 
-| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | Lomalla 15.7.-11.8.2024 |
-| Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | Lomalla 1.-25.8.2024 |
+| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | | 
+| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | Lomalla 16.-20.9 | 
+| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | Lomalla 4.-6.9., 4.-7.10 |
+| Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | |
 | Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | Lomalla 17.-23.6 & 22.7-11.8.2024 |
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 |  |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
