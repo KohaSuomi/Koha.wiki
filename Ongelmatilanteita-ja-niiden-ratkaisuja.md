@@ -14,6 +14,10 @@ Kehittäjät:
 ## Tietueen avaaminen Kohassa johtaa 500 virheseen
 * Tarkista onko tietue tuplana biblio- ja deletedbiblio-tauluissa: Tietoja Kohasta -> Järjestelmätiedot
 
+## Kokoelmat-taulukko ei aukea tietueen perustiedot näytöllä
+* Sivulla näytetään pop-up 500 virheestä, muttei syytä virheelle:
+  * Varmista kannasta, että niteiden nidetyyppi on oikein
+
 ## Tietue ei indeksoidu
 
 ## Nidettä ei pysty poistamaan
