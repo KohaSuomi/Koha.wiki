@@ -18,7 +18,6 @@
 | Annika Helastila | Kirkes | annika(.)helastila(ät)kerava(.)fi | 040 318 4495 | Lomalla 22.7.-18.8.2024 |
 | Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 | Lomalla 10.6.-14.7.2024 |
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 |  |
-| Jarmo Tikka | Kyyti | jarmo(.)tikka(ät)hamina(.)fi | |  |
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 |  | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
 | Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 | | 
