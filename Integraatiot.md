@@ -246,6 +246,7 @@ __Koha-API__
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Cineast - Koha-API borrowers/status
+* Puppe (hankinnan saapumiskäsittely) - Koha-API acquisitions/funds, acquisitions/orders
 
 __Finna-API__
 
