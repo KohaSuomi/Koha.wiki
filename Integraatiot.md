@@ -175,7 +175,7 @@ __Koha-API__
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Varaamo - Koha-API borrowers/status
-* Viddla - Koha-API borrowers/status (poistuu käytöstä 20.2.2024, tilalle tulee Cineast)
+* Cineast - Koha-API borrower/status
 * WebKake - Koha-API
 
 __Finna-API__
@@ -185,7 +185,7 @@ __Finna-API__
 * OverDrive - Finna API
 * PressReader - Finna API
 * Rockway - Finna-API
-* ePress - IP-tunnistautuminen/Finna redirect?
+* ePress - IP-tunnistautuminen
 
 __Hankinta__
 
