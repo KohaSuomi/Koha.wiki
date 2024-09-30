@@ -335,8 +335,6 @@ __Koha-API__
 * Ceepos - Koha-API
 * Cineast - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Ellibs - Koha API borrower/status
-* eMagz - Koha-API borrower/status
 * Joensuun kaupunkisovellus (HionDigital) - Koha-API
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha API sipmessages, IPSEC/SIP2
 * Hublet - Koha-API borrower/status
