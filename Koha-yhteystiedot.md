@@ -7,9 +7,8 @@
 | Johanna Räisä | Vanahempi järjestelmäkehittäjä | Mikkeli | johanna(.)raisa(ät)koha-suomi(.)fi | 040 129 4285 | Lomalla 7.6. ja 17.6.- 14.7.  |
 | Kodo Korkalo | Vanahempi järjestelmäkehittäjä | Oulu / Raasepori | kodo(.)korkalo(ät)koha-suomi(.)fi | 050 316 6577 | |
 | Pasi Kallinen | Järjestelmäkehittäjä | Kouvola | pasi(.)kallinen(ät)koha-suomi(.)fi | 0400 174 235 | |
-| Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | Lomalla 10.6.-14.6.2024 ja 12.8.-30.8.2024|
+| Emmi Takkinen | Järjestelmäkehittäjä | Mikkeli| emmi(.)takkinen(ät)koha-suomi(.)fi | 040 021 3514 | |
 | Lari Strand | Järjestelmäkehittäjä | Joensuu | lari(.)strand(ät)koha-suomi(.)fi | 040 017 4010 | |
-| Lasse Pouru | Järjestelmäkehittäjä | Turku | lasse.pouru(ät)koha-suomi(.)fi | 040 484 9053 | Lomalla 3.6.-7.6.2024, 24.6.-28.6.2024 ja 2.9.-20.9.2024 |
 
 ## Kimppojen pääkäyttäjät ja tekninen henkilöstö
 
