@@ -139,7 +139,9 @@ __Muut (ei integraatiota)__
 
 ### Kyyti
 
-* PressReader - ?
+__Finna-API__
+
+* PressReader - Finna API
 
 __Koha-API__
 
