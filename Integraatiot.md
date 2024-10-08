@@ -163,7 +163,7 @@ __Asiakasviestintä__
 * Tekstiviestit - ArenaInteractive oy
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-### Lappi
+### Lappi (10/2024)
 
 __Koha-API__
 
