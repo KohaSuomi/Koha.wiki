@@ -10,6 +10,10 @@ Kehittäjät:
 * Tietokannassa on käynnissä jumiin jäänyt kysely
   * Tarkista löytyykö kannasta jokin pitkään kestänyt kysely
   * Pysäytä kysely ajamalla komento kill <kyselyn id>
+* Plack on mahdollisesti alhaalla
+  * Tarkista koskeeko ongelma vain tietyllä nodella olevia kontainereita vai niitä kaikkia
+  * Jos ongelma koskee vain tietyn noden kontainereita, sulje niiden plackit yhtäaikaa ja käynnistä ne sitten yksitellen uudestaan
+  * Vastaavasti jos ongelma koskee useampaa eri nodeilla sijaitsevaa kontaineria tai niitä kaikkia, sulje plackit ja käynnistä yksitellen uudestaan.
 
 ## Tietueen avaaminen Kohassa johtaa 500 virheseen
 * Tarkista onko tietue tuplana biblio- ja deletedbiblio-tauluissa: Tietoja Kohasta -> Järjestelmätiedot
