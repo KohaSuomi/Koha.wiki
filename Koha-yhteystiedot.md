@@ -50,7 +50,7 @@
 
 | Nimi | Kimppa | Sähköpostiosoite |
 |---|---|---|
-| Kirsi Kurtti | Kirkes | kirsi(.)kurtti(ät)tuusula(.)fi |
+| Katri Rahkola | Kirkes | katri(.)rahkola(ät)tuusula(.)fi |
 | Selja Kunttu | Kyyti | selja(.)kunttu(ät)kouvola(.)fi |
 | Nina Sipola | Lappi| nina(.)sipola(ät)rovaniemi(.)fi |
 | Pia Kontio | Lumme | pia(.)kontio(ät)sivistys(.)mikkeli(.)fi |
