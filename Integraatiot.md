@@ -270,7 +270,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-### OUTI
+### OUTI (8/2024)
 
 __Koha-API__
 
