@@ -93,3 +93,9 @@ onloan LIKE '0000-00-00%'
 ## Varaus ei näy Hyllyvaraukset-listalla
 * Tietueen niteeltä puuttuu signum. Hyllyvarausraportti tarkistaa pakollisena tietona signumin ja jos se puuttuu, tietue ei tule listalle.
 * Varaus on vanhempi kuin mitä HoldsToPullStartDate-järjestelmäasetukseen on määritetty haettavia päiviä.
+
+## Nidehaku ei valmistu, vaan jää "Käsitellään" tilaan
+* Haku saattaa palauttaa niteen, jonka signumin perässä on ylimääräinen välilyönti. 
+  * Tarkista löytyykö kannasta tällaisia ajamalla raportti [Niteet, joiden signumin perässä on ylimääräinen välilyönti](https://koha-suomi.fi/dokumentaatio/raporttikirjasto/#niteet-joiden-signumin-per%C3%A4ss%C3%A4-on-ylim%C3%A4%C3%A4r%C3%A4inen-v%C3%A4lily%C3%B6nti).
+* Haku voi myös palauttaa niteen, jonka tietueen nimekkeessä on ongelmallisia merkkejä, esim. `'J.V.J,..\ /`
+  * Tietueen nimeke on muutettava.
