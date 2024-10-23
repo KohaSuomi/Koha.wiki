@@ -240,8 +240,7 @@ __Asiakasviestintä__
 __Koha-API__
 
 * eBooking: Koha-API sipmessages
-* Ellibs - Koha-API borrowers/status
-* eMagz + ePress - Koha-API borrowers/status
+* ePress - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
