@@ -211,6 +211,7 @@ __Koha-API__
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Lainaus- ja palautusautomaatit sekä ovikoneet (Lyngsoe & Mikro-Väylä) - Koha-API sipmessages
 * Puppe - Koha-API
+* Timmi - Koha-API borrowers/status
 
 __Finna-API__
 
