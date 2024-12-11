@@ -8,6 +8,8 @@ http://kyyti.finna-pre.fi/kohatest
 
 http://lapinkirjasto.finna-pre.fi/kohatest
 
+https://lastu.finna-pre.fi/koha/
+
 http://lumme.finna-pre.fi/kohatest
 
 https://outi.finna-pre.fi/kohatest
