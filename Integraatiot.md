@@ -381,7 +381,6 @@ __Koha-API__
 
 __Finna-API__
 
-* OverDrive - Finna-API (poistuu käytöstä 18.12.2024)
 * PressReader - Finna-API
 * Promentor - Finna-API
 * Rockway - Finna-API
