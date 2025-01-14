@@ -225,6 +225,9 @@ __Hankinta__
 * Kirjastopalvelun verkkokauppa - EDItX
 * Kirjavälityksen verkkokauppa - EDItX
 
+__Laskutus__
+* Raindance
+
 __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus
