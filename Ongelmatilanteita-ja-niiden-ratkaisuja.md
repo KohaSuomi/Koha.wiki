@@ -28,7 +28,7 @@ Kehittäjät:
 * Nide voi olla tuplana items- ja deleteditems-tauluissa
   * poista tietue jommasta kummasta taulusta
 * Jos niteen poisto ei onnistu vieläkään, se voi olla kiinni jossain toisessa taulussa, josta se ei poistu automaattisesti
-  * tällainen taulu on muun muassa collections_tracking-taulu eli nide on osa siirtokokoelmaa (Työkalut -> Siirtokokoelmat)
+  * tällainen taulu on muun muassa collections_tracking-taulu eli nide on osa siirtolainakokoelmaa (Työkalut -> Siirtokokoelmat). Nide pitää poistaa kokoelmasta ja yrittää sitten poistoa uudelleen.
 
 ## Finna-haravointi ei toimi
 * Tämä saattaa näkyä Kohan lokeissa seuraavana virheilmoituksena
