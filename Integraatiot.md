@@ -244,7 +244,6 @@ __Asiakasviestintä__
 
 __Koha-API__
 
-* eBooking: Koha-API sipmessages
 * ePress - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
