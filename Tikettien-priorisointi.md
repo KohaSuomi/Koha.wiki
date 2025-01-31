@@ -7,13 +7,13 @@ Tiketit priorisoidaan antamalla sille pisteitä kolmen kriteerin peruusteella:
 * kiireellisyys 1-3 pistettä
 * työllistävyys 0 - -2 pistettä
 
-Pisteet lasketaan yhteen, jolloin tiketti saa indeksiarvon, jonka perusteella annetaan tiketille prioriteetti.
+Pisteet lasketaan yhteen, jolloin tiketti saa **indeksiarvon**, jonka perusteella annetaan tiketille prioriteetti:
 * 0-2 matala
 * 3-5 normaali
 * 6-7 korkea
 * 8 välitön
 
-Tiketille määritellään prioriteetin ja kiireellisyyden mukaan toteutusaikataulu neljännesvuosittain. Githubissa on oma projekti jokaiselle neljännesvuodelle ja tiketti liitetään priorisoinnin yhteydessä aikatauluun soveltuvaan projektiin.
+Tiketille määritellään prioriteetin ja kiireellisyyden mukaan toteutusaikataulu neljännesvuosittain. Githubissa on oma projekti jokaiselle neljännesvuodelle ja tiketti liitetään priorisoinnin yhteydessä aikatauluun soveltuvaan projektiin Tikettien seuranta -projektin lisäksi.
 
 Tietoturvaan liittyviä tikettejä ei käytännössä käsitellä, vaan ne menevät ohituskaistalle ja saavat arvon 8 - välitön. Ne tuodaan kehittäjien arvion mukaan tuotantoon joko viikkopäivityksissä tai tarvittaessa muunakin hetkenä.
 
@@ -30,7 +30,6 @@ Hyödyllisyys 1-5 |Kiireellisyys 1-3 | Työllistävyys 0 - -2| Indeksiarvo | Aik
 Kun mietitään hyödyllisyyttä, tarkastellaan seuraavia osa-alueita
 
 **Moneenko asia vaikuttaa**
-
 * Kimppataso
   * Yksi vai useampi
 * Kirjastojen työntekijät
