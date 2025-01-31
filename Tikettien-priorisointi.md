@@ -13,7 +13,7 @@ Pisteet lasketaan yhteen, jolloin tiketti saa **indeksiarvon**, jonka perusteell
 * 6-7 korkea
 * 8 välitön
 
-Tiketille määritellään prioriteetin ja kiireellisyyden mukaan toteutusaikataulu neljännesvuosittain. Githubissa on oma projekti jokaiselle neljännesvuodelle ja tiketti liitetään priorisoinnin yhteydessä aikatauluun soveltuvaan projektiin Tikettien seuranta -projektin lisäksi.
+Tiketille määritellään prioriteetin ja kiireellisyyden mukaan toteutusaikataulu neljännesvuosittain. Githubissa on [oma projekti jokaiselle neljännesvuodelle](https://github.com/orgs/KohaSuomi/projects?query=is%3Aopen+nelj%C3%A4nnesvuosi) ja tiketti liitetään priorisoinnin yhteydessä aikatauluun soveltuvaan projektiin Tikettien seuranta -projektin lisäksi.
 
 Tietoturvaan liittyviä tikettejä ei käytännössä käsitellä, vaan ne menevät ohituskaistalle ja saavat arvon 8 - välitön. Ne tuodaan kehittäjien arvion mukaan tuotantoon joko viikkopäivityksissä tai tarvittaessa muunakin hetkenä.
 
