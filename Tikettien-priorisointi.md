@@ -69,3 +69,7 @@ Työllistävyyttä mietittäessä otetaan huomioon mm.
 ## Mitkä tiketit priorisoidaan
 
 Alkuunsa priorisoidaan vain (uudet) kehitysehdotukset asiantuntijaryhmässä. Arvioidaan myöhemmin, voisiko myös muun tyyppiset tiketit (bugit) priorisoida ja voisiko sen tehdä vanhemmat kehittäjät. Jos tiketin avaaja on eri mieltä prioriteetistä/aikataulusta, voidaan tiketti käsitellä asiantuntijaryhmässä.
+
+## Mitä vaatii tiketin laatijalta
+
+Tiketin laatijan olisi hyvä jo tikettiä kirjatessa huomioida priorisoinnissa käytettäviä osa-alueita ja kirjata valmiiksi asioita, joita käytetään varsinkin hyödyllisyyden arvioinnissa.
