@@ -103,8 +103,6 @@ __Finna-API__
 
 * Medici-TV - Finna-API
 * Rockway - Finna-API
-* Ebooking - Finna-API
-* Ellibs - Finna-API
 
 __Hankinta__
 
