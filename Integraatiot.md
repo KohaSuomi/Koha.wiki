@@ -215,7 +215,6 @@ __Koha-API__
 
 __Finna-API__
 
-* eBooking
 * PressReader
 
 __Hankinta__
