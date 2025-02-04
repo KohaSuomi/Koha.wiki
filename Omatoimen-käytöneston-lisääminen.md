@@ -9,7 +9,7 @@ Jos käyttäjälle pitää lisätä omatoimen käytön esto, toimi seuraavasti:
 
 ## Kehittäjän ohje
 
-Käytöneston ajastus on järkevin toteuttaa at:illa, jolloin sen pystyy ajastamaan kertaluontoiseksi tapahtumaksi. Ajastus tapahtuu seuraavasti:
+Käytöneston ajastus on järkevin toteuttaa at:illa, jolloin sen pystyy ajastamaan kertaluontoiseksi tapahtumaksi, eikä crontabien kanssa tarvi häslätä moneen kertaan. Ajastus tapahtuu seuraavasti:
 
 1. Siirty oikean kimpan tuotantocontaineriin
 2. be koha
