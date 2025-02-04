@@ -11,7 +11,7 @@ Jos käyttäjälle pitää lisätä omatoimen käytön esto, toimi seuraavasti:
 
 Käytöneston ajastus on järkevin toteuttaa at:illa, jolloin sen pystyy ajastamaan kertaluontoiseksi tapahtumaksi, eikä crontabien kanssa tarvi häslätä moneen kertaan. Ajastus tapahtuu seuraavasti:
 
-1. Siirty oikean kimpan tuotantocontaineriin
+1. Siirry oikean kimpan tuotantocontaineriin
 2. be koha
 3. echo "/home/koha/koha-suomi-utility/misc/create_borrower_ss_blocks.pl -bc [KIRJASTO] -b [borrowernumber] -e [vanhentumisaika yyyy-mm-dd]" | at mmddHHMM
 
