@@ -15,6 +15,6 @@ Käytöneston ajastus on järkevin toteuttaa at:illa, jolloin sen pystyy ajastam
 
 1. Siirry oikean kimpan tuotantocontaineriin
 2. be koha
-3. echo "/home/koha/koha-suomi-utility/misc/create_borrower_ss_blocks.pl -bc [KIRJASTO] -b [borrowernumber] -e [vanhentumisaika yyyy-mm-dd]" | at mmddHHMM
+3. echo "/home/koha/koha-suomi-utility/misc/create_borrower_ss_blocks.pl -bc [KIRJASTO] -b [borrowernumber] -e [Viimeinen voimassaolopäivä yyyy-mm-dd]" | at mmddHHMM
 
 Periaatteessa myös pelkkä HHMM riittää, jos ajastus saa tapahtua heti kun kello seuraavan kerran on oikeassa ajassa. Atjobit selviävät konttien/nodejen booteista, kunhan vain kontti on ylhäällä silloin kun tapahtuma triggeröityy.
