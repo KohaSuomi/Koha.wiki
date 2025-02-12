@@ -53,6 +53,9 @@ Kun mietitään hyödyllisyyttä, tarkastellaan seuraavia osa-alueita
 - vähentää riskiä esim. väärän asiakkaan tietojen käsittelyyn ja  asiakastietojen väärinkäyttöön
 - vähentää riskiä väärän tiedon tallentumiseen tai tietojen häviämiseen
 
+**Datan eheys**
+- aiheutuuko datan eheyteen ongelmia, päätyykö esim. tietokantaan vääränlaisia tai muotoisia tietoja
+
 ### Kiireellisyys
 
 Kiireellisyyttä pohdittaessa huomioidaan mm.
