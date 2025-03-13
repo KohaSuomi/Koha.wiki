@@ -10,33 +10,33 @@ Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty
 |Delete Biblio Components | When deleting a biblio record, automatically delete the component biblios | Paikalliskannat, Täti| [koha-plugin-delete-biblio-components](https://github.com/KohaSuomi/koha-plugin-delete-biblio-components) |
 |EDItX-plugin | Adds EDItX functionality to Koha | Paikalliskannat| [koha-plugin-editx](https://github.com/KohaSuomi/koha-plugin-editx) |
 |Import remote biblios | Import and stage records from remote server | Täti| [koha-plugin-import-remote-biblios](https://github.com/KohaSuomi/koha-plugin-import-remote-biblios) |
-|IntranetUserJS: Add links to record in Finna | Finna-verkkokirjastolinkkien lisääminen ostoskoriin (cart) ja tietuenäytölle. Konfiguroitava. Lisää kimppakohtainen URL-alkuosa määrittelyssä. | Paikalliskannat|
-|IntranetUserJS: Alphabetize/prioritize advanced search languages | Aakkostaa ja priorisoi kielivalikot tarkassa haussa. Konfiguroitavissa. | Paikalliskannat, Täti|
-|IntranetUserJS: Changes to search page | Muutokset tiedonhakuun (otsikot eri kielillä aineistotyyppi-, hyllytarkenne- ja ikärajavälilehdille tiedonhaussa. Lisätään alasvetovalikoihin YKL, UDK, Päivittyvä julkaisu ja Kausijulkaisu) | Paikalliskannat, Täti|
-|IntranetUserJS: Checkout report link | Linkki lainatilastoraporttiin tietueen pääsivulla G1109. Lisää Määrittely-osioon käytettävän raportin numero. | Paikalliskannat|
-|IntranetUserJS: Generate PIN codes | Luo määritetyille asiakastyypeille nelinumeroiset PIN-koodit salasanaksi | Paikalliskannat|
-|IntranetUserJS: Hide patrons' protected radio buttons | Hides patrons' Protected radio buttons from non-superlibrarians | Paikalliskannat|
-|IntranetUserJS: HoldID | Varaustunnuksen generointi ja sen siirtäminen pois asiakasmääreistä | Paikalliskannat|
-|IntranetUserJS: Qslip keyboard shortcut | Alt+P tulostaa pikakuitin (tämän päivän lainat/QSLIP) lainaussivulla | Paikalliskannat|
-|IntranetUserJS: Remove excess spaces | Poistaa ylimääräisiä välilyöntejä asiakkaan muokkausnäytön kentistä, niteen muokkausnäytön kentistä, kausijulkaisun vastaanottonäytön kentistä ja uuden tilauksen niteen muokkausnäytön kentistä | Paikalliskannat, Täti|
-|IntranetUserJS: Restrict patron modification by category | Rajaa tiettyjen asiakastyyppien muokkaamisen vain superlibrarian-oikeudelle (estää virkailijoita muuttamasta määritetyn käyttäjän etunimeä, sukunimeä ja kirjastokortin numeroa ja luomasta uusia määritettyä tyyppiä olevia käyttäjiä ja muuttamasta olemassa olevia käyttäjiä näiksi tyypeiksi). Määritettävissä. | Paikalliskannat|
-|IntranetUserJS: Set defaults for Koha fields and checkboxes | Asettaa Kohaan oletusarvoja eri kentille ja valintaruuduille. Määriteltävä. | Paikalliskannat|
-|IntranetUserJS: Show borrower barcode | Show borrower barcode in the borrower account information page | Paikalliskannat|
-|IntranetUserJS: Transfers to receive patron info to checkmark | Muuttaa asiakastiedot vastaanotettavat kuljetukset-raportilla oikein-merkiksi  |Paikalliskannat|
-|IntranetUserJS: Trim Z39.50 search terms | Trim the author and title fields in the Z39.50 search | Paikalliskannat, Täti|
-|IntranetUserJS: Validate mobile numbers and uncheck messaging preferences | Puhelinnumeron muodon tarkistus ja turhien email/sms-viestitäppien poisto. Konfiguroitava. | Paikalliskannat|
-|Koha Self Service Permission API | This plugin implements Self Service Permission API for use with the Toveri access control device | Paikalliskannat (vain Vaara ja Lumme)|
-|Laskutustyökalu | Laskutustyökalu laskujen lähetykseen | Paikalliskannat|
-|Nalkutin | When cataloguing a biblio record, validate it against the Finnish National Library MARC21 format | Paikalliskannat, Täti|
-|Raportointityökalu | OKM-tilastot ja erilaisia raportteja/työkaluja/tilastoja kuntien ja kirjastojen tarpeisiin. | Paikalliskannat|
-|Raportteri | Tilastojen keräämiseen ja lähettämiseen tarkoitettu plugin | Paikalliskannat (tarvittaessa) |
-|REST API plugin for Koha for discovery interfaces | This plugin implements API endpoints required for the integration of advanced discovery interfaces with Koha. | Paikalliskannat|
-|SIPoHTTP | Adds SIPoHTTP support for Koha | Paikalliskannat|
-|SMS::Send::Arena::Driver | Send SMS messages to Arena interface | Paikalliskannat (vain, jos Arena käytössä)|
-|SMS::Send::DNA::Driver | Send SMS messages to DNA Viestit interface | Paikalliskannat (vain, jos DNA käytössä)|
-|SMS::Send::LinkMobility::Driver | Send SMS messages to LinkMobility interface | Paikalliskannat (vain, jos LinkMobility käytössä)|
-|SMS::Send::Telia::Driver | Send SMS messages to Telia interface | Paikalliskannat (vain, jos Telia käytössä)|
-|Sotuteekki | Lisää ja tarkista hetuja. | Paikalliskannat|
-|Tarratulostustyökalu | Tee ja tulosta tarroja. | Paikalliskannat|
-|Tietuesiirtäjä | Tietueiden lähetys ja vastaanotto Kohassa | Paikalliskannat, Täti|
-|Tulosta ilmoituksia | Tulosta ilmoituksia |  Paikalliskannat (vain Siili, Helle ja Kyyti)|
+|IntranetUserJS: Add links to record in Finna | Finna-verkkokirjastolinkkien lisääminen ostoskoriin (cart) ja tietuenäytölle. Konfiguroitava. Lisää kimppakohtainen URL-alkuosa määrittelyssä. | Paikalliskannat| [koha-plugin-intranetjs-cart-link-to-record-in-finna](https://github.com/KohaSuomi/koha-plugin-intranetjs-cart-link-to-record-in-finna) |
+|IntranetUserJS: Alphabetize/prioritize advanced search languages | Aakkostaa ja priorisoi kielivalikot tarkassa haussa. Konfiguroitavissa. | Paikalliskannat, Täti| [koha-plugin-intranetjs-alphabetize-lang-adv-search](https://github.com/KohaSuomi/koha-plugin-intranetjs-alphabetize-lang-adv-search) |
+|IntranetUserJS: Changes to search page | Muutokset tiedonhakuun (otsikot eri kielillä aineistotyyppi-, hyllytarkenne- ja ikärajavälilehdille tiedonhaussa. Lisätään alasvetovalikoihin YKL, UDK, Päivittyvä julkaisu ja Kausijulkaisu) | Paikalliskannat, Täti| [koha-plugin-intranetjs-changes-to-search-page](https://github.com/KohaSuomi/koha-plugin-intranetjs-changes-to-search-page) |
+|IntranetUserJS: Checkout report link | Linkki lainatilastoraporttiin tietueen pääsivulla G1109. Lisää Määrittely-osioon käytettävän raportin numero. | Paikalliskannat| [koha-plugin-intranetjs-checkout-report-link](https://github.com/KohaSuomi/koha-plugin-intranetjs-checkout-report-link) |
+|IntranetUserJS: Generate PIN codes | Luo määritetyille asiakastyypeille nelinumeroiset PIN-koodit salasanaksi | Paikalliskannat| [koha-plugin-intranetjs-generate-pin](https://github.com/KohaSuomi/koha-plugin-intranetjs-generate-pin) |
+|IntranetUserJS: Hide patrons' protected radio buttons | Hides patrons' Protected radio buttons from non-superlibrarians | Paikalliskannat| [koha-plugin-intranetjs-hide-patron-protected](https://github.com/KohaSuomi/koha-plugin-intranetjs-hide-patron-protected) |
+|IntranetUserJS: HoldID | Varaustunnuksen generointi ja sen siirtäminen pois asiakasmääreistä | Paikalliskannat| [koha-plugin-intranetjs-holdid](https://github.com/KohaSuomi/koha-plugin-intranetjs-holdid) |
+|IntranetUserJS: Qslip keyboard shortcut | Alt+P tulostaa pikakuitin (tämän päivän lainat/QSLIP) lainaussivulla | Paikalliskannat| [koha-plugin-intranetjs-qslip-key-shortcut](https://github.com/KohaSuomi/koha-plugin-intranetjs-qslip-key-shortcut) |
+|IntranetUserJS: Remove excess spaces | Poistaa ylimääräisiä välilyöntejä asiakkaan muokkausnäytön kentistä, niteen muokkausnäytön kentistä, kausijulkaisun vastaanottonäytön kentistä ja uuden tilauksen niteen muokkausnäytön kentistä | Paikalliskannat, Täti| [koha-plugin-intranetjs-remove-excess-spaces](https://github.com/KohaSuomi/koha-plugin-intranetjs-remove-excess-spaces) |
+|IntranetUserJS: Restrict patron modification by category | Rajaa tiettyjen asiakastyyppien muokkaamisen vain superlibrarian-oikeudelle (estää virkailijoita muuttamasta määritetyn käyttäjän etunimeä, sukunimeä ja kirjastokortin numeroa ja luomasta uusia määritettyä tyyppiä olevia käyttäjiä ja muuttamasta olemassa olevia käyttäjiä näiksi tyypeiksi). Määritettävissä. | Paikalliskannat| [koha-plugin-intranetjs-restrict-patron-modification](https://github.com/KohaSuomi/koha-plugin-intranetjs-restrict-patron-modification) |
+|IntranetUserJS: Set defaults for Koha fields and checkboxes | Asettaa Kohaan oletusarvoja eri kentille ja valintaruuduille. Määriteltävä. | Paikalliskannat| [koha-plugin-intranetjs-set-defaults](https://github.com/KohaSuomi/koha-plugin-intranetjs-set-defaults) |
+|IntranetUserJS: Show borrower barcode | Show borrower barcode in the borrower account information page | Paikalliskannat| [koha-plugin-intranetjs-moremember-borrower-barcode](https://github.com/KohaSuomi/koha-plugin-intranetjs-moremember-borrower-barcode) |
+|IntranetUserJS: Transfers to receive patron info to checkmark | Muuttaa asiakastiedot vastaanotettavat kuljetukset-raportilla oikein-merkiksi  |Paikalliskannat| [koha-plugin-intranetjs-transferstoreceive-patron-info-checkmark](https://github.com/KohaSuomi/koha-plugin-intranetjs-transferstoreceive-patron-info-checkmark) |
+|IntranetUserJS: Trim Z39.50 search terms | Trim the author and title fields in the Z39.50 search | Paikalliskannat, Täti| [koha-plugin-intranetjs-trim-z3950-search](https://github.com/KohaSuomi/koha-plugin-intranetjs-trim-z3950-search) |
+|IntranetUserJS: Validate mobile numbers and uncheck messaging preferences | Puhelinnumeron muodon tarkistus ja turhien email/sms-viestitäppien poisto. Konfiguroitava. | Paikalliskannat| [koha-plugin-intranetjs-validate-mobile-uncheck-message-transports](https://github.com/KohaSuomi/koha-plugin-intranetjs-validate-mobile-uncheck-message-transports) |
+|Koha Self Service Permission API | This plugin implements Self Service Permission API for use with the Toveri access control device | Paikalliskannat (vain Vaara ja Lumme)| [koha-plugin-self-service](https://github.com/KohaSuomi/koha-plugin-self-service) |
+|Laskutustyökalu | Laskutustyökalu laskujen lähetykseen | Paikalliskannat| [koha-plugin-overdue-tool](https://github.com/KohaSuomi/koha-plugin-overdue-tool) |
+|Nalkutin | When cataloguing a biblio record, validate it against the Finnish National Library MARC21 format | Paikalliskannat, Täti| [koha-plugin-nalkutin](https://github.com/KohaSuomi/koha-plugin-nalkutin) |
+|Raportointityökalu | OKM-tilastot ja erilaisia raportteja/työkaluja/tilastoja kuntien ja kirjastojen tarpeisiin. | Paikalliskannat| [koha-plugin-OKM-stats](https://github.com/KohaSuomi/koha-plugin-OKM-stats) |
+|Raportteri | Tilastojen keräämiseen ja lähettämiseen tarkoitettu plugin | Paikalliskannat (tarvittaessa) | [koha-plugin-report-services](https://github.com/KohaSuomi/koha-plugin-report-services) |
+|REST API plugin for Koha for discovery interfaces | This plugin implements API endpoints required for the integration of advanced discovery interfaces with Koha. | Paikalliskannat| [koha-plugin-rest-di](https://github.com/KohaSuomi/koha-plugin-rest-di) |
+|SIPoHTTP | Adds SIPoHTTP support for Koha | Paikalliskannat| [koha-plugin-SIPoHTTP](https://github.com/KohaSuomi/koha-plugin-SIPoHTTP) |
+|SMS::Send::Arena::Driver | Send SMS messages to Arena interface | Paikalliskannat (vain, jos Arena käytössä)| [koha-plugin-sms-send-arena-driver](https://github.com/KohaSuomi/koha-plugin-sms-send-arena-driver) |
+|SMS::Send::DNA::Driver | Send SMS messages to DNA Viestit interface | Paikalliskannat (vain, jos DNA käytössä)| [koha-plugin-sms-send-dna-driver](https://github.com/KohaSuomi/koha-plugin-sms-send-dna-driver) |
+|SMS::Send::LinkMobility::Driver | Send SMS messages to LinkMobility interface | Paikalliskannat (vain, jos LinkMobility käytössä)| [koha-plugin-sms-send-link-mobility-driver](https://github.com/KohaSuomi/koha-plugin-sms-send-link-mobility-driver) |
+|SMS::Send::Telia::Driver | Send SMS messages to Telia interface | Paikalliskannat (vain, jos Telia käytössä)| [koha-plugin-sms-send-telia-driver](https://github.com/KohaSuomi/koha-plugin-sms-send-telia-driver) |
+|Sotuteekki | Lisää ja tarkista hetuja. | Paikalliskannat| [koha-plugin-ssn-provider](https://github.com/KohaSuomi/koha-plugin-ssn-provider) |
+|Tarratulostustyökalu | Tee ja tulosta tarroja. | Paikalliskannat| [koha-plugin-visual-label-tool](https://github.com/KohaSuomi/koha-plugin-visual-label-tool) |
+|Tietuesiirtäjä | Tietueiden lähetys ja vastaanotto Kohassa | Paikalliskannat, Täti| |
+|Tulosta ilmoituksia | Tulosta ilmoituksia |  Paikalliskannat (vain Siili, Helle ja Kyyti)| [koha-plugin-print-pdf-notices](https://github.com/KohaSuomi/koha-plugin-print-pdf-notices) | [koha-plugin-broadcast-biblios](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios) |
