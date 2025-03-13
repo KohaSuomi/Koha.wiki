@@ -98,6 +98,7 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Cineast - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
+* Kirjastokorttitulostus (Canon) - Koha-API borrowers/status
 
 __Finna-API__
 
