@@ -8,6 +8,7 @@ Listaus Koha-Suomen tietovarannoista.
 | Koha-24.05 | Versionvaihto 2024 syksy| | [Koha-24.05](https://github.com/KohaSuomi/Koha-24.05) | K24 |
 | Koha-translations| Koha-Suomen käännökset | | [Koha](https://github.com/KohaSuomi/Koha) | KTRAN |
 | Koha MARC Conversion Tool| Marc conversion tool | | [koha-suomi-marc-conversion-tool](https://github.com/KohaSuomi/koha-suomi-marc-conversion-tool) | KSMCT |
+| KSMessaging | Suomi.fi -viestit ja e-kirjeet | | [koha-suomi-messaging](https://github.com/KohaSuomi/koha-suomi-messaging) | KSM |
 
 Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty tieto, missä liitännäistä käytetään.
 
