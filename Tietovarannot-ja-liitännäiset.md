@@ -1,8 +1,17 @@
+Listaus Koha-Suomen tietovarannoista.
+
+| Nimi | Kuvaus | Käyttöpaikka | Linkki tietovarantoon | Tietovarannon ID | 
+| --- | --- | --- | --- | --- |
+| Koha| Nykyinen tuotanto| | [Koha](https://github.com/KohaSuomi/Koha) | KOHA |
+| Koha-22x| Versionvaihto 2023 | | [Koha](https://github.com/KohaSuomi/Koha) | K22 |
+| Koha-23x| Versionvaihto 2024 kevät | | [Koha-23x](https://github.com/KohaSuomi/Koha-23x) | K23 |
+| Koha-24.05 | Versionvaihto 2024 syksy| | [Koha-24.05](https://github.com/KohaSuomi/Koha-24.05) | K24 |
+
 Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty tieto, missä liitännäistä käytetään.
 
 | Nimi | Kuvaus | Käyttöpaikka | Linkki tietovarantoon | Tietovarannon ID | 
-| --- | --- | --- | ---
-| Add MARC field 001 | When cataloguing a new biblio record, automatically add field 001 if it is missing, by using the record biblionumber. |Paikalliskannat, Täti | [koha-plugin-add-marc-field-001](https://github.com/KohaSuomi/koha-plugin-add-marc-field-001) |
+| --- | --- | --- | --- | --- |
+| Add MARC field 001 | When cataloguing a new biblio record, automatically add field 001 if it is missing, by using the record biblionumber. |Paikalliskannat, Täti | [koha-plugin-add-marc-field-001](https://github.com/KohaSuomi/koha-plugin-add-marc-field-001) | |
 |Authorised values endpoints | Adds enpoints for fetching/modifying Koha authorised values data | Paikalliskannat, Täti| [koha-plugin-authorised-values](https://github.com/KohaSuomi/koha-plugin-authorised-values) |
 |Auto Framework Code | Automatically figure out what framework code should be used for a record | Paikalliskannat| [koha-plugin-auto-framework-code](https://github.com/KohaSuomi/koha-plugin-auto-framework-code) |
 |borrowers/status endpoint | Adds borrowers/status authentication endpoint to Koha-Suomi REST API | Paikalliskannat| [koha-plugin-borrowersstatus](https://github.com/KohaSuomi/koha-plugin-borrowersstatus) |
