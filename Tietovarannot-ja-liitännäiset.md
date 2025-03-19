@@ -42,7 +42,7 @@ Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty
 |Laskutustyökalu | Laskutustyökalu laskujen lähetykseen | Paikalliskannat| [koha-plugin-overdue-tool](https://github.com/KohaSuomi/koha-plugin-overdue-tool) | KPODUE |
 |Nalkutin | When cataloguing a biblio record, validate it against the Finnish National Library MARC21 format | Paikalliskannat, Täti| [koha-plugin-nalkutin](https://github.com/KohaSuomi/koha-plugin-nalkutin) | KPNAL |
 |Raportointityökalu | OKM-tilastot ja erilaisia raportteja/työkaluja/tilastoja kuntien ja kirjastojen tarpeisiin. | Paikalliskannat| [koha-plugin-OKM-stats](https://github.com/KohaSuomi/koha-plugin-OKM-stats) | KPOKM |
-|Raportteri | Tilastojen keräämiseen ja lähettämiseen tarkoitettu plugin | Paikalliskannat (tarvittaessa) | [koha-plugin-report-services](https://github.com/KohaSuomi/koha-plugin-report-services) | KPREP |
+|Raportteri | Tilastojen keräämiseen ja lähettämiseen tarkoitettu plugin | Paikalliskannat (vain tarvittaessa) | [koha-plugin-report-services](https://github.com/KohaSuomi/koha-plugin-report-services) | KPREP |
 |REST API plugin for Koha for discovery interfaces | This plugin implements API endpoints required for the integration of advanced discovery interfaces with Koha. | Paikalliskannat| [koha-plugin-rest-di](https://github.com/KohaSuomi/koha-plugin-rest-di) | KPRDI |
 |SIPoHTTP | Adds SIPoHTTP support for Koha | Paikalliskannat| [koha-plugin-SIPoHTTP](https://github.com/KohaSuomi/koha-plugin-SIPoHTTP) | KPSOH |
 |SMS::Send::Arena::Driver | Send SMS messages to Arena interface | Paikalliskannat (vain, jos Arena käytössä)| [koha-plugin-sms-send-arena-driver](https://github.com/KohaSuomi/koha-plugin-sms-send-arena-driver) | KPSMSA |
