@@ -136,27 +136,27 @@ Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
 * Kirjaston nimeen ennakkotieto sulkemisesta, esim. Kirppulan kirjasto (suljettu x.x. alkaen)
   * Lisättävä Finnassa myös kielikäännöksiin, jos sellaiset on toimipisteille Finnassa tehty
 * Sopiminen, mihin saakka varauksia tärppäytetään vielä noudettavaksi
-* Kirjaston poistaminen noutokirjastoista (Koha > Kirjastot, kannattaa tehdä viimeistään silloin kun varauksia ei enää tärppäytetä noudettavaksi)
-* Ei-tärpänneiden varausten noutopaikan muutos (työpyyntö tai varausten erämuokkaus -työkalu, jos työkalu jo käytössä)
+* Kirjaston poistaminen noutokirjastoista (Ylläpito > Kirjastot, kannattaa tehdä viimeistään silloin kun varauksia ei enää tärppäytetä noudettavaksi)
+* Ei-tärpänneiden varausten noutopaikan muutos varausten erämuokkaus -työkalulla
 * Kuljetustilaan jääneiden varausten käsittely
 * Muiden kuljetustilaan jääneiden niteiden käsittely
 
 ### Sulkemisen jälkeen
 
 * Mahdollisten tarpeettomaksi jäävien automaatti- ja virkailijatunnusten poistaminen
-  * Huom. kehittäjää pyydettävä poistamaan automaattitunnukset myös sip-palvelimelta
+  * Huom. kehittäjää pyydettävä poistamaan automaattitunnukset myös SIP-palvelimelta
   * SIP-tunnukset voi myös halutessaan säilyttää jonkin aikaa ja poistaa esim. vuoden päästä, jolloin aktiivisilta lokeiltakaan ei enää löydy siihen liittyviä tietoja.
-* Asiakkaiden kotikirjaston muutos (tilalle esim. pääkirjasto)
+* Asiakkaiden kotikirjaston muutos (tilalle esim. pääkirjasto) asiakkaiden erämuokkauksella
 * Pyydetään Finna-toimistoa muuttamaan verkkokirjastossa asiakkaiden varausten ensisijaiseksi noutopaikaksi joku toinen kirjasto.
 * Hyllyssä olevien niteiden käsittely (niteiden erämuokkaus -työkalulla, niteiden haku työkaluun nidehaun tai raportin avulla)
   * Siirretäänkö toiseen kirjastoon, poistetaanko niteet vai asetetaanko ne väliaikaisesti vai johonkin ”Ei käytössä” -tyyppiseen erikoistilaan?
 * Kirjaston omistamien niteiden käsittely (muut kuin hyllyssä olevat)
   * Vaihdetaanko uusi kotikirjasto, jonne niteiden halutaan kulkeutuvan palautuessaan?
 * Jäljelle jäävien lainojen lainauskirjaston ja havaintokirjaston muutos
-  * Havaintokirjaston voi muuttaa erämuokkaus-työkalulla, lainauskirjaston muutos vaatii työpyynnön kehittäjälle
+  * Havaintokirjaston voi muuttaa erämuokkaus-työkalulla, lainauskirjaston muutos issues-tauluun vaatii työpyynnön kehittäjälle
   * Esim. Vaskissa jäljellä olevat lainat on käsitelty 6 kk kirjaston sulkemisen jälkeen, jolloin suurin osa lainoista on ehtinyt jo palautua ja muutettavia ei ole jäljellä paljoa
 * Kirjaston poistaminen kirjastoryhmistä, kellutussäännöistä, laina- ja maksusäännöistä, laskutusryhmistä
-  * OKM-tilastoryhmästä voi poistaa, kun tarvittavat tilastot on muodostettu
+  * OKM-tilastoryhmästä voi poistaa, kun tarvittavat tilastot on muodostettu seuraavan vuoden alussa
 * Kirjaston poisto Kohasta, kun edellä mainitut toimet on tehty eli tilastot on otettu ja kirjastoyksikössä ei ole enää kiinni keskeneräisiä lainoja, varauksia ja kuljetuksia eikä kirjasto ole asiakastietueiden ja niteiden koti-/havaintokirjastona.
 
 ### Muuta huomioitavaa
