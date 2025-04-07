@@ -23,7 +23,8 @@
 | Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 | | 
 | Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | |
 | Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | |
-| Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | Lomalla 17.-23.6 & 22.7-11.8.2024 |
+| Lastun pääkäyttäjien yhteisposti | Lastu | kohatuki(ät)lahti(.)fi |
+| Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | |
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 |  |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
 | Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | |
