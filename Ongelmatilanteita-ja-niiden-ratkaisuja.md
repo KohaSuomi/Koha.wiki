@@ -99,3 +99,9 @@ onloan LIKE '0000-00-00%'
   * Tarkista löytyykö kannasta tällaisia ajamalla raportti [Niteet, joiden signumin perässä on ylimääräinen välilyönti](https://koha-suomi.fi/dokumentaatio/raporttikirjasto/#niteet-joiden-signumin-per%C3%A4ss%C3%A4-on-ylim%C3%A4%C3%A4r%C3%A4inen-v%C3%A4lily%C3%B6nti).
 * Haku voi myös palauttaa niteen, jonka tietueen nimekkeessä on ongelmallisia merkkejä, esim. `'J.V.J,..\ /`
   * Tietueen nimeke on muutettava.
+
+## Varaustyökalu palauttaa 500-virheen pop-upissa
+* Varauksia ladattaessa näytölle ilmestyy pop-up, jossa ilmoitetaan virheestä 500 ja varausten lataus jää pyörimään
+  * Pyydä kehittäjää tarkistamaan lokit palvelimelta
+  * Jos palvelimella näkyy seuraava virhe:
+`DBIx::Class::Storage::DBI::select_single(): Query returned more than one row.  SQL that returns multiple rows is DEPRECATED for ->find and ->single at ../Koha/Koha/Objects.pm line 95` biblioitems-taulussa  on mahdollisesti tietueita, joiden biblionumber on taulussa kahteen kertaan. Tarkista ja korjaa tietueet.
