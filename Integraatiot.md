@@ -270,12 +270,11 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-### OUTI (8/2024)
+### OUTI (4/2025)
 
 __Koha-API__
 
 * Ceepos - Koha-API
-* eMagz - Koha-API borrower/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Cineast - Koha-API borrower/status
@@ -284,7 +283,6 @@ __Koha-API__
 
 __Finna-API__
 
-* Ellibs - Finna API
 * Medici.tv - Finna API
 * OverDrive - Finna API
 * PressReader - Finna API
