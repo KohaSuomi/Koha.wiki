@@ -32,6 +32,7 @@
 | Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Lomalla 20.12.2024 - 29.12.2024|
 | Katariina Pohto | OUTI | koha(.)kirjasto(ät)ouka(.)fi / katariina(.)pohto(ät)ouka(.)fi | 044 703 7408 | Lomalla 7.7.-25.7.2025 |
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
+| Vaaran pääkäyttäjien yhteisposti | Vaara kohatuki(ät)joensuu(.)fi |
 | Päivi Knuutinen | Vaara | kohatuki(ät)joensuu(.)fi, paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | loma 7.7.-1.8.2025 |
 | Auli Rantasalo | Vaara | kohatuki(ät)joensuu(.)fi, auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |
 | Irina Halminen | Vaara | kohatuki(ät)joensuu(.)fi, irina.halminen(ät)joensuu(.)fi | 050 315 6595 |  |
