@@ -46,7 +46,7 @@
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 |
 | Mikko Liimatainen | Vaski | mikko(.)liimatainen(ät)turku(.)fi | 040 650 1046 |
-| Iina Niemi | Vaski | iina(.)niemi(ät)turku(.)fi | 044 907 5060 |
+| Iina Niemi | Vaski | iina(.)niemi(ät)turku(.)fi | 044 907 5060 | Lomalla 19.5.-25.5.2025, 14.7.-3.8.2025, 21.8.-24.8.2025 |
 
 ## Omistajakimppojen edustajat
 
