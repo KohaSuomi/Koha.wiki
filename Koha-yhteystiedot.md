@@ -33,7 +33,7 @@
 | Katariina Pohto | OUTI | koha(.)kirjasto(ät)ouka(.)fi / katariina(.)pohto(ät)ouka(.)fi | 044 703 7408 | Lomalla 7.7.-25.7.2025 |
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
 | Vaaran pääkäyttäjien yhteisposti | Vaara | kohatuki(ät)joensuu(.)fi |
-| Päivi Knuutinen | Vaara | paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | loma 7.7.-1.8.2025 |
+| Päivi Knuutinen | Vaara | paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | loma 7.7.-1.8.2025, 18.-22.9.2025 |
 | Auli Rantasalo | Vaara | auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |
 | Irina Halminen | Vaara | irina.halminen(ät)joensuu(.)fi | 050 315 6595 |  |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
@@ -43,7 +43,7 @@
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku(.)fi |
 | Anni Mäki-Mantila | Vaski | anni(.)maki-mantila(ät)turku(.)fi | 040 621 1654 | Lomalla 23.6.-13.7.2025, 4.-5.8.2025, 8.-14.9.2025 |
-| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 | Lomalla 2.7.- 3.8.2025 |
+| Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 |
 | Roosa Kyllönen | Vaski | roosa.kyllonen(ät)turku(.)fi | 044 907 2824 | Lomalla 11.6.-1.7.2025 |
 | Mikko Liimatainen | Vaski | mikko(.)liimatainen(ät)turku(.)fi | 040 650 1046 | Lomalla 26.5.-27.6.2025, 23.8.-7.9.2025 |
 | Iina Niemi | Vaski | iina(.)niemi(ät)turku(.)fi | 044 907 5060 | Lomalla 19.5.-25.5.2025, 14.7.-3.8.2025, 21.8.-24.8.2025 |
