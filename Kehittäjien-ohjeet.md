@@ -83,5 +83,6 @@ Tarkemmat yhteisön ohjeet löydät seuraavien linkkien takaa:
 * [Coding Guidelines](https://wiki.koha-community.org/wiki/Coding_Guidelines)
 * [Terminology](https://wiki.koha-community.org/wiki/Terminology)
 * [QA Test Tools](https://wiki.koha-community.org/wiki/QA_Test_Tools)
+* [Git bz configuration](https://wiki.koha-community.org/wiki/Git_bz_configuration)
 * [Submitting A Patch](https://wiki.koha-community.org/wiki/Submitting_A_Patch)
 * [Sign off on patches](https://wiki.koha-community.org/wiki/Sign_off_on_patches)
