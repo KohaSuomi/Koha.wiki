@@ -351,7 +351,7 @@ __Hankinta__
 
 __Asiakasviestintä__
 
-* Tekstiviestit - MyLink
+* Tekstiviestit - LinkMobility
 * Sähköposti - Postfix relay, palvelukanava.fi
 * Suomi.fi - KSMessaging/iPostPDF
 * Kirjeet - KSMessaging/iPostEPL
