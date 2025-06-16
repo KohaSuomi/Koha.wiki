@@ -351,10 +351,10 @@ __Hankinta__
 
 __Asiakasviestintä__
 
-* Tekstiviestit - LinkMobility
+* Tekstiviestit - MyLink
 * Sähköposti - Postfix relay, palvelukanava.fi
 * Suomi.fi - KSMessaging/iPostPDF
-* Kirjeet - KSMessaging/iPostEPL, Ropo Capital
+* Kirjeet - KSMessaging/iPostEPL
 
 __Muut (ei integraatiota)__
 
