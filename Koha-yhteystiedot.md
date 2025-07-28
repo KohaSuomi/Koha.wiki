@@ -3,7 +3,7 @@
 | Nimi | Tehtävä | Sijainti | Sähköpostiosoite | Puhelinnumero | Muuta |
 | --- | --- | --- | --- | --- | --- |
 | Ari Mäkiranta | Toimitusjohtaja | Joensuu    | ari(.)makiranta(ät)koha-suomi(.)fi | 050 330 3927 | Lomalla 14.7.-10.8.2025 |
-| Anneli Österman | Järjestelmäsuunnittelija | Oulu | anneli(.)osterman(ät)koha-suomi(.)fi | 0400 174 353 | Lomalla 23.6.-20.7.2025 |
+| Anneli Österman | Järjestelmäsuunnittelija | Oulu | anneli(.)osterman(ät)koha-suomi(.)fi | 0400 174 353 | Lomalla 25.-29.9.2025 |
 | Johanna Räisä | Vanahempi järjestelmäkehittäjä | Mikkeli | johanna(.)raisa(ät)koha-suomi(.)fi | 040 129 4285 | Lomalla 16.-22.6.2025 ja 7.7.-3.8.2025 |
 | Kodo Korkalo | Vanahempi järjestelmäkehittäjä | Oulu / Raasepori | kodo(.)korkalo(ät)koha-suomi(.)fi | 050 316 6577 | Lomalla 16.6.-4.7.2025 ja 28.7.-8.8.2025|
 | Pasi Kallinen | Järjestelmäkehittäjä | Kouvola | pasi(.)kallinen(ät)koha-suomi(.)fi | 0400 174 235 | Lomalla 11.8.-29.8.2025 |
