@@ -398,6 +398,7 @@ __Laskutus__
 * Revire (ent. Suomen Kuntaperintä) ja Svea-perintä - Finvoice3
 
 __Raportteri__
-* Turun kaupungin Tietovarasto
+* Emaileri
 * Kellutin (Weasel)
 * Rfid-harava -ohjelma
+* Turun kaupungin Tietovarasto
