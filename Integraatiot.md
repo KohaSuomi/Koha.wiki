@@ -13,6 +13,7 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Rajapi
 - Jos integraatioon käytetään SIP2oHTTPS:ää, pääkäyttäjä luo tunnuksen automaatille/ovikoneelle/Smartboxille [SIP2-tunnusten käsittelyohjeen](https://koha-suomi.fi/dokumentaatio/automaatit/#sip2-tunnusten-k%C3%A4sittelyohje) mukaisesti.
 - Jos integraatioon käytetään Finna-APIa, täytyy asia hoitaa Finnan ja/tai palveluntarjoajan kanssa. Pääkäyttäjät tai Finna-pääkäyttäjät voivat hoitaa tämän. Kohan päässä palvelun tai laitteen käyttöönotto ei aiheuta toimenpiteitä. 
 - Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä. 
+- Jos kehitysvaiheessa tarvitsee antaa pääsy Kohan liittymiin ulkopuolisille toimijoille, tarvitaan sitä varten asiakasvarmenne. Koha-Suomi voi toimittaa rajoitettuja asiakasvarmenteita tätä tarkoitusta varten, kimpan henkilöstön käyttöön tarkoitettua asiakasvarmennetta ei saa antaa ulkopuolisille.
 
 #### Integraatioiden tarvitsemat oikeudet
 
