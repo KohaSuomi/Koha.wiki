@@ -15,7 +15,7 @@ Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty
 
 | Nimi | Kuvaus | Käyttöpaikka | Linkki tietovarantoon | Tietovarannon ID | 
 | --- | --- | --- | --- | --- |
-| Add MARC field 001 | When cataloguing a new biblio record, automatically add field 001 if it is missing, by using the record biblionumber. |Paikalliskannat, Täti | [koha-plugin-add-marc-field-001](https://github.com/KohaSuomi/koha-plugin-add-marc-field-001) | KPM001 |
+|Add MARC field 001 | When cataloguing a new biblio record, automatically add field 001 if it is missing, by using the record biblionumber. |Paikalliskannat, Täti | [koha-plugin-add-marc-field-001](https://github.com/KohaSuomi/koha-plugin-add-marc-field-001) | KPM001 |
 |Authorised values endpoints | Adds enpoints for fetching/modifying Koha authorised values data | Paikalliskannat, Täti| [koha-plugin-authorised-values](https://github.com/KohaSuomi/koha-plugin-authorised-values) | KPAV | 
 |Auto Framework Code | Automatically figure out what framework code should be used for a record | Paikalliskannat| [koha-plugin-auto-framework-code](https://github.com/KohaSuomi/koha-plugin-auto-framework-code) | KPAFC |
 |borrowers/status endpoint | Adds borrowers/status authentication endpoint to Koha-Suomi REST API | Paikalliskannat| [koha-plugin-borrowersstatus](https://github.com/KohaSuomi/koha-plugin-borrowersstatus) | KPBS |
