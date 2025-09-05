@@ -155,7 +155,7 @@ Mitä kaikkea pitää ottaa huomioon, kun kirjastoyksikkö suljetaan pysyvästi?
 * Jäljelle jäävien lainojen lainauskirjaston ja havaintokirjaston muutos
   * Havaintokirjaston voi muuttaa erämuokkaus-työkalulla, lainauskirjaston muutos issues-tauluun vaatii työpyynnön kehittäjälle
   * Esim. Vaskissa jäljellä olevat lainat on käsitelty 6 kk kirjaston sulkemisen jälkeen, jolloin suurin osa lainoista on ehtinyt jo palautua ja muutettavia ei ole jäljellä paljoa
-* Kirjaston poistaminen kirjastoryhmistä, kellutussäännöistä, laina- ja maksusäännöistä, laskutusryhmistä
+* Kirjaston poistaminen kirjastoryhmistä, kellutussäännöistä, laina- ja maksusäännöistä, laskutusryhmistä, myöhästymisilmoitusten määrittelystä (työkalut)
   * OKM-tilastoryhmästä voi poistaa, kun tarvittavat tilastot on muodostettu seuraavan vuoden alussa
 * Kirjaston poisto Kohasta, kun edellä mainitut toimet on tehty eli tilastot on otettu ja kirjastoyksikössä ei ole enää kiinni keskeneräisiä lainoja, varauksia ja kuljetuksia eikä kirjasto ole asiakastietueiden ja niteiden koti-/havaintokirjastona.
 
