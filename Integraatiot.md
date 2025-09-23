@@ -269,7 +269,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-### OUTI (4/2025)
+### OUTI (9/2025)
 
 __Koha-API__
 
@@ -277,7 +277,7 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Cineast - Koha-API borrower/status
-* Varaamo - Koha-API borrower/status
+* Timmi - Koha-API borrower/status
 * WebKake - Koha-API
 
 __Finna-API__
