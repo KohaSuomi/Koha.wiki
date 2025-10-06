@@ -28,7 +28,7 @@ Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa ni
 
 HUOM! Ennen uuden kehityshaaran luomista sen tiedot tulee täyttää [Tuotannossa olevat branchit](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/ks-gitbranches-active.wikitext)-taulukkoon. Taulukosta löytyvät myös jo olemassa olevien kehityshaarojen järjestysnumerot. Uuden kehityshaaran järjestynumerona tulee aina käyttää _isointa_ mahdollista käytettävissä olevaa numeroa.
 
-Koha-Suomen kehityshaarat luodaan lähtökohtaisesti aina ks[version numero]-kehityshaaran pohjalta. Jos kyseessä on kuitenkin ominaisuus, joka on jollain tavalla riippuvainen toisen kehityshaaran koodista, kehityshaara on luotava tämän ominaisuuden kehityshaaran pohjalta
+Koha-Suomen kehityshaarat luodaan lähtökohtaisesti aina ks[version numero]-kehityshaaran pohjalta (esim. ks24, ks25). Jos kyseessä on kuitenkin ominaisuus, joka on jollain tavalla riippuvainen toisen kehityshaaran koodista, kehityshaara on luotava tämän ominaisuuden kehityshaaran pohjalta
 
 Koha-Suomen kehityshaarat eli branchit voidaan nimetä kahdella tavalla riippuen siitä, onko kyseessä Koha-Suomen oma ominaisuus vai yhteisöstä tuotu ominaisuus. Jos kyseessä on Koha-Suomi muutos, nimetään kehityshaara seuraavasti:
 
