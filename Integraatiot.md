@@ -275,6 +275,7 @@ __Koha-API__
 * Cineast - Koha-API borrower/status
 * Timmi - Koha-API borrower/status
 * WebKake - Koha-API
+* Aikalocker, palvelulokero - Koha-API borrower/status
 
 __Finna-API__
 
