@@ -162,12 +162,11 @@ __Asiakasviestintä__
 * Tekstiviestit - ArenaInteractive oy
 * Sähköpostit - Postfix relay, palvelukanava.fi
 
-### Lappi (10/2024)
+### Lappi (7.10.2025)
 
 __Koha-API__
 
 * Ceepos - Koha-API 
-* eMagz - Koha-API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
@@ -177,7 +176,6 @@ __Koha-API__
 
 __Finna-API__
 
-* Ellibs - Finna-API
 * Medici.tv - Finna-API
 * OverDrive - Finna API
 * PressReader - Finna API
