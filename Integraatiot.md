@@ -149,7 +149,6 @@ __Koha-API__
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Varaamo (Kouvola) - Koha-API borrower/status
 * Kirjastokorttitulostus (Kouvola, Kotka) - Koha-API borrowers/status, Canon
-* Hublet (Kotka) - Koha-API borrowers/status
 
 __Hankinta__
 
