@@ -172,6 +172,7 @@ __Koha-API__
 * Varaamo - Koha-API borrowers/status
 * Cineast - Koha-API borrower/status
 * WebKake - Koha-API
+* Smartbox - Koha-API sipmessages
 
 __Finna-API__
 
