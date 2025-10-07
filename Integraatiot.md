@@ -92,7 +92,6 @@ __Muut (ei integraatiota)__
 
 __Koha-API__
 
-* eMagz - Koha API borrowers/status
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Cineast - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
