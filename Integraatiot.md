@@ -144,9 +144,9 @@ __Koha-API__
 * Finna Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Haminan kaupunkisovellus (Hion Digital [ent. Geniem oy]) - Koha-API ?
 * Cineast - Koha-API borrowers/status
-* Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrower/status
+* Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Varaamo (Kouvola) - Koha-API borrower/status
+* Varaamo (Kouvola) - Koha-API borrowers/status
 * Kirjastokorttitulostus (Kouvola, Kotka) - Koha-API borrowers/status, Canon
 
 __Hankinta__
@@ -170,7 +170,7 @@ __Koha-API__
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Varaamo - Koha-API borrowers/status
-* Cineast - Koha-API borrower/status
+* Cineast - Koha-API borrowers/status
 * WebKake - Koha-API
 * Smartbox - Koha-API sipmessages
 
@@ -273,10 +273,10 @@ __Koha-API__
 * Ceepos - Koha-API
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Cineast - Koha-API borrower/status
-* Timmi - Koha-API borrower/status
+* Cineast - Koha-API borrowers/status
+* Timmi - Koha-API borrowers/status
 * WebKake - Koha-API
-* Aikalocker, palvelulokero - Koha-API borrower/status
+* Aikalocker, palvelulokero - Koha-API borrowers/status
 
 __Finna-API__
 
@@ -331,7 +331,7 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Joensuun kaupunkisovellus (HionDigital) - Koha-API
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha API sipmessages, IPSEC/SIP2
-* Hublet - Koha-API borrower/status
+* Hublet - Koha-API borrowers/status
 * Toveri-ovikoneet - Koha-API sstatus, Toveri-plugin
 * WebKake - Koha-API
 
