@@ -61,7 +61,6 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages / IPSEC SIP2
-* Kirjastokino - Koha-API borrowers/status
 * Viddla - Koha-API borrowers/status
 * WebKake - Koha-API
 
