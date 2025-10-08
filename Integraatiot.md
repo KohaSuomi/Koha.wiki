@@ -330,7 +330,6 @@ __Koha-API__
 * Finna - Koha API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Joensuun kaupunkisovellus (HionDigital) - Koha-API
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha API sipmessages, IPSEC/SIP2
-* Hublet - Koha-API borrowers/status
 * Toveri-ovikoneet - Koha-API sstatus, Toveri-plugin
 * WebKake - Koha-API
 
