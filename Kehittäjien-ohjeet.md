@@ -86,3 +86,13 @@ Tarkemmat yhteisön ohjeet löydät seuraavien linkkien takaa:
 * [Git bz configuration](https://wiki.koha-community.org/wiki/Git_bz_configuration)
 * [Submitting A Patch](https://wiki.koha-community.org/wiki/Submitting_A_Patch)
 * [Sign off on patches](https://wiki.koha-community.org/wiki/Sign_off_on_patches)
+
+## Koha-Suomen liitännäiset
+
+Koha-Suomen liitännäisten kehityshaarojen luomisessa ja nimeämisessä noudatetaan seuraavia käytäntöjä:
+* master/main: 
+  * kehitystyötä varten tarkoitettu kehityshaara, joka on käytössä vain testeillä ja nexteillä
+* versiohaara:
+  * tuotannoissa käytössä oleva kehityshaara, joka sisältää vain tuotantokelpoista koodia
+  * nimetään aina kunkin käytössä olevan Kohan version mukaan, esim. ks24, ks25.
+
