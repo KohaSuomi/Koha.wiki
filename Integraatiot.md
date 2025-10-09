@@ -124,6 +124,11 @@ __Laskutus__
 * Provincia/Mäntsälän kunta
 * Monetra/Tuusulan kunta
 
+__Muut (ei integraatiota)__
+
+* Naxos Music Library - korttiavaruus, ei integraatiota
+* Naxos Video Library - korttiavaruus, ei integraatiota
+
 ### Kyyti
 
 __Finna-API__
