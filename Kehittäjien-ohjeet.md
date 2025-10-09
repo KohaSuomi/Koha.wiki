@@ -96,3 +96,8 @@ Koha-Suomen liitännäisten kehityshaarojen luomisessa ja nimeämisessä noudate
   * tuotannoissa käytössä oleva kehityshaara, joka sisältää vain tuotantokelpoista koodia
   * nimetään aina kunkin käytössä olevan Kohan version mukaan, esim. ks24, ks25.
 
+Liitännäisten kehitystyössä ja muutostiedostojen nimeämisessä noudatetaan mielellään samoja käytäntöjä Koha-tietovarantoihin tehtävässä kehitystyössä:
+
+`[Tiketin tietovarannon ID]-[tiketin numero]: [Kuvaava otsikko]` 
+
+Liitännäisen ID löytyy liitännäisen tietovarannon kuvauksesta sekä sivulta [Tietovarannot ja liitännäiset](https://github.com/KohaSuomi/Koha/wiki/Tietovarannot-ja-liit%C3%A4nn%C3%A4iset).
