@@ -88,7 +88,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 
-### Kirkes
+### Kirkes (10/2025)
 
 __Koha-API__
 
@@ -123,14 +123,6 @@ __Laskutus__
 * Sarastia/Järvenpään kaupunki
 * Provincia/Mäntsälän kunta
 * Monetra/Tuusulan kunta
-
-__Muut (ei integraatiota)__
-
-* Naxos Music Library - korttiavaruus, ei integraatiota
-* Naxos Music Library Jazz - korttiavaruus, ei integraatiota
-* Naxos Music Library World - korttiavaruus, ei integraatiota
-* Naxos Video Library - korttiavaruus, ei integraatiota
-* Epress sanomalehdet - käytössä vain kirjaston koneilla 
 
 ### Kyyti
 
