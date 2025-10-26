@@ -366,6 +366,7 @@ __Koha-API__
 * Optima Locker - Koha-API borrowers/status
 * Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders
 * Tunnistamo - Koha-API oauth, patrons/*
+* Lainaus- ja palautusautomaatit, ovikoneet, Aikalocker (ent. Smartbox) - Koha-API sipmessages
 
 __Finna-API__
 
