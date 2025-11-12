@@ -1,16 +1,18 @@
-## Koha-Suomen muutostiedostojen otsikointi
+## Muutostiedostojen otsikointi
+
+### Koha-Suomen muutostiedostojen otsikointi
 
 Koha-Suomen ominaisuuksia sisältävät muutostiedostot eli patchit tulee nimetä seuraavasti:
 
 `[Tiketin tietovarannon ID]-[tiketin numero]: [Kuvaava otsikko]`
 
-Esimerkki, Koha-tietovarannossa sijaitsevan tiketin 1234 muutostiedosto nimetään seuraavasti:
+Esimerkiksi, Koha-tietovarannossa sijaitsevan tiketin 1234 muutostiedosto nimetään seuraavasti:
 
 `KOHA-1234: Tämä on esimerkki`
 
 Tietovarannon ID löytyy tietovarannon kuvauksesta sekä sivulta [Tietovarannot ja liitännäiset](https://github.com/KohaSuomi/Koha/wiki/Tietovarannot-ja-liit%C3%A4nn%C3%A4iset). Jos tietovarannolla ei ole vielä lyhennettä, on sellainen kehitettävä ennen kuin muutos viedään testeille. 
 
-## Yhteisön muutostiedostojen nimeäminen
+### Yhteisön muutostiedostojen otsikointi
 
 Yhteisössä muutostiedostot nimetään seuraavasti:
 
@@ -24,13 +26,25 @@ Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa ni
 
 `DO NOT PUSH! Schema changes`
 
-## Koha-Suomen kehityshaarojen luominen ja nimeäminen
+## Kehityshaarojen luominen ja nimeäminen
+
+### Koha-Suomen kehityshaarojen luominen ja nimeäminen
 
 HUOM! Ennen uuden kehityshaaran luomista sen tiedot tulee täyttää [Tuotannossa olevat branchit](https://github.com/KohaSuomi/koha-suomi-utility/blob/master/docs/ks-gitbranches-active.wikitext)-taulukkoon. Taulukosta löytyvät myös jo olemassa olevien kehityshaarojen järjestysnumerot. Uuden kehityshaaran järjestynumerona tulee aina käyttää _isointa_ mahdollista käytettävissä olevaa numeroa.
 
-Koha-Suomen kehityshaarat luodaan lähtökohtaisesti aina ks[version numero]-kehityshaaran pohjalta (esim. ks24, ks25). Jos kyseessä on kuitenkin ominaisuus, joka on jollain tavalla riippuvainen toisen kehityshaaran koodista, kehityshaara on luotava tämän ominaisuuden kehityshaaran pohjalta
+Koha-Suomen kehityshaarat luodaan lähtökohtaisesti aina ks[version numero]-kehityshaaran pohjalta (esim. ks24, ks25). Jos kyseessä on kuitenkin ominaisuus, joka on jollain tavalla riippuvainen toisen kehityshaaran koodista, kehityshaara on luotava tämän ominaisuuden kehityshaaran pohjalta.
 
-Koha-Suomen kehityshaarat eli branchit voidaan nimetä kahdella tavalla riippuen siitä, onko kyseessä Koha-Suomen oma ominaisuus vai yhteisöstä tuotu ominaisuus. Jos kyseessä on Koha-Suomi muutos, nimetään kehityshaara seuraavasti:
+1. Kun teet uusia ominaisuuksia tietovarantoon, luo muutokselle ensin oma kehityshaara seuraavasti:
+
+* Siirry ensin siihen kehityshaaraan, jonka pohjalta uusi kehityshaara tulee luoda
+
+`git checkout ks[version numero]` TAI `git checkout [kehityshaara]`
+
+2. Luo uusi kehityshaara seuraavia nimeämiskäytäntöjä noudattaen:
+
+`git checkout -b [kehityshaara]`
+
+**Koha-Suomen kehityshaarat** voidaan nimetä kahdella tavalla riippuen siitä, onko kyseessä Koha-Suomen oma ominaisuus vai yhteisöstä tuotu ominaisuus. Jos kyseessä on Koha-Suomi muutos, nimetään kehityshaara seuraavasti:
 
 `ksdev/ks-[kehityshaaran järjestysnumero]-[tietovarannon ID]-[tiketin numero]-[lyhyt kuvaus]`
 
@@ -38,13 +52,68 @@ Esimerkki:
 
 `ksdev/ks-9999-KOHA-1234-this-is-an-example`
 
-Yhteisöstä tuotujen ominaisuuksien kehityshaarat nimetään seuraavasti:
+**Yhteisöstä** tuotujen ominaisuuksien kehityshaarat nimetään seuraavasti:
 
 `ksdev/ks-[kehityshaaran järjestysnumero]-bug-[yhteisön bugzillan tiketin numero]-[lyhyt kuvaus]`
 
 Esimerkki:
 
 `ksdev/ks-9999-bug-12345-this-is-an-example`
+
+3. Tehtyäsi muutokset tarkista että build-release.sh skriptin ajaminen onnistuu ilman virheitä.
+* siirry ensin nykyiseen build-kehityshaaraan
+* aja build-release.sh
+
+4. Jos build-release.sh:n ajaminen onnistui ilman ongelmia, lisää kehityshaara Koha-tietovarantoo
+
+`git push origin [kehityshaara]`
+
+## Utilityn päivittäminen
+
+1. Kun rupeat tekemään uusia ominaisuuksia utilityyn, luo muutokselle ensin oma kehityshaara development-haarasta
+
+Siirry ensin development-haaraan ja päivitä se:
+
+`git checkout development`
+
+`git pull origin development`
+
+Luo uusi kehityshaara
+
+`git checkout -b [KEHITYSHAARA]`
+
+2. Tee taikasi uuteen kehityshaaraan.
+3. Kun taiat on tehty, vie tekemäsi muutokset development-haaraan.
+
+`git checkout development`
+
+`git rebase [KEHITYSHAARA]`
+
+HUOM! Varmista ensin, että development-haaraan ei ole tullut muutoksia. Jos on, päivitä development-haara ja tuo samat muutokset myös kehityshaaraasi näin:
+
+`git checkout development`
+
+`git pull origin development`
+
+`git checkout [KEHITYSHAARA]`
+
+`git rebase development`
+
+Jos tässä kohtaan tulee merge conflict, muokkaa koodiasi sen mukaisesti.
+
+4. Vie päivitetty development-haara GitHubiin:
+
+`git push origin development`
+
+5. Kun uusi ominaisuus on testattu ja todettu toimivaksi, vie ominaisuus master-haaraan:
+
+Päivitä ensin master-haara
+
+`git checkout master`
+
+`git pull origin master`
+
+`git rebase development`
 
 ## Koha-Suomen koodin checklist
 
@@ -69,7 +138,7 @@ Yllä olevan Koha-Suomen checklistin lisäksi muista nämä:
 * Yhteisön qa-test-tools on hyvä apuväline omien patchien testaamiseen ennen yhteisöön vientiä. Asennusohjeet löydät [täältä](https://wiki.koha-community.org/wiki/QA_Test_Tools).
 * Varmista koodisi oikea muotoilu perl-tidylla.
 
-### Muutostiedoston vieminen Bugzillaan:
+### Muutostiedoston vieminen yhteisön Bugzillaan
 
 1. klikkaa "Add an attachment"
 2. liitä muutostiedosto
