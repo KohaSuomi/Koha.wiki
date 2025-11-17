@@ -361,12 +361,12 @@ __Koha-API__
 * Cineast - Koha-API borrowers/status
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
 * Hublet - Koha-API borrowers/status
+* Kellutin - Koha-API transfers
 * Kirjastokorttitulostus - Koha-API borrowers/status, Canon
-* Lainaus- ja palautusautomaatit ja ovikoneet - Koha-API sipmessages, IPSEC/SIP2
+* Lainaus- ja palautusautomaatit, ovikoneet, Aikalocker (ent. Smartbox) - Koha-API sipmessages
 * Optima Locker - Koha-API borrowers/status
 * Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders
 * Tunnistamo - Koha-API oauth, patrons/*
-* Lainaus- ja palautusautomaatit, ovikoneet, Aikalocker (ent. Smartbox) - Koha-API sipmessages
 
 __Finna-API__
 
