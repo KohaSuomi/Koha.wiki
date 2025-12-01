@@ -115,6 +115,72 @@ Päivitä ensin master-haara
 
 `git rebase development`
 
+## Kehityshaarojen muutosten muokkaus ja poistaminen 
+
+Jos kehityshaarassa olevaa muutosta on tarpeellista muokata tai poistaa se kokonaan, onnistuu se kätevimmin `rebase-komennolla`.
+
+1. Siirry Koha-tietovarantoon ja vaihda siellä kehityshaaraksi muokattavaan haaraan.
+
+`git checkout [kehityshaara]`
+
+2. Avaa tig-näkymä komennolla `tig`.
+3. Siirry siihen committiin jota haluat muokata tai poistaa ja kopio commitin `sha` näytön vasemmasta alareunasta.
+4. Poistu tig-näkymästä.
+5. Siirry rebase interactive toiminnallisuuteen, joka avautuu käyttämääsi tekstieditoriin.
+
+`git rebase -i [kopiotu sha]~`
+
+HUOM! Käytä `~`-merkkiä, jotta rebase-toiminto näyttää myös commitin jota haluat muokata. Ilman `~`-merkkiä, rebase-näkymässä näkyvät vain valitsemaasi committia seuraavat commitit.
+
+6. Riippuen siitä mitä olet tekemässä, valitse jokin seuraavista lähestymistavoista:
+
+### Muutoksen lisääminen committiin
+
+Jos haluat **lisätä committiin** muutoksia, toimi seuraavasti.
+   1. Vaihda commitin edessä oleva kirjain e:ksi ja tallenna ja poistu editorista (vaihtelee editorin mukaan).
+   2. Tee haluamasi muutokset ja lisää ne committiin:
+
+`git add [muokattu tiedosto]`
+
+`git commit --amend` 
+   
+`git rebase --continue` 
+
+   3. Jos muokkaus vaikuttaa muihin committeihin, korjaa mahdolliset merge conflictit.
+
+### Muutoksen muokkaaminen tai poistaminen commitista
+
+Jos haluat **poistaa muutoksia commitista muokkauksen yhteydessä**, toimi seuraavasti:
+   1. Vaihda commitin edessä oleva kirjain e:ksi ja tallenna ja poistu editorista (vaihtelee editorin mukaan).
+   2. Aja seuraava komento, joka palauttaa commitissa olevat muutokset `staged-tilaan`. 
+
+`git reset --soft HEAD`
+
+   3. Tarkista komennolla `git status` `staged-tilaan` palautetut tiedostot ja valitse niistä ne joita haluat muokata tai joiden muutoksen haluat poistaa ja palauta tiedostot `unstaged-tilaan`:
+
+`git restore --staged [tiedostot]`   
+
+   4a. **Poista** muutokset haluamistasi tiedostoista seuraavasti:
+
+`git restore [tähän kaikki commitista poistettavat tiedostot]`
+
+   4b. **Muokkaa** tiedostoa lisäämällä siihen muutoksesi ja ajamalla:
+
+`git add [muokattu tiedosto]` 
+
+5. Kun olet tehnyt haluamasi muutokset ja poistot, palauta commit (voit nyt muokata myös muutoksen commit  messagea):
+
+`git commit -c ORIG_HEAD`
+
+6. Tallenna ja sulje editori.
+
+### Koko commitin poistaminen 
+
+Jos haluat **poistaa commitin**, toimi seuraavasti:
+   1. Vaihda commitin edessä oleva kirjain d:ksi ja tallenna ja poistu editorista (vaihtelee editorin mukaan).
+   2. Commitin tulisi nyt olla poistettu. 
+   3. Jos poistaminen vaikuttaa muihin committeihin, korjaa mahdolliset merge conflictit.
+
 ## Koha-Suomen koodin checklist
 
 Ennen kuin laitat koodia GitHubiin muistathan nämä:
