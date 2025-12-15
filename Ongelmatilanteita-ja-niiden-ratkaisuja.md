@@ -105,3 +105,10 @@ onloan LIKE '0000-00-00%'
   * Pyydä kehittäjää tarkistamaan lokit palvelimelta
   * Jos palvelimella näkyy seuraava virhe:
 `DBIx::Class::Storage::DBI::select_single(): Query returned more than one row.  SQL that returns multiple rows is DEPRECATED for ->find and ->single at ../Koha/Koha/Objects.pm line 95` biblioitems-taulussa  on mahdollisesti tietueita, joiden biblionumber on taulussa kahteen kertaan. Tarkista ja korjaa tietueet.
+
+## Indeksointi ei valmistu taustatöiden kautta
+* Näkyy esim. niin, että niteiden massapoisto ei koskaan valmistu, vaam työ jää Kohassa roikkumaan new-tilaan.
+* Kehittäjille: Jollakin log-tiedostolla ei mahdollisesti ole oikeudet kunnossa.
+  * Tarkista tilanne ajamalla käsin skripti es_indexer_daemon.pl
+  * Jos skriptin ajo ilmoittaa, ettei jotain log-tiedostoa pystytä avaamaan, tarkista tiedoston oikeudet ja korjaa ne tarvittaessa.
+  * Käynnistä tämän jälkeen taustatyöt uudestaan.
