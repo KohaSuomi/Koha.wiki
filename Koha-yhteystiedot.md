@@ -14,7 +14,7 @@
 
 | Nimi | Kimppa | Sähköpostiosoite | Puhelinnumero | Muuta |
 |---|---|---|---|---|
-| Erika Miettinen | Kirkes | erika(.)miettinen(ät)tuusula(.)fi | 040 314 3455 | Lomalla 18.8.-14.9.2025
+| Erika Miettinen | Kirkes | erika(.)miettinen(ät)tuusula(.)fi | 040 314 3455 
 | Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 |  |
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 | loma 9.6.-27.7. |
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | loma 14.7.-10.8. | 
