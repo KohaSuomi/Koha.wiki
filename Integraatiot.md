@@ -277,7 +277,7 @@ __Koha-API__
 __Finna-API__
 
 * Medici.tv - Finna API
-* OverDrive - Finna API (käytössä 14.12.2025 asti)
+* OverDrive - Finna API (käyttö päättynyt 14.12.2025)
 * PressReader - Finna API
 * Rockway - Finna API
 * ePress - IP-tunnistautuminen
