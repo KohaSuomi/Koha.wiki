@@ -39,7 +39,7 @@
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
 | Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | Lomalla 8.8-18.8.2024
 | Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 | Lomalla 6.6–30.6
-| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Lomalla 21.7.-8.8. |
+| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Lomalla 5.-9.1.2026 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | Lomalla 16.6.-11.7., 4.-8.8. |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku(.)fi |
 | Anni Mäki-Mantila | Vaski | anni(.)maki-mantila(ät)turku(.)fi | 040 621 1654 | Lomalla 23.6.-13.7.2025, 4.-5.8.2025, 8.-14.9.2025 |
