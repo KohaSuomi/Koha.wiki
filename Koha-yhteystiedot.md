@@ -19,10 +19,9 @@
 | Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 | loma 9.6.-27.7. |
 | Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | loma 14.7.-10.8. | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
-| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 |lomalla 29.12.-4.1.  | 
-| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 |lomalla 29.-31.12., 12.1.,26.1., 9.2., 23.2., 9.3., 23.3., 13.4., 30.4.| 
-| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 |lomalla 22.-23.12. |
-| Noora Suvanto | Lappi | noora(.)suvanto(ät)ylitornio(.)fi | 040 713 2766 | lomalla 22.-23.12. |
+| Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 || 
+| Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 |lomalla 12.1.,26.1., 9.2., 23.2., 9.3., 23.3., 13.4., 30.4.| 
+| Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | |
 | Lastun pääkäyttäjien yhteisposti | Lastu | kohatuki(ät)lahti(.)fi |
 | Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | Lomalla 14.-22.6. ja 19.7.-10.8. |
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 | Lomalla 20.6.-13.7. ja 9.8.-17.8. |
