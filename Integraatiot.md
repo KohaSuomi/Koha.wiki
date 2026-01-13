@@ -262,7 +262,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-### OUTI (10/2025)
+### OUTI (1/2026)
 
 __Koha-API__
 
@@ -277,7 +277,6 @@ __Koha-API__
 __Finna-API__
 
 * Medici.tv - Finna API
-* OverDrive - Finna API (käyttö päättynyt 14.12.2025)
 * PressReader - Finna API
 * Rockway - Finna API
 * ePress - IP-tunnistautuminen
