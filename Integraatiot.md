@@ -88,7 +88,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * Naxos Music Library World - korttiavaruus, ei integraatiota
 
-### Kirkes (10/2025)
+### Kirkes (1/2026)
 
 __Koha-API__
 
@@ -96,6 +96,7 @@ __Koha-API__
 * Cineast - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Kirjastokorttitulostus (Canon) - Koha-API borrowers/status
+* Puppe
 
 __Finna-API__
 
