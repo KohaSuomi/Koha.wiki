@@ -15,6 +15,10 @@ Integraation tyypistä riippuen voidaan tarvita erilaisia toimenpiteitä. Rajapi
 - Jos asiakkaan tunnistautuminen perustuu korttiavaruuteen tai korttisarjaan, täytyy asia hoitaa palveluntarjoajan päässä. Varsinaista integraatiota Kohaan ei tässä tapauksessa ole eikä palvelun tai laitteen käyttöönotto aiheuta toimenpiteitä Kohan päässä. 
 - Jos kehitysvaiheessa tarvitsee antaa pääsy Kohan liittymiin ulkopuolisille toimijoille, tarvitaan sitä varten asiakasvarmenne. Koha-Suomi voi toimittaa rajoitettuja asiakasvarmenteita tätä tarkoitusta varten, kimpan henkilöstön käyttöön tarkoitettua asiakasvarmennetta ei saa antaa ulkopuolisille.
 
+#### API-avaimien säännöllinen kierrättäminen
+
+API-aivaimet olisi hyvä vaihtaa säännöllisesti kerran vuodessa.
+
 #### Integraatioiden tarvitsemat oikeudet
 
 - Finna (Discovery interface)
