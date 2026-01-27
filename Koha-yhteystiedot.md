@@ -36,8 +36,8 @@
 | Auli Rantasalo | Vaara | auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |loma 9.6.-6.7.2025, 7.-8.8.25, 26.-30.9.25
 | Irina Halminen | Vaara | irina.halminen(ät)joensuu(.)fi | 050 315 6595 | Lomalla 19.6., 26.6.-21.7.2025  |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
-| Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | Lomalla 8.8-18.8.2024
-| Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 | Lomalla 6.6–30.6
+| Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | 
+| Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 | 
 | Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Lomalla 5.-9.1.2026 |
 | Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | Lomalla 16.6.-11.7., 4.-8.8. |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku(.)fi |
