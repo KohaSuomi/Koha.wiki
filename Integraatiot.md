@@ -369,6 +369,7 @@ __Koha-API__
 * Kellutin - Koha-API transfers
 * Kirjastokorttitulostus - Koha-API borrowers/status, Canon
 * Lainaus- ja palautusautomaatit, ovikoneet, Aikalocker (ent. Smartbox) - Koha-API sipmessages
+* MyPC - Koha-API oauth/token, auth/password/validation, patrons, patron_categories
 * Optima Locker - Koha-API borrowers/status
 * Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders
 * Tunnistamo - Koha-API oauth, patrons/*
