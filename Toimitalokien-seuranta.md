@@ -49,7 +49,6 @@ Alla on esimerkkejä tapahtumista, joita kannattaa seurata Koha-järjestelmän a
 
 ## 4. Lokitietojen säilytys ja suojaus
 
-- Lokitietoja tulee säilyttää vähintään 2 vuotta.
 - Lokitiedot tulee suojata luvattomalta käytöltä.
 - Lokitietojen katseluoikeudet vain valituille henkilöille.
 
