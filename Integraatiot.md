@@ -38,6 +38,11 @@ API-aivaimet olisi hyvä vaihtaa säännöllisesti kerran vuodessa.
   - order_manage
   - order_manage_all
   - vendors_manage
+- Toshiba MyPC
+  - manage_patron_categories
+  - api_validate_password
+  - list_borrowers
+  - view_borrower_infos_from_any_libraries
 - Tunnistamo
   - borrowers
 - Webkake
