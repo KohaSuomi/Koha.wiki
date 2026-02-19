@@ -1,31 +1,3 @@
-## Muutostiedostojen otsikointi
-
-### Koha-Suomen muutostiedostojen otsikointi
-
-Koha-Suomen ominaisuuksia sisältävät muutostiedostot eli patchit tulee nimetä seuraavasti:
-
-`[Tiketin tietovarannon ID]-[tiketin numero]: [Kuvaava otsikko]`
-
-Esimerkiksi, Koha-tietovarannossa sijaitsevan tiketin 1234 muutostiedosto nimetään seuraavasti:
-
-`KOHA-1234: Tämä on esimerkki`
-
-Tietovarannon ID löytyy tietovarannon kuvauksesta sekä sivulta [Tietovarannot ja liitännäiset](https://github.com/KohaSuomi/Koha/wiki/Tietovarannot-ja-liit%C3%A4nn%C3%A4iset). Jos tietovarannolla ei ole vielä lyhennettä, on sellainen kehitettävä ennen kuin muutos viedään testeille. 
-
-### Yhteisön muutostiedostojen otsikointi
-
-Yhteisössä muutostiedostot nimetään seuraavasti:
-
-`Bug [yhteisön bugzillan tiketin numero]: [Kuvaava otsikko]` 
-
-Esimerkki:
-
-`Bug 12345: This is an example`
-
-Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa nimeämistapaa. Virheellisestä otsikoinnista ilmoitetaan qa-tools-työkalussa. Poikkeuksena tästä ovat skeemamuutokset, joita ei ole tarkoitus lisätä sellaisenaan yhteisön main-kehityshaaraan. Ne nimetään seuraavasti: 
-
-`DO NOT PUSH! Schema changes`
-
 ## Kehityshaarojen luominen ja nimeäminen
 
 ### Koha-Suomen kehityshaarojen luominen ja nimeäminen
@@ -67,6 +39,34 @@ Esimerkki:
 4. Jos build-release.sh:n ajaminen onnistui ilman ongelmia, lisää kehityshaara Koha-tietovarantoo
 
 `git push origin [kehityshaara]`
+
+## Muutostiedostojen otsikointi
+
+### Koha-Suomen muutostiedostojen otsikointi
+
+Koha-Suomen ominaisuuksia sisältävät muutostiedostot eli patchit tulee nimetä seuraavasti:
+
+`[Tiketin tietovarannon ID]-[tiketin numero]: [Kuvaava otsikko]`
+
+Esimerkiksi, Koha-tietovarannossa sijaitsevan tiketin 1234 muutostiedosto nimetään seuraavasti:
+
+`KOHA-1234: Tämä on esimerkki`
+
+Tietovarannon ID löytyy tietovarannon kuvauksesta sekä sivulta [Tietovarannot ja liitännäiset](https://github.com/KohaSuomi/Koha/wiki/Tietovarannot-ja-liit%C3%A4nn%C3%A4iset). Jos tietovarannolla ei ole vielä lyhennettä, on sellainen kehitettävä ennen kuin muutos viedään testeille. 
+
+### Yhteisön muutostiedostojen otsikointi
+
+Yhteisössä muutostiedostot nimetään seuraavasti:
+
+`Bug [yhteisön bugzillan tiketin numero]: [Kuvaava otsikko]` 
+
+Esimerkki:
+
+`Bug 12345: This is an example`
+
+Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa nimeämistapaa. Virheellisestä otsikoinnista ilmoitetaan qa-tools-työkalussa. Poikkeuksena tästä ovat skeemamuutokset, joita ei ole tarkoitus lisätä sellaisenaan yhteisön main-kehityshaaraan. Ne nimetään seuraavasti: 
+
+`DO NOT PUSH! Schema changes`
 
 ## Utilityn päivittäminen
 
