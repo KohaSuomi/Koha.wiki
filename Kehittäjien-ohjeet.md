@@ -9,7 +9,7 @@ Koha-Suomi käyttää Githubia tiketöinnissä ja kehityksessä.
 3. Lisää omassa koneessa Gitin username ja email omaan Koha-kehityshakemistoon.
    * https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git
    * https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address
-4. Tee itsellesi Personal access token, jolla voit työntää kehitystä Githubiin. (Uusi tokenia säännöllisesti, ei ikuista voimassa oloa)
+4. Tee itsellesi Personal access token, jolla voit työntää kehitystä Githubiin. (Uusi tokenia säännöllisesti, ei ikuista voimassaoloa)
    * https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic
 ## Kehityshaarojen luominen ja nimeäminen
 
