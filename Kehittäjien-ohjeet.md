@@ -1,3 +1,16 @@
+## Element-viestintäpalvelu
+Koha-Suomella on käytössä [Element.io](http://element.io/) viestintäpalvelu, missä käydään kehitykseen liittyviä keskusteluja. 
+1. Tee itsellesi tunnukset palveluun.
+2. Pyydä Koha-Suomen henkilökuntaa lisämään sinut huoneisiin.
+## Git-versionhallinta
+Koha-Suomi käyttää Githubia tiketöinnissä ja kehityksessä.
+1. Tee itsellesi tunnukset Githubiin.
+2. Pyydä Koha-Suomen henkilökuntaa lisäämään sinulle oikeuksia.
+3. Lisää omassa koneessa Gitin username ja email omaan Koha-kehityshakemistoon.
+   * https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git
+   * https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address
+4. Tee itsellesi Personal access token, jolla voit työntää kehitystä Githubiin. (Uusi tokenia säännöllisesti, ei ikuista voimassa oloa)
+   * https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic
 ## Kehityshaarojen luominen ja nimeäminen
 
 ### Koha-Suomen kehityshaarojen luominen ja nimeäminen
