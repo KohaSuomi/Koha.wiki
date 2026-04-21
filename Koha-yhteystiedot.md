@@ -33,9 +33,9 @@
 | Katariina Pohto | OUTI | koha(.)kirjasto(ät)ouka(.)fi / katariina(.)pohto(ät)ouka(.)fi | 044 703 7408 | Lomalla 7.7.-25.7.2025 |
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
 | Vaaran pääkäyttäjien yhteisposti | Vaara | kohatuki(ät)joensuu(.)fi |
-| Päivi Knuutinen | Vaara | paivi(.)knuutinen(ät)joensuu(.)fi | 050 441 2247 | loma 7.7.-1.8.2025, 18.-22.9.2025 |
-| Auli Rantasalo | Vaara | auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |loma 9.6.-6.7.2025, 7.-8.8.25, 26.-30.9.25
-| Irina Halminen | Vaara | irina.halminen(ät)joensuu(.)fi | 050 315 6595 | Lomalla 19.6., 26.6.-21.7.2025  |
+| Hanna Hyttinen | Vaara | hanna(.)hyttinen(ät)joensuu(.)fi | 050 441 2247 |  |
+| Auli Rantasalo | Vaara | auli(.)rantasalo(ät)joensuu(.)fi | 050 310 9746 |  |
+| Irina Halminen | Vaara | irina.halminen(ät)joensuu(.)fi | 050 315 6595 |  |
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
 | Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | 
 | Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 | 
