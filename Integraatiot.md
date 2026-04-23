@@ -224,6 +224,9 @@ __Hankinta__
 __Laskutus__
 * Raindance
 
+__Raportteri__
+* RFID-harava -ohjelma
+
 __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus
