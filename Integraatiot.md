@@ -201,7 +201,7 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
-### Lastu
+### Lastu (04/26)
 
 __Koha-API__
 * Cineast - Koha-API borrowers/status
