@@ -281,8 +281,9 @@ __Koha-API__
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
 * Cineast - Koha-API borrowers/status
 * Timmi - Koha-API borrowers/status
-* WebKake - Koha-API
+* WebKake - Koha-API (Poistuu käytöstä 5/2026)
 * Aikalocker, palvelulokero - Koha-API borrowers/status
+* Hublet - Koha-API borrowers/status
 
 __Finna-API__
 
