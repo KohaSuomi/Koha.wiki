@@ -327,6 +327,10 @@ __Asiakasviestintä__
 * Tekstiviestit - LINK Mobility
 * Kirjeet - Print-plugin, ei integraatioita
 
+__Laskutus__
+
+* ei integraatioita
+
 ### Vaara
 
 __Koha-API__
