@@ -283,7 +283,6 @@ __Koha-API__
 * Timmi - Koha-API borrowers/status
 * WebKake - Koha-API (Poistuu käytöstä 5/2026)
 * Aikalocker, palvelulokero - Koha-API borrowers/status
-* Hublet - Koha-API borrowers/status
 
 __Finna-API__
 
