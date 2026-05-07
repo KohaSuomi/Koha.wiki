@@ -308,7 +308,7 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
-### Siili
+### Siili (05/2026)
 
 __Koha-API__
 
