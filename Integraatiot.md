@@ -201,7 +201,7 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
-### Lastu (04/26)
+### Lastu (05/26)
 
 __Koha-API__
 * Cineast - Koha-API borrowers/status
@@ -222,7 +222,7 @@ __Hankinta__
 * Kirjavälityksen verkkokauppa - EDItX
 
 __Laskutus__
-* Raindance
+* Raindance (CGI)
 
 __Raportteri__
 * RFID-harava -ohjelma
