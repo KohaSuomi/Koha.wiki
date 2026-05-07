@@ -325,11 +325,11 @@ __Asiakasviestintä__
 
 * Sähköpostit - Postfix relay, palvelukanava.fi
 * Tekstiviestit - LINK Mobility
-* Kirjeet - Print-plugin, ei integraatioita
+* Kirjeet - Print-plugin, ei integraatiota
 
 __Laskutus__
 
-* ei integraatioita
+* ei integraatiota
 
 ### Vaara
 
