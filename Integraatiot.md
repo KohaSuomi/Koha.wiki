@@ -308,6 +308,11 @@ __Muut (ei integraatiota)__
 
 * Naxos Music Library - korttiavaruus, ei integraatiota
 
+__Laskutus__
+
+* Monetra/Oulun kaupunki (Finvoice 3.0)
+* Monetra/Raahen kaupunki (Finvoice 3.0)
+
 ### Siili (05/2026)
 
 __Koha-API__
