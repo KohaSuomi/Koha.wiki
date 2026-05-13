@@ -129,7 +129,7 @@ __Laskutus__
 
 * Keravan kaupunki - Lowell
 * Järvenpään kaupunki - Sarastia/S365T (Finvoice 3.0)
-* Mäntsälän kunta - Provincia 
+* Mäntsälän kunta - Provincia/Raindance (CGI, Finvoice 3.0) 
 * Tuusulan kunta - Monetra
 
 __Muut (ei integraatiota)__
