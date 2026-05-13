@@ -393,6 +393,7 @@ __Finna-API__
 * PressReader - Finna-API
 * Promentor - Finna-API
 * Rockway - Finna-API
+* Turku-sovellus - Finna-API
 
 __Hankinta__
 
