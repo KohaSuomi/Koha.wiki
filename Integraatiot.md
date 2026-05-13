@@ -127,10 +127,10 @@ __Asiakasviestintä__
 
 __Laskutus__
 
-* Lowell/Keravan kaupunki
-* Sarastia/Järvenpään kaupunki
-* Provincia/Mäntsälän kunta
-* Monetra/Tuusulan kunta
+* Keravan kaupunki - Lowell
+* Järvenpään kaupunki - Sarastia/S365T (Finvoice 3.0)
+* Mäntsälän kunta - Provincia 
+* Tuusulan kunta - Monetra
 
 __Muut (ei integraatiota)__
 
