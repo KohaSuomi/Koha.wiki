@@ -24,7 +24,7 @@
 | Leena Kinnunen | Lappi | leena(.)kinnunen(ät)rovaniemi(.)fi | 040 591 8923 |lomalla 12.1.,26.1., 9.2., 23.2., 9.3., 23.3., 13.4., 30.4.| 
 | Pia Kusmin | Lappi | pia(.)kusmin(ät)tornio(.)fi | 040 628 8191 | |
 | Lastun pääkäyttäjien yhteisposti | Lastu | kohatuki(ät)lahti(.)fi |
-| Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | Lomalla 14.-22.6. ja 19.7.-10.8. |
+| Janne Seppänen | Lastu | janne(.)seppanen(ät)lahti(.)fi | 044 483 1509 | Lomalla 15.-21.6., 13.7.-26.7., 2.-6.9, 28.-30.9. |
 | Lauri Hänninen | Lastu | lauri(.)hanninen(ät)lahti(.)fi | 044 416 3398 | Lomalla 20.6.-13.7. ja 9.8.-17.8. |
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
 | Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | Lomalla 23.6.-20.7. |
