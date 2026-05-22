@@ -29,7 +29,7 @@
 | Katja Valjakka | Lumme | katja(.)valjakka(ät)sivistys(.)mikkeli(.)fi | 044 794 2462 | |
 | Hanna Ikonen | Lumme | hanna(.)ikonen(ät)sivistys(.)mikkeli(.)fi | 040 663 2350 | Lomalla 23.6.-20.7. |
 | Piia Semenoff | OUTI | koha(.)kirjasto(ät)ouka(.)fi / piia(.)semenoff(ät)ouka(.)fi | 044 703 7408 | Lomalla 6.6.-5.7.2026, 28.8.-6.9.2026 |
-| Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Lomalla 19.-20.2.2026, 27.-30.4.2026|
+| Pirkko-Liisa Lauhikari | OUTI | koha(.)kirjasto(ät)ouka(.)fi / pirkko(-)liisa(.)lauhikari(ät)ouka(.)fi | 044 703 7408 | Lomalla 6.7.-2.8.2026, 7.-8.9.2026, 23.-27.9.2026|
 | Katariina Pohto | OUTI | koha(.)kirjasto(ät)ouka(.)fi / katariina(.)pohto(ät)ouka(.)fi | 044 703 7408 | Lomalla 1.-7.6., 3.-26.8.2026 |
 | Anu Seilonen  | OUTI | anu(.)seilonen(ät)ouka(.)fi | 044 703 7401 | Automaatti- ja omatoimiguru, SIP2-tulkki |
 | Vaaran pääkäyttäjien yhteisposti | Vaara | kohatuki(ät)joensuu(.)fi |
