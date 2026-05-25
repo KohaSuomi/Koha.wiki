@@ -16,8 +16,8 @@
 |---|---|---|---|---|
 | Erika Miettinen | Kirkes | erika(.)miettinen(ät)tuusula(.)fi | 040 314 3455 
 | Elina Uotila | Kirkes | elina(.)uotila(ät)jarvenpaa(.)fi | 040 315 2532 |  |
-| Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 | loma 9.6.-27.7. |
-| Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | loma 25.5.-14.6. | 
+| Tuomas Kunttu | Kyyti | tuomas(.)kunttu(ät)kouvola(.)fi |020 615 6637 | loma 12.6.-26.7.2026 |
+| Roosa Väisänen | Kyyti | roosa(.)vaisanen(ät)kotka(.)fi | 040 482 6288 | loma 25.5.-14.6.2026 | 
 | Koha-Lapin tukiposti | Lappi | kohalappi(ät)rovaniemi(.)fi | | yhteydenotot Lapista ensisijaisesti tähän osoitteeseen |
 | Mauri Aittaniemi | Lappi | mauri(.)aittaniemi(ät)rovaniemi(.)fi | 0404846293 || 
 | Maria Joona | Lappi | maria(.)joona(ät)ranua(.)fi | 040 867 0221 || 
