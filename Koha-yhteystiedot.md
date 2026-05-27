@@ -39,9 +39,9 @@
 | Kati Sillgren | Helle | katri(.)sillgren(ät)porvoo(.)fi | 040 137 8947 |  |
 | Lotta Juvonen | Helle | lotta(.)juvonen(ät)sipoo(.)fi | 040 589 9335 | 
 | Vilgot Strömsholm | Helle | vilgot(.)stromsholm(ät)inga(.)fi | 050 478 4175 | 
-| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | Lomalla 1.-21.6.2026, 27.7.-9.8.2026 |
-| Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | Lomalla 15.6.-11.7.2026 |
-| Varayhteys | Siilinjärvi | kirjasto(ät)siilinjarvi(.)fi | 044 740 1382 | Kirjaston tietopalvelu |
+| Reetta Pihlaja | Siilinjärvi | reetta(.)pihlaja(ät)siilinjarvi(.)fi | 044 740 1386 | |
+| Marko Kosonen | Siilinjärvi | marko(.)kosonen(ät)siilinjarvi(.)fi | 044 740 1393 | |
+| Varayhteys | Siilinjärvi | kirjasto(ät)siilinjarvi(.)fi | 044 740 1382 | (kirjaston tietopalvelu) |
 | Vaskin pääkäyttäjien yhteisposti | Vaski | vaskituki(ät)turku(.)fi |
 | Anni Mäki-Mantila | Vaski | anni(.)maki-mantila(ät)turku(.)fi | 040 621 1654 | Lomalla 23.6.-13.7.2025, 4.-5.8.2025, 8.-14.9.2025 |
 | Susanna Sandell | Vaski | susanna(.)sandell(ät)turku(.)fi| 044 907 2832 |
