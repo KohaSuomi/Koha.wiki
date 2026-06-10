@@ -31,13 +31,16 @@ API-aivaimet olisi hyvä vaihtaa säännöllisesti kerran vuodessa.
 - Kellutin
   - catalogue
   - report
-- Puppe
+- Puppe/Hankintakanava
   - catalogue
   - editcatalogue
   - budget_manage_all
   - order_manage
   - order_manage_all
   - vendors_manage
+  - place_holds
+  - plugins_report
+  - edi_manage
 - Toshiba MyPC
   - manage_patron_categories
   - api_validate_password
