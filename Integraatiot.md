@@ -150,7 +150,7 @@ __Koha-API__
 * Cineast - Koha-API borrowers/status
 * Kouvolan kaupunkisovellus (Punosmobile) - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages
-* Varaamo (Kouvola) - Koha-API borrowers/status
+* Timmi (Kouvola) - Koha-API borrowers/status
 * Kirjastokorttitulostus (Kouvola, Kotka) - Koha-API borrowers/status, Canon
 
 __Hankinta__
