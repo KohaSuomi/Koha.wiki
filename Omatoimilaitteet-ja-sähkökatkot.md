@@ -37,6 +37,8 @@ Me emme suosittele tekemään sähkökatkostestiä käytännössä todellisella 
 
 Sähkökatkos/sähkökatkosharjoitus lisää aina laitehajoamis/Windows-ongelma -riskiä ja pahimmassa tapauksessa se tuo kirjastolle turhia lisäkuluja, kun joudutaan tulemaan paikanpäälle korjaamaan, jos käy niin huono tuuri.
 
+UPS varavirtalaitteella saadaan sähkökatkosten varalle turvaa, laitteisto pysyy käynnissä ja voidaan välttää lyhyen (alle 10-30s) sähkökatkoksen tuomat ongelmat ja laiterikko riskin.
+
 ## LYNGSOE SYSTEMS
 
 Ohjaukset on toteutettu niin, että jos sähköt katkeavat tai omatoimijärjestelmän ohjausyksikkö muusta syystä sammuu tai vikaantuu, menevät ovet lukkoon.  
