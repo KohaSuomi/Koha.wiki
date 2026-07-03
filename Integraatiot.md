@@ -389,7 +389,7 @@ __Koha-API__
 * Lainaus- ja palautusautomaatit, ovikoneet, Aikalocker (ent. Smartbox) - Koha-API sipmessages
 * MyPC - Koha-API oauth/token, auth/password/validation, patrons, patron_categories
 * Optima Locker - Koha-API borrowers/status
-* Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders
+* Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders, holds
 * Tunnistamo - Koha-API oauth, patrons/*
 
 __Finna-API__
