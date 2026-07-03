@@ -351,7 +351,7 @@ __Koha-API__
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha API sipmessages, IPSEC/SIP2
 * Toveri-ovikoneet - Koha-API sstatus, Toveri-plugin
 * WebKake - Koha-API
-* Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders, holds
+* Puppe (hankinnan saapumiskäsittely, tilausten luominen) - Koha-API acquisitions/funds, acquisitions/orders
 
 __Finna-API__
 
