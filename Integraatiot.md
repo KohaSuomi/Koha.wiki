@@ -74,7 +74,7 @@ __Koha-API__
 * Hublet - Koha-API borrowers/status
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages / IPSEC SIP2
 * Viddla - Koha-API borrowers/status
-* WebKake - Koha-API
+
 
 __Finna-API__
 
