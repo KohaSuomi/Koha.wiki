@@ -322,7 +322,7 @@ __Laskutus__
 __Koha-API__
 
 * Finna - Koha-API, kirjautuneen käyttäjän toiminnot ja saatavuustiedot / OAI-PMH
-* Siilinjärvi kuntasovellus (ent. Geniem Oy, nyk. Hion Digital Oy) - Koha-API
+* uusi Siilinjärvi kuntasovellus (Peanuts Group Oy, otettu käyttöön 21.8.2026) - Koha-API
 * Lainaus- ja palautusautomaatit - Koha-API sipmessages
 * Viddla - Koha-API borrowers/status
 
