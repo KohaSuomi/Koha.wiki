@@ -5,7 +5,7 @@ This part of wiki contains information related to connecting external services t
 We currently support two main ways for identifying and authenticating library borrowers. Identification can either be done with either:
 
 1. Borrowers/status API-endpoint
-2. with 3M SIP2 over SIPoHTTP API-endpoint using either 63/64 or 23/24 SIP2 message pair.
+2. 3M SIP2 over SIPoHTTP using either 63/64 or 23/24 message pair
 
 Of the two borrowers/status is preferred, because of its simplicity and ease of account management.
 
