@@ -4,12 +4,12 @@ This part of wiki contains information related to connecting external services t
 
 We currently support two main ways for identifying and authenticating library borrowers. Identification can either be done with either:
 
-1. borrowers/status API-endpoint
+1. Borrowers/status API-endpoint
 2. with 3M SIP2 over SIPoHTTP API-endpoint using either 63/64 or 23/24 SIP2 message pair.
 
 Of the two borrowers/status is preferred, because of its simplicity and ease of account management.
 
-### 1. borrowers/status API endpoint
+### borrowers/status API endpoint
 
 You can send GET or POST requests to borrowers/status endpoint, both methods work identically and will receive identical json-response from the API. With both methods (yes, GET too) the parameters of the request must be transmitted in the request body, not the URL. This is to ensure that no confidential information will end up in web-server logs.
 
@@ -56,7 +56,7 @@ The endpoint will respond with json-block containing basic information about the
 
 This endpoint **will not** provide you with address or contact information of the patron logging in.
 
-### 2. sipmessages API endpoint
+### Sipmessages API endpoint
 
 Alternatively you can use either SIP2-message 63 (Patron information request) or 23 (Patron status request) for borrower identification. See the next section (SIPoHTTP Integration Guide) for details and an example on how to identify users with 63/64 SIP2 messages.
 
