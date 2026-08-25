@@ -9,7 +9,7 @@ We currently support two main ways for identifying and authenticating library bo
 
 Of the two borrowers/status is preferred, because of its simplicity and ease of account management.
 
-### borrowers/status API endpoint
+### Borrowers/status API endpoint
 
 You can send GET or POST requests to borrowers/status endpoint, both methods work identically and will receive identical json-response from the API. With both methods (yes, GET too) the parameters of the request must be transmitted in the request body, not the URL. This is to ensure that no confidential information will end up in web-server logs.
 
