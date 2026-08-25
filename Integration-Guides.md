@@ -247,7 +247,7 @@ Full Koha-Suomi RESTful API documantion is available with respective target Koha
 - **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
 - **HTTPS**: Always use HTTPS, this is mandatory
 - **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests
-- **Privacy considerations**: Do not store patron information client-side for extended periods of time, always work with minimal viable borrower data
+- **Privacy considerations**: Do not store borrower information client-side for extended periods of time, always work with minimal viable borrower data
 - **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection
 - **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
 
