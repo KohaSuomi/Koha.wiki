@@ -18,7 +18,11 @@ The URL of these endpoints are in the form of https://[k].koha-suomi.fi/api/v1/c
 Here's an example request using cURL:
 
 ```
-curl -X GET --header 'Content-Type: application/x-www-form-urlencoded' --header 'Accept: application/json' -d 'uname=123456789&passwd=userpasswordorpincode' 'https://[k].koha-suomi.fi/api/v1/contrib/kohasuomi/borrowers/status'
+curl -X GET
+  --header 'Content-Type: application/x-www-form-urlencoded'
+  --header 'Accept: application/json'
+  -d 'uname=123456789&passwd=userpasswordorpincode'
+  'https://[k].koha-suomi.fi/api/v1/contrib/kohasuomi/borrowers/status'
 ```
 
 The endpoint will respond with json-block containing basic information about the patron that is logging in like this:
