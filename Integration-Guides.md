@@ -242,7 +242,7 @@ Full Koha-Suomi RESTful API documantion is available with respective target Koha
 - **Pagination**: `?limit=50&offset=100` (available on some endpoints).
 - **Auth**: OAuth2/API key (instance-specific).
 
-### Best Practices
+## Best Practices
 
 - **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
 - **HTTPS**: Always use HTTPS, this is mandatory
