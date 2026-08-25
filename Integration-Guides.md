@@ -18,10 +18,10 @@ The URL of these endpoints are in the form of https://[k].koha-suomi.fi/api/v1/c
 Here's an example request using cURL:
 
 ```
-curl -X GET
-  --header 'Content-Type: application/x-www-form-urlencoded'
-  --header 'Accept: application/json'
-  -d 'uname=123456789&passwd=userpasswordorpincode'
+curl -X GET \
+  --header 'Content-Type: application/x-www-form-urlencoded' \
+  --header 'Accept: application/json' \
+  -d 'uname=123456789&passwd=userpasswordorpincode' \
   'https://[k].koha-suomi.fi/api/v1/contrib/kohasuomi/borrowers/status'
 ```
 
@@ -40,17 +40,11 @@ The endpoint will respond with json-block containing basic information about the
   "firstname":"Firstname Middlename",
   "hold_privileges_denied":false,
   "homebranch":"BRANCHCODE",
-  "language":"fin",
+  "language":"fi-fi",
   "recall_overdue":false,
   "recall_privileges_denied":false,
   "renewal_privileges_denied":false,
   "surname":"Surname",
-  "too_many_claims_of_items_returned":false,
-  "too_many_items_billed":false,
-  "too_many_items_charged":false,
-  "too_many_items_lost":false,
-  "too_many_items_overdue":false,
-  "too_many_renewals":false
 }
 ```
 
@@ -129,9 +123,9 @@ The following example uses the **63/64 message pair** for borrower identificatio
 #### Request
 
 ```
-curl -X POST   
-  --header 'Content-Type: application/xml'   
-  --header 'Accept: application/xml'   
+curl -X POST \
+  --header 'Content-Type: application/xml' \  
+  --header 'Accept: application/xml' \
   -d '
 <ns1:sip  
     login="SIP2LOGIN"  
@@ -140,7 +134,7 @@ curl -X POST
     xmlns:ns1="https://koha-suomi.fi/sipschema.xsd"  
     xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">  
     <request>6300020250708    135821          AOBRANCHCODE|AA123456789|ADuserpasswordorpincode</request>  
-</ns1:sip>'   
+</ns1:sip>' \
   'https://[k].koha-suomi.fi/api/v1/contrib/kohasuomi/sipmessages'  
 ```
 
