@@ -219,7 +219,7 @@ For more message types and their formats, refer to the [3M™ Standard Interchan
 
 ## Koha-Suomi REST API documentation
 
-Full Koha-Suomi RESTful API documantion is available with respective target Koha installations.
+Full Koha-Suomi RESTful API documentation is available with respective target Koha installations.
 
 **Base URL:**
 `https://[k].koha-suomi-fi/api/v1/.html`
