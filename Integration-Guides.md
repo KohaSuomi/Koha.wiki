@@ -232,3 +232,22 @@ For more message types and their formats, refer to the [3M™ Standard Interchan
 
 - [3M™ Standard Interchange Protocol Version 2.00](https://developers.exlibrisgroup.com/wp-content/uploads/2020/01/3M-Standard-Interchange-Protocol-Version-2.00.pdf) – Official specification for SIP2 message formats and fields
 - [Koha SIP2 Server Capabilities](https://wiki.koha-community.org/wiki/Koha_SIP2_Server_Capabilities)
+
+## Koha-Suomi REST API documentation
+
+Full Koha-Suomi RESTful API documantion is available with respective target Koha installations.
+
+**Base URL:**
+`https://[k].koha-suomi-fi/api/v1/.html`
+*(Replace `[k]` with the target Koha instance subdomain.)*
+
+### Architecture
+- **RESTful**: Stateless, resource-oriented design.
+- **CRUD**: Full `GET`, `POST`, `PUT`, `DELETE` support.
+- **JSON**: Standard payload serialization.
+- **HTTPS**: TLS-secured endpoints.
+
+### Integration Features
+- **Idempotency**: Safe retries for `PUT`/`DELETE`.
+- **Pagination**: `?limit=50&offset=100` (available on some endpoints).
+- **Auth**: OAuth2/API key (instance-specific).
