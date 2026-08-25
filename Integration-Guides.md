@@ -234,7 +234,7 @@ Full Koha-Suomi RESTful API documantion is available with respective target Koha
 ### Architecture
 - **RESTful**: Stateless, resource-oriented design.
 - **CRUD**: Full `GET`, `POST`, `PUT`, `DELETE` support.
-- **JSON**: Standard payload serialization.
+- **JSON**: Standard payload serialization (excluding sipmessages, which uses XML envelopes for SIP2 data).
 - **HTTPS**: TLS-secured endpoints.
 
 ### Integration Features
