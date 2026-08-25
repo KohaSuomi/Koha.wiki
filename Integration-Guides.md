@@ -218,16 +218,6 @@ For more message types and their formats, refer to the [3M™ Standard Interchan
 - If the SIP2 message is malformed, the server may return an HTTP `400 Bad Request` error or a SIP2 error response (e.g., `96` for Patron Status Response with an error flag)
 - Always validate the SIP2 response fields for errors (e.g., `AF` field for error messages)
 
-### Best Practices
-
-- **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
-- **HTTPS**: Always use HTTPS to encrypt requests and responses, this is mandatory
-- **Idempotency**: Ensure transaction IDs are unique for each request to avoid duplicate processing
-- **Rate Limiting**: Respect the Koha server's rate limits to avoid overloading the SIP2 server, do not needlessly send duplicate or multiple requests
-- **Privacy considerations**: Do not store patron information client-side for extended periods of time, always work with minimal viable borrower data
-- **Stateless connections**: Unlike SIP2, SIPoHTTP connections are stateless. Do not unnecessarily "ping" for connection while the client is not in need of SIP-server connection (avoid unnecessary 99/98 messages)
-- **Logging**: Log SIP2 requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
-
 ### References
 
 - [3M™ Standard Interchange Protocol Version 2.00](https://developers.exlibrisgroup.com/wp-content/uploads/2020/01/3M-Standard-Interchange-Protocol-Version-2.00.pdf) – Official specification for SIP2 message formats and fields
@@ -251,3 +241,13 @@ Full Koha-Suomi RESTful API documantion is available with respective target Koha
 - **Idempotency**: Safe retries for `PUT`/`DELETE`.
 - **Pagination**: `?limit=50&offset=100` (available on some endpoints).
 - **Auth**: OAuth2/API key (instance-specific).
+
+### Best Practices
+
+- **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
+- **HTTPS**: Always use HTTPS, this is mandatory
+- **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests
+- **Privacy considerations**: Do not store patron information client-side for extended periods of time, always work with minimal viable borrower data
+- **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection
+- **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
+
