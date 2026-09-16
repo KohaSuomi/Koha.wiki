@@ -66,7 +66,7 @@ Joissain tapauksissa integroituja palveluja tai laitteita voi poistua käytöst�
 
 Alapuolella on listattuna Koha-kimppojen järjestelmäintegraatiot kimpoittain.
 
-### Helle
+### Helle (09/2026)
 
 __Koha-API__
 
@@ -75,6 +75,7 @@ __Koha-API__
 * Lainaus- ja palautusautomaatit sekä ovikoneet - Koha-API sipmessages / IPSEC SIP2
 * Viddla - Koha-API borrowers/status
 * CloudNine - Koha-API borrowers/status
+* Cineast - Koha-API borrowers/status
 
 
 __Finna-API__
