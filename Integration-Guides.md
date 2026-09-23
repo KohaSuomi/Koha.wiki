@@ -409,13 +409,13 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 
 ## Best Practices
 
-- **Contact us first**: Please contact us before implementing your integration. We like to consider resource, security and privacy implications of integrations beforehand
-- **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
-- **HTTPS**: Always use HTTPS, this is mandatory
-- **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests
-- **Privacy considerations**: Do not store borrower information client-side for extended periods of time, always work with minimal viable borrower data
-- **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection
-- **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
+- **Contact us first**: Please contact us before implementing your integration. We like to consider resource, security and privacy implications of integrations beforehand.
+- **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management.
+- **HTTPS**: Always use HTTPS, this is mandatory.
+- **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests.
+- **Privacy considerations**: Do not store borrower information client-side for extended periods of time, always work with minimal viable borrower data.
+- **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection.
+- **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords).
 
 ## Network traffic prioritization
 
