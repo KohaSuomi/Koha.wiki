@@ -417,7 +417,7 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 - **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection
 - **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
 
-### Network traffic prioritization
+## Network traffic prioritization
 
 Network traffic to Koha-Suomi services is tiered based on the geographic origin of the request:
 
