@@ -3,7 +3,7 @@ Listaus Koha-Suomen tietovarannoista.
 | Nimi | Kuvaus | Käyttöpaikka | Linkki tietovarantoon | Tietovarannon ID | 
 | --- | --- | --- | --- | --- |
 | Koha| Nykyinen tuotanto| | [Koha](https://github.com/KohaSuomi/Koha) | KOHA |
-| Koha-22x| Versionvaihto 2023 | | [Koha](https://github.com/KohaSuomi/Koha) | K22 |
+| Koha-22x| Versionvaihto 2023 | | [Koha](https://github.com/KohaSuomi/Koha-22x) | K22 |
 | Koha-23x| Versionvaihto 2024 kevät | | [Koha-23x](https://github.com/KohaSuomi/Koha-23x) | K23 |
 | Koha-24.05 | Versionvaihto 2024 syksy| | [Koha-24.05](https://github.com/KohaSuomi/Koha-24.05) | K24 |
 | Koha-25x | Versionvaihto 2026 | | [Koha-25x](https://github.com/KohaSuomi/Koha-25x) | KS25 |
