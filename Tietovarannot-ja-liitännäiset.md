@@ -7,6 +7,7 @@ Listaus Koha-Suomen tietovarannoista.
 | Koha-23x| Versionvaihto 2024 kevät | | [Koha-23x](https://github.com/KohaSuomi/Koha-23x) | K23 |
 | Koha-24.05 | Versionvaihto 2024 syksy| | [Koha-24.05](https://github.com/KohaSuomi/Koha-24.05) | K24 |
 | Koha-25x | Versionvaihto 2026 | | [Koha-25x](https://github.com/KohaSuomi/Koha-25x) | KS25 |
+| Koha-26x | Versionvaihto 2027 | | [Koha-26x](https://github.com/KohaSuomi/Koha-26x) | KS26 |
 | Koha-translations| Koha-Suomen käännökset | | [Koha](https://github.com/KohaSuomi/Koha) | KTRAN |
 | Koha MARC Conversion Tool| Marc conversion tool | | [koha-suomi-marc-conversion-tool](https://github.com/KohaSuomi/koha-suomi-marc-conversion-tool) | KSMCT |
 | KSMessaging | Suomi.fi -viestit ja e-kirjeet | | [koha-suomi-messaging](https://github.com/KohaSuomi/koha-suomi-messaging) | KSM |
