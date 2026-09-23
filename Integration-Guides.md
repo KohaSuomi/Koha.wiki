@@ -236,9 +236,9 @@ Full Koha-Suomi RESTful API documentation is available with respective target Ko
 - **Pagination**: `?limit=50&offset=100` (available on some endpoints).
 - **Auth**: OAuth2/API key (instance-specific).
 
-## Täti SRU search
+## TäTi SRU search
 
-The Täti broadcast biblios are queryable over the SRU protocol. The endpoint is open and requires no authentication.
+The TäTi broadcast biblios are queryable over the SRU protocol. The endpoint is open and requires no authentication.
 
 **Endpoint:**
 ```
