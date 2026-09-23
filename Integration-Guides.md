@@ -406,6 +406,7 @@ curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=ListRecords&resumptionT
 ### Deleted records
 
 Deleted records are also returned in harvest results with `status="deleted"` in the record header and no metadata content. Harvesters must check the header status and remove such records from their local index instead of adding them.
+
 ## Best Practices
 
 - **Contact us first**: Please contact us before implementing your integration. We like to consider resource, security and privacy implications of integrations beforehand
@@ -416,3 +417,12 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 - **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection
 - **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords)
 
+### Network traffic prioritization
+
+Network traffic to Koha-Suomi services is tiered based on the geographic origin of the request:
+
+*   **Tier 1 - Finland**: Domestic traffic from within Finland is strongly prioritized and gets the highest available bandwidth.
+*   **Tier 2 - Outside Finland**: Non-domestic traffic from outside of Finland is accepted, but will be bandwidth limited.
+*   **Tier 3 - Blocked regions**: Access from certain regions of the world may be blocked completely at Koha-Suomi's discretion.
+
+If you are integrating from outside Finland, take the bandwidth limitation into account when planning harvest schedules and request rates. If you experience connectivity problems from a foreign network, contact us to verify whether the source region is affected by restrictions.
