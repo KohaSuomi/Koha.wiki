@@ -422,7 +422,7 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 Network traffic to Koha-Suomi services is tiered based on the geographic origin of the request:
 
 *   **Tier 1 - Finland**: Domestic traffic from within Finland is strongly prioritized and gets the highest available bandwidth.
-*   **Tier 2 - Outside Finland**: Non-domestic traffic from outside of Finland is accepted, but will be bandwidth limited.
-*   **Tier 3 - Blocked regions**: Access from certain regions of the world may be blocked completely at Koha-Suomi's discretion.
+*   **Tier 2 - Outside Finland**: Non-domestic traffic from outside of Finland is generally accepted, but will be bandwidth limited.
+*   **Tier 3 - Blocked regions**: Access from certain regions of the world may be blocked completely at our discretion.
 
 If you are integrating from outside Finland, take the bandwidth limitation into account when planning harvest schedules and request rates. If you experience connectivity problems from a foreign network, contact us to verify whether the source region is affected by restrictions.
