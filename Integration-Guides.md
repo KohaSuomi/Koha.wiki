@@ -345,8 +345,70 @@ Records are returned as MARCXML inside an SRU `searchRetrieveResponse`:
 
 - **No matches**: valid response with `<zs:numberOfRecords>0</zs:numberOfRecords>` and no `zs:records`.
 
+## OAI-PMH Harvesting Interface
+
+Koha-Suomi provides bibliographic record harvesting via OAI-PMH 2.0 (Open Archives Initiative Protocol for Metadata Harvesting). The interface is available at:
+
+```
+https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl
+```
+
+Replace `[k]` with the name of the target Koha instance. Responses are XML documents as defined by the OAI-PMH 2.0 specification. Datestamp granularity is seconds (`YYYY-MM-DDThh:mm:ssZ`), and the repository supports gzip compression.
+
+**We host millions of bibliographic records, so please do contact us before large metadata harvests!**
+
+### Supported metadata formats
+
+*   `oai_dc` - Dublin Core
+*   `marcxml` - MARC21 XML (MARC21slim schema)
+*   `marc21` - also MARC21 XML, equivalent to `marcxml`
+
+Records are not grouped into OAI sets, so harvesting is done without the `set` parameter.
+
+### Common OAI verbs
+
+*   **Identify** - Returns repository information such as repository name, base URL, protocol version and earliest datestamp.
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=Identify'
+```
+
+*   **ListMetadataFormats** - Lists the metadata formats available for harvesting.
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=ListMetadataFormats'
+```
+
+*   **ListIdentifiers** - Returns record headers only. Supports `from`, `until` and `metadataPrefix` parameters. Useful for lightweight incremental harvesting.
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=ListIdentifiers&metadataPrefix=marcxml&from=2026-09-01'
+```
+
+*   **ListRecords** - Returns full records. Supports the same parameters as ListIdentifiers.
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=ListRecords&metadataPrefix=marcxml&from=2026-09-01'
+```
+
+*   **GetRecord** - Returns a single record. Identifiers are of the form `[InstanceName]:[biblionumber]`, e.g. `Siilinjarvi:1782`.
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=GetRecord&metadataPrefix=marcxml&identifier=Siilinjarvi:1782'
+```
+
+Large result sets are returned in batches. Pass the `resumptionToken` value from the previous response back to the server to retrieve the next batch:
+
+```
+curl 'https://[k].koha-suomi.fi/cgi-bin/koha/oai.pl?verb=ListRecords&resumptionToken=TOKEN'
+```
+
+### Deleted records
+
+Deleted records are also returned in harvest results with `status="deleted"` in the record header and no metadata content. Harvesters must check the header status and remove such records from their local index instead of adding them.
 ## Best Practices
 
+- **Contact us first**: Please contact us before implementing your integration. We like to consider resource, security and privacy implications of integrations beforehand
 - **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management
 - **HTTPS**: Always use HTTPS, this is mandatory
 - **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests
