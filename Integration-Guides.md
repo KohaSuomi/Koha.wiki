@@ -48,7 +48,7 @@ The endpoint will respond with json-block containing basic information about the
 }
 ```
 
-This endpoint **will not** provide you with address or contact information of the patron logging in.
+This endpoint **will not** provide you with address or contact information of the patron logging in, apart from email-address.
 
 ### Sipmessages API endpoint
 
