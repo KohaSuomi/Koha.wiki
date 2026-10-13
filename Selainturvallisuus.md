@@ -24,6 +24,8 @@ Selaimen yritysasetuksilla voidaan estää kaikki laajennukset ja sallia vain va
 }
 ```
 
+Voit ladata valmiin tiedoston: [policies.json](https://github.com/KohaSuomi/Koha/wiki/policies.json)
+
 Esimerkki sallii yhden laajennuksen. Korvaa `koct@koha.fr` omilla sallittavilla laajennuksilla. Tunnus löytyy Firefoxista: `about:support` → Extensions.
 
 `"*"` estää kaikki laajennukset. Jokainen sallittu laajennus lisätään erilliseksi riviksi, ja sille on **pakko** antaa `installation_mode`. Ilman sitä rivi olettaa `allowed`, mikä voi kumota `*`-eston.
