@@ -1,0 +1,13 @@
+{
+  "policies": {
+    "ExtensionSettings": {
+      "*": {
+        "installation_mode": "blocked",
+        "blocked_install_message": "Laajennusten asennus on estetty. Ota yhteyttä IT-tukeen."
+      },
+      "koct@koha.fr": {
+        "installation_mode": "allowed"
+      }
+    }
+  }
+}
