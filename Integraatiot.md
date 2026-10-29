@@ -80,7 +80,6 @@ __Koha-API__
 
 __Finna-API__
 
-* Biblio - Finna-API
 * Medici.tv - Finna-API
 * PressReader - Finna API
 
