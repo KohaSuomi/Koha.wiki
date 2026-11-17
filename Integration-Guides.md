@@ -416,7 +416,7 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 - **Stateless connections**: Do not unnecessarily "ping" the Koha servers while the client is not in need of server connection.
 - **Data Retention**: Do not store borrower information for extended periods of time, always work with minimal viable borrower data. Attend to the lifecycle of stored data and implement a removal policy.
 - **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords).
-- **Important**: Selling or otherwise handing over any borrower or operational data is strictly forbidden. Any data handling must remain within authorized internal workflows and comply with all applicable laws, contracts, and confidentiality and privacy obligations.
+- **Important**: Selling or otherwise handing over any borrower or operational data is strictly forbidden. Any data handling must remain within authorized workflows and comply with all applicable laws, contracts, and confidentiality and privacy obligations.
 
 ## Network traffic prioritization
 
