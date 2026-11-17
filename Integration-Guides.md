@@ -413,8 +413,8 @@ Deleted records are also returned in harvest results with `status="deleted"` in 
 - **Secure Credentials**: Never hardcode credentials in client code. Use environment variables or secure configuration management.
 - **HTTPS**: Always use HTTPS, this is mandatory.
 - **Rate Limiting**: Respect the Koha server's rate limits, do not needlessly send duplicate or multiple requests.
+- **Stateless connections**: Do not unnecessarily "ping" the Koha servers while the client is not in need of server connection.
 - **Data Retention**: Do not store borrower information for extended periods of time, always work with minimal viable borrower data. Attend to the lifecycle of stored data and implement a removal policy.
-- **Stateless connections**: Do not unnecessarily "ping" for connection while the client is not in need of server connection.
 - **Logging**: Log requests and responses for debugging, but redact sensitive data (e.g., patron information and passwords).
 - **Important**: Selling or otherwise handing over any borrower or operational data is strictly forbidden. Any data handling must remain within authorized internal workflows and comply with all applicable laws, contracts, and confidentiality and privacy obligations.
 
