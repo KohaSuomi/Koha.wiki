@@ -33,9 +33,16 @@ Koha-Suomen kehityshaarat luodaan lähtökohtaisesti aina ks[version numero]-keh
 
 `ksdev/ks-[kehityshaaran järjestysnumero]-[tietovarannon ID]-[tiketin numero]-[lyhyt kuvaus]`
 
+**HUOM!** Jos kyseessä on versionvaihdossa tehtävä muutos tai korjaus, jonka tiketti on versionvaihtotietovarannossa (esim. Koha-26x),
+tietovarannon ID noudattaa seuraavaa nimeämistapaa: **KS[version julkaisuvuosi]**
+
 Esimerkki:
 
 `ksdev/ks-9999-KOHA-1234-this-is-an-example`
+
+TAI
+
+`ksdev/ks-9999-KS26-1234-this-is-an-example`
 
 **Yhteisöstä** tuotujen ominaisuuksien kehityshaarat nimetään seuraavasti:
 
@@ -64,6 +71,14 @@ Koha-Suomen ominaisuuksia sisältävät muutostiedostot eli patchit tulee nimet�
 Esimerkiksi, Koha-tietovarannossa sijaitsevan tiketin 1234 muutostiedosto nimetään seuraavasti:
 
 `KOHA-1234: Tämä on esimerkki`
+
+Vastaavasti versionvaihto-tietovarannoissa sijaitsevat tiketit nimetään seuraavasti:
+
+`KS26-1234: Tämä on esimerkki`
+
+Edelleen, jos tiketti koskee liitännäistä, käytetään liitännäisen tietovarannon ID:tä:
+
+`KPPDF-1234: Tämä on esimerkki`
 
 Tietovarannon ID löytyy tietovarannon kuvauksesta sekä sivulta [Tietovarannot ja liitännäiset](https://github.com/KohaSuomi/Koha/wiki/Tietovarannot-ja-liit%C3%A4nn%C3%A4iset). Jos tietovarannolla ei ole vielä lyhennettä, on sellainen kehitettävä ennen kuin muutos viedään testeille. 
 
