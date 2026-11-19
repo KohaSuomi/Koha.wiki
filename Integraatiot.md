@@ -277,7 +277,7 @@ __Muut (ei integraatiota)__
 * Naxos Music Library Jazz - korttiavaruus, ei integraatiota
 * RedFox-sanakirjapalvelu -korttiavaruus, ei integraatiota
 
-### OUTI (5/2026)
+### OUTI (11/2026)
 
 __Koha-API__
 
@@ -293,14 +293,14 @@ __Finna-API__
 
 * Medici.tv - Finna API
 * PressReader - Finna API
-* Rockway - Finna API
+* Rockway - Finna API (käyttö päättyy 31.12.2026)
 * ePress - IP-tunnistautuminen
 
 __Hankinta__
 
 * Hankintaportaali - EDItX
 * Kirjastopalvelun verkkokauppa - EDItX
-* Kirjavälityksen verkkokauppa - EDItX
+* Storian verkkokauppa (ent. Kirjavälitys) - EDItX
 * Puppe-tilaustenvastaanottotyökalu - Koha-API
 
 __Asiakasviestintä__
