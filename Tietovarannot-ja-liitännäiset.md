@@ -57,3 +57,4 @@ Listaus Kohan kanssa käytössä olevista liitännäisistä. Kuvaukseen lisätty
 |Tarratulostustyökalu | Tee ja tulosta tarroja. | Paikalliskannat| [koha-plugin-visual-label-tool](https://github.com/KohaSuomi/koha-plugin-visual-label-tool) | KPVLT |
 |Tietuesiirtäjä | Tietueiden lähetys ja vastaanotto Kohassa | Paikalliskannat, Täti| [koha-plugin-broadcast-biblios](https://github.com/KohaSuomi/koha-plugin-broadcast-biblios) | KPBB |
 |Tulosta ilmoituksia | Tulosta ilmoituksia |  Paikalliskannat (vain Siili, Helle ja Kyyti)| [koha-plugin-print-pdf-notices](https://github.com/KohaSuomi/koha-plugin-print-pdf-notices) | KPPDF |
+|Vahva tunnistautuminen | Vahva tunnistautuminen |  Paikalliskannat | [koha-plugin-strong-identification](https://github.com/KohaSuomi/koha-plugin-strong-identification) | KPSID |
