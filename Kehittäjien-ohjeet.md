@@ -107,6 +107,10 @@ Kun olet tehnyt muutokset uuteen kehityshaaraasi, toimi seuraavasti:
 
 * **HUOM!** Tämä kannattanee tehdä Vaskin ympäristöissä, sillä niiden tietokantaskeemat ovat "puhtaimmat". Näin kunnes on varmistuttu, että kaikki tietokannat on yhdenmukaistettu. 
 
+#### Force-komennolla muokattujen kehityshaarojen kanssa toimiminen build-skriptien kanssa
+
+Jos kehityshaaraan on tehty muutoksia, jotka vaativat niiden viemissessä GitHubiin force-komennon käyttöä (`git push origin [kehityshaara] --f`), kehityshaara on ensin **poistettava** palvelimelta ja haettava uudestaan kuten yllä on kuvattu. Näissä tapauksissa **ilmoita Elements-keskustelualustalla myös muille kehittäjille**, että heidän on haettava kehityshaara omiin kehitysympäristöihinsä uudestaan.
+
 ## Utilityn päivittäminen
 
 1. Kun rupeat tekemään uusia ominaisuuksia utilityyn, luo muutokselle ensin oma kehityshaara development-haarasta
