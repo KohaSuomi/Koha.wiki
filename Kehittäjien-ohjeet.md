@@ -52,21 +52,6 @@ Esimerkki:
 
 `ksdev/ks-9999-bug-12345-this-is-an-example`
 
-3. Lisää kehityshaara Koha-tietovarantoo:
-
-`git push origin [kehityshaara]`
-
-4. Varmista, että Koha-ympäristön buildaaminen onnistuu uuden kehityshaaran kanssa:
-
-* Aja ensin koha-suomi-utilityssa oleva trigger-build-workflow.sh. Tee ajo ensin käyttämällä --dry-run-vipua ja tarkista, että buildaaminen tehdään oikeaan ympäristöön (eli omaasi).
-* Kun edellinen ajo on valmis, aja fetch-build-and-deploy.sh skripti
-
-5. Kun edelliset ajot ovat onnistuneet, käy lisäämässä kehityshaara siihen ympäristöön johon se on tarkoitus lisätä; test tai jokin veljenpojista (testausvaiheessa), next (versionvaihdossa) tai prod (tuotantoon viedessä):
-
-`git fetch origin [kehityshaara]:[kehityshaara]`
-
-* **HUOM!** Tämä kannattanee tehdä Vaskin ympäristöissä, sillä niiden tietokantaskeemat ovat "puhtaimmat". Näin kunnes on varmistuttu, että kaikki tietokannat on yhdenmukaistettu. 
-
 ## Muutostiedostojen otsikointi
 
 ### Koha-Suomen muutostiedostojen otsikointi
@@ -102,6 +87,23 @@ Esimerkki:
 Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa nimeämistapaa. Virheellisestä otsikoinnista ilmoitetaan qa-tools-työkalussa. Poikkeuksena tästä ovat skeemamuutokset, joita ei ole tarkoitus lisätä sellaisenaan yhteisön main-kehityshaaraan. Ne nimetään seuraavasti: 
 
 `DO NOT PUSH! Schema changes`
+
+## Uusien kehityshaarojen vieminen Koha-tietovarantoon ja palvelimelle:
+
+1. Lisää kehityshaara Koha-tietovarantoo:
+
+`git push origin [kehityshaara]`
+
+2. Varmista, että Koha-ympäristön buildaaminen onnistuu uuden kehityshaaran kanssa:
+
+* Aja ensin koha-suomi-utilityssa oleva trigger-build-workflow.sh. Tee ajo ensin käyttämällä --dry-run-vipua ja tarkista, että buildaaminen tehdään oikeaan ympäristöön (eli omaasi).
+* Kun edellinen ajo on valmis, aja fetch-build-and-deploy.sh skripti
+
+3. Kun edelliset ajot ovat onnistuneet, käy lisäämässä kehityshaara siihen ympäristöön johon se on tarkoitus lisätä; test tai jokin veljenpojista (testausvaiheessa), next (versionvaihdossa) tai prod (tuotantoon viedessä):
+
+`git fetch origin [kehityshaara]:[kehityshaara]`
+
+* **HUOM!** Tämä kannattanee tehdä Vaskin ympäristöissä, sillä niiden tietokantaskeemat ovat "puhtaimmat". Näin kunnes on varmistuttu, että kaikki tietokannat on yhdenmukaistettu. 
 
 ## Utilityn päivittäminen
 
