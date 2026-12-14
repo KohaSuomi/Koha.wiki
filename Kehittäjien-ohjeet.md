@@ -88,7 +88,9 @@ Yhteisöön ei hyväksytä muutostiedostoja jotka eivät noudata yllä olevaa ni
 
 `DO NOT PUSH! Schema changes`
 
-## Uusien kehityshaarojen vieminen Koha-tietovarantoon ja palvelimelle:
+## Uusien kehityshaarojen testaaminen sekä vieminen Koha-tietovarantoon ja palvelimelle
+
+Kun olet tehnyt muutokset uuteen kehityshaaraasi, toimi seuraavasti:
 
 1. Lisää kehityshaara Koha-tietovarantoo:
 
